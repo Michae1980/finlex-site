@@ -203,16 +203,28 @@
           "seq": 1
         },
         {
+          "no": "AS 1105.04–.12",
+          "heading": "Sufficiency, Appropriateness & Reliability Hierarchy of Audit Evidence",
+          "text": "【充分性与适当性】AS 1105 要求审计师获取充分（Sufficiency，数量维度，随重大错报风险升高而增加）且适当（Appropriateness，质量维度，含相关性 Relevance 与可靠性 Reliability）的审计证据，以支撑审计意见。\n【可靠性阶梯】外部独立来源证据 > 有效内控下内部生成证据；审计师直接获取的证据（观察、重新计算、重新执行） > 间接或推断证据；书面/电子原件 > 口头陈述或复印件。对管理层提供的系统生成信息（IPE），必须测试其完整性与准确性（AS 1105.10）。",
+          "seq": 2
+        },
+        {
+          "no": "AS 1105.13–.29 & Appendix A/B",
+          "heading": "Audit Procedures, Company Specialists & External Pricing Information",
+          "text": "【七大审计程序】检查（Inspection）、观察（Observation）、询问（Inquiry，单靠询问不足以佐证重要认定或控制运行有效）、函证（Confirmation）、重新计算（Recalculation）、重新执行（Reperformance）与分析程序（Analytical Procedures）。\n【利用管理层专家与外部定价源（Appendix A & B）】当公司聘请精算师、评估师等专家或采用第三方估值定价机构数据时，审计师须评价其胜任能力、专业素质与客观性，测试其所用基础数据的完整性与准确性，并评价关键假设与估值方法的合理性；当不同来源证据相互矛盾时，须追加程序查明原因而不得择优采信。",
+          "seq": 3
+        },
+        {
           "no": "Cross-Framework Comparison",
           "heading": "US vs. International (ISA/OECD/COSO) & China Context",
           "text": "• Closely aligned with ISA 500, with especially rigorous PCAOB inspection focus on IPE completeness/accuracy testing and external specialist evaluation (Appendix A).",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official Regulatory / Statutory Source",
           "text": "Official Source (PCAOB Auditing Standards): https://pcaobus.org/oversight/standards/auditing-standards\nStatus: in_force.",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -265,16 +277,28 @@
           "seq": 1
         },
         {
+          "no": "AS 1215.04–.13",
+          "heading": "Experienced Auditor Standard & Required Documentation Content",
+          "text": "【「有经验的审计师」铁律】AS 1215.06 确立美股审计底稿的黄金门槛：审计工作底稿的详尽程度，必须足以使「此前与该审计业务无任何关联的有经验的审计师（Experienced auditor having no previous connection with the engagement）」仅凭底稿即可理解已执行程序的性质、时间安排、范围和结果、获取的审计证据及得出的结论，以及重大事项（Significant findings or issues）的判断依据。口头解释本身不能替代书面底稿。\n【重大事项备忘录（Engagement Completion Document）】要求汇总全部重大发现与判断（如重大会计估计、未更正错报、特别风险应对、内控缺陷及与管理层重大分歧）形成审计完成备忘录。",
+          "seq": 2
+        },
+        {
+          "no": "AS 1215.14–.20 (2024 Amendment)",
+          "heading": "14-Day Documentation Completion Date & 7-Year Retention Mandate",
+          "text": "【归档期限由 45 天压缩至 14 天】随 2024 年 AS 1000 同步修订，审计工作底稿最终组装归档期限（Documentation Completion Date）从报告发布日后 45 天大幅缩短至 14 天（大型所自 2024 年 12 月 15 日后财年生效，小型所延后一年），显著压缩事后补写或调整底稿的窗口。\n【7 年保存与严禁事后删改】依据 SOX Sec. 103 与 AS 1215.14，工作底稿须自报告发布日起至少保存 7 年；归档日后严禁删除或丢弃任何底稿，如确需补充信息，必须明确注明补充日期、补充人及补充理由。",
+          "seq": 3
+        },
+        {
           "no": "Cross-Framework Comparison",
           "heading": "US vs. International (ISA/OECD/COSO) & China Context",
           "text": "• Tighter than ISA 230 (which allows up to 60 days for file assembly and 5-year retention under ISQM 1): PCAOB enforces 14-day assembly and 7-year retention.",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official Regulatory / Statutory Source",
           "text": "Official Source (PCAOB Auditing Standards): https://pcaobus.org/oversight/standards/auditing-standards\nStatus: in_force.",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -327,16 +351,28 @@
           "seq": 1
         },
         {
+          "no": "AS 1220.03–.08",
+          "heading": "Qualifications, Objectivity & Cooling-Off Period of the EQR Reviewer",
+          "text": "【项目质量复核人（EQR）资格与客观性】AS 1220 强制要求每项美股上市公司审计及中期审阅均须指定独立于项目组的项目质量复核人（通常为具备同等胜任能力的合伙人）。\n【两年强制冷却期】原项目合伙人在卸任后至少两年内不得担任同一客户的 EQR 复核人；EQR 复核人不得代替项目组作出业务决策或参与日常审计执行，以维持独立批判视角。",
+          "seq": 2
+        },
+        {
+          "no": "AS 1220.09–.18",
+          "heading": "Scope of EQR Evaluation & Concurring Approval of Issuance",
+          "text": "【复核重点】EQR 须重点评价项目组在重大判断领域（特别风险、舞弊风险、重要会计估计、持续经营、重大内控缺陷、CAMs 判定、未更正错报及独立性结论）所执行的程序与底稿是否充分支撑结论。\n【一票否决权（Concurring Approval of Issuance）】在 EQR 正式出具「同意签发（Concurring approval of issuance）」之前，事务所绝对不得向客户授权使用审计报告；EQR 复核记录须载明复核人员、复核底稿清单、提出的问题及解决日期。",
+          "seq": 3
+        },
+        {
           "no": "Cross-Framework Comparison",
           "heading": "US vs. International (ISA/OECD/COSO) & China Context",
           "text": "• Parallel to ISQM 2 (which requires EQR for listed entities and specified high-risk engagements), whereas AS 1220 mandates EQR for 100% of PCAOB issuer engagements.",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official Regulatory / Statutory Source",
           "text": "Official Source (PCAOB Auditing Standards): https://pcaobus.org/oversight/standards/auditing-standards\nStatus: in_force.",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -389,16 +425,28 @@
           "seq": 1
         },
         {
+          "no": "AS 1301.04–.17",
+          "heading": "Audit Strategy, Critical Accounting Policies, Estimates & Unusual Transactions",
+          "text": "【审计委员会法定沟通清单】AS 1301 要求审计师在审计报告出具前，向审计委员会系统沟通：（1）审计业务约定条款（书面）；（2）总体审计策略、时间安排及已识别的特别风险；（3）关键会计政策与实务（Critical Accounting Policies and Practices）及其变更原因；（4）关键会计估计（Critical Accounting Estimates）的编制过程、管理层核心假设与主观程度，以及审计师对估计偏向的独立评估；（5）重大异常交易（Significant Unusual Transactions）的商业理由及会计处理评价。",
+          "seq": 2
+        },
+        {
+          "no": "AS 1301.18–.26",
+          "heading": "Uncorrected Misstatements, Management Consultations & Disagreements",
+          "text": "【未更正与已更正错报】须向审计委员会提供全部未更正错报清单（Schedule of Uncorrected Misstatements），并就其对当期及未来期间的潜在重大影响展开讨论，同时沟通已更正的重大错报。\n【敏感治理事项必报】必须坦诚沟通：审计中遇到的重大困难（如管理层拖延提供资料或施加范围限制）、与管理层在会计/审计/披露上的重大分歧、管理层就重大事项咨询其他会计师事务所的情况、持续经营评估、拟纳入审计报告的 CAMs 草案以及管理层声明书副本。",
+          "seq": 3
+        },
+        {
           "no": "Cross-Framework Comparison",
           "heading": "US vs. International (ISA/OECD/COSO) & China Context",
           "text": "• Parallel to ISA 260 (Revised), with direct statutory tie-in to SOX Section 204 and AS 3101 Critical Audit Matters (only matters communicated or required to be communicated to the audit committee can be CAMs).",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official Regulatory / Statutory Source",
           "text": "Official Source (PCAOB Auditing Standards): https://pcaobus.org/oversight/standards/auditing-standards\nStatus: in_force.",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -691,16 +739,28 @@
           "seq": 1
         },
         {
+          "no": "AS 2310.01–.17 (2023 Modernization)",
+          "heading": "Expanded Mandatory Confirmation for Cash & Receivables (Effective June 2025)",
+          "text": "【2023 全面现代化修订】PCAOB 于 2023 年 9 月通过新版 AS 2310（自 2025 年 6 月 15 日及之后结束的财年审计生效），全面替代 1991 年旧准则。\n【强制函证范围扩大至现金】新版不仅保留对应收账款的强制函证推定，更首次明文要求对「现金及现金等价物（含银行存款、第三方托管资金）」实施外部函证；同时明确仅在获取同样或更具说服力的其他直接外部证据（如直接访问银行只读系统并核验后续回款）时，方可克服应收账款函证推定，且须向审计委员会沟通。",
+          "seq": 2
+        },
+        {
+          "no": "AS 2310.18–.31",
+          "heading": "Electronic Intermediaries, Negative Confirmations Prohibition & Alternative Procedures",
+          "text": "【电子函证与中介平台控制】审计师必须全程保持对函证发出与收回的独立控制；使用第三方电子函证平台（如 Confirmation.com）时，须评估中介平台的可靠性与防篡改控制，严禁经由客户人员转交。\n【否定式函证严格受限】AS 2310 明确规定「单靠否定式函证（Negative Confirmation）绝不能提供充分适当的审计证据」，仅可作为低风险大样本的辅助补充。\n【未回函与异常项】对未回函的积极式函证必须执行替代审计程序（如核对期后现金收款、原始发运单与销售合同），对回函不符项须追查是否存在串通舞弊或截止性错报。",
+          "seq": 3
+        },
+        {
           "no": "Cross-Framework Comparison",
           "heading": "US vs. International (ISA/OECD/COSO) & China Context",
           "text": "• Goes further than ISA 505 by making third-party cash confirmation an explicit presumptive requirement and addressing modern electronic confirmation intermediaries.",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official Regulatory / Statutory Source",
           "text": "Official Source (PCAOB Auditing Standards): https://pcaobus.org/oversight/standards/auditing-standards\nStatus: in_force.",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -828,16 +888,28 @@
           "seq": 1
         },
         {
+          "no": "AS 2501.07–.18",
+          "heading": "Three Substantive Approaches to Auditing Accounting Estimates",
+          "text": "【三大审计路径】AS 2501（2018 整合修订版，合并原公允价值与衍生品审计准则）规定审计师可单独或组合采用三种路径测试会计估计与公允价值计量：\n（1）测试管理层编制估计的过程（Testing the company's process）：逐一检验模型方法（是否符合 GAAP 且一致）、重大假设（是否与市场数据、行业趋势及内部预算一致）与基础数据（完整性、准确性与相关性）；\n（2）独立建立点估计或区间估计（Developing an independent expectation）：用独立数据与合理假设测算，若管理层金额落于合理区间之外，差额计入错报；\n（3）评价截至审计报告日的期后事项与交易（Evaluating subsequent events or transactions），以实证结果校验期末估计。",
+          "seq": 2
+        },
+        {
+          "no": "AS 2501.19–.30 & Appendix A",
+          "heading": "Management Bias, Retrospective Review & Third-Party Pricing Sources",
+          "text": "【识别管理层偏向】面对高度估计不确定性（如商誉减值、CECL 信用损失备抵、Level 3 金融工具、并购无形资产估值），须重点排查管理层在假设选取上是否存在「向有利方向系统性倾斜」的偏向，并结合上期估计追溯复核结果评估管理层预测准确度。\n【第三方定价机构（Appendix A）】对金融工具采用彭博/路透等第三方定价服务时，须区分交易所活跃报价（Level 1）与模型估值（Level 2/3），针对高风险模型估值须了解定价机构的方法与输入值可靠性，而非盲目照单全收。",
+          "seq": 3
+        },
+        {
           "no": "Cross-Framework Comparison",
           "heading": "US vs. International (ISA/OECD/COSO) & China Context",
           "text": "• Converged in risk-based philosophy with ISA 540 (Revised) and China's CSA 1321.",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official Regulatory / Statutory Source",
           "text": "Official Source (PCAOB Auditing Standards): https://pcaobus.org/oversight/standards/auditing-standards\nStatus: in_force.",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -971,16 +1043,28 @@
           "seq": 1
         },
         {
+          "no": "AU-C 200–330 & SQMS 1/2",
+          "heading": "Private Company US GAAS Framework & Convergence with IAASB ISAs",
+          "text": "【非上市实体审计基石】AICPA 审计准则委员会（ASB）发布的 AU-C 系列（Statements on Auditing Standards, SAS）构成美国非上市公司、私募基金、非营利组织及政府实体适用的公认审计准则（US GAAS）。\n【与 ISA 高度趋同】AU-C 编号与 IAASB 国际审计准则（ISA）一一对应（如 AU-C 200 对应 ISA 200，AU-C 315 对应 ISA 315 2019 修订版引入固有风险光谱，SQMS 1/2 对应 ISQM 1/2 并于 2025 年 12 月 15 日生效）。",
+          "seq": 2
+        },
+        {
+          "no": "AU-C 600 (SAS 149) & AU-C 700/701",
+          "heading": "Group Audits Modernization & Optional Key Audit Matters (KAMs)",
+          "text": "【集团审计新规（SAS 149 / AU-C 600）】与 ISA 600（Revised）同步采用风险导向集团审计框架，取消旧「重要组成部分」机械阈值，强化集团项目合伙人对组成部分审计师的指挥、督导与复核责任。\n【KAM 自愿披露机制】与 PCAOB AS 3101 强制披露 CAM 不同，AU-C 701 仅在客户明确约定或监管要求时才在非上市公司审计报告中沟通关键审计事项（KAM）；且 AU-C 700 不强制要求在报告中披露审计师连续服务年限（Tenure）。",
+          "seq": 3
+        },
+        {
           "no": "Cross-Framework Comparison",
           "heading": "US vs. International (ISA/OECD/COSO) & China Context",
           "text": "• Dual US Audit Regime: Unlike most countries with one unified ISA-based framework, US practice splits between PCAOB (public issuers) and AICPA AU-C (private entities).",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official Regulatory / Statutory Source",
           "text": "Official Source (AICPA Professional Standards): https://www.aicpa-cima.com/\nStatus: in_force.",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -1034,16 +1118,28 @@
           "seq": 1
         },
         {
+          "no": "IRC §11 & §55(b)(2)",
+          "heading": "21% Flat Corporate Rate & 15% Corporate Alternative Minimum Tax (CAMT)",
+          "text": "【21% 联邦企业所得税率（IRC §11）】《2017 年减税与就业法案（TCJA）》将美国联邦企业所得税由最高 35% 累进税率改为 21% 单一比例税率，并废除了原企业替代性最低税。\n【15% CAMT 最低税（IRC §55 & §56A，IRA 2022 新增）】自 2023 纳税年度起，对连续三年平均「调整后财务报表利润（Adjusted Financial Statement Income, AFSI）」超过 10 亿美元的适用公司（Applicable Corporation；若属外资控股跨国集团，还须满足美国境内实体三年平均 AFSI ≥ 1 亿美元）征收 15% 最低税。当暂定最低税（15% × AFSI − CAMT 境外税收抵免）高于常规税负与 BEAT 之和时，差额作为 CAMT 补缴，且可形成永久结转的最低税抵免额度。",
+          "seq": 2
+        },
+        {
+          "no": "IRC §56A (AFSI Adjustments)",
+          "heading": "Key AFSI Adjustments — Depreciation, Pensions & Financial Statement Base",
+          "text": "【会计利润直接挂钩税基】AFSI 以经审计的适用财务报表（AFS，如 SEC Form 10-K 的 US GAAP 或 IFRS 报表）净利润为起点，经特定法定调整得出：\n（1）税法加速折旧回溯调整（§56A(c)(13)）：允许用税法折旧（MACRS/奖励折旧）替代会计折旧，避免制造业因税会折旧时间差误触 CAMT；\n（2）设定受益养老金调整：按税法扣除额而非会计养老金费用计入；\n（3）联营企业与境外子公司：对非合并实体通常仅计入实际分红，对受控外国企业（CFC）按持股比例纳入 AFSI；\n（4）财务报表净经营亏损（FSNOL）：允许结转抵减未来 AFSI，但单年抵减上限为 AFSI 的 80%。",
+          "seq": 3
+        },
+        {
           "no": "Cross-Framework Comparison",
           "heading": "US vs. International (ISA/OECD/COSO) & China Context",
           "text": "• Interaction with ASC 740 & OECD Pillar Two: Both CAMT (IRC §55) and OECD GloBE Pillar Two are 15% book-income minimum taxes, yet CAMT is NOT a Qualified Domestic Minimum Top-up Tax (QDMTT) under Pillar Two due to US tax credit and depreciation adjustments; FASB treats CAMT as a regular AMT (no deferred tax remeasurement).",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official Regulatory / Statutory Source",
           "text": "Official Source (Office of the Law Revision Counsel (U.S. Code)): https://uscode.house.gov/\nStatus: in_force.",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -1096,16 +1192,28 @@
           "seq": 1
         },
         {
+          "no": "IRC §163(j)(1)–(4)",
+          "heading": "30% ATI Cap on Business Interest Deduction & Shift from EBITDA to EBIT",
+          "text": "【30% 利息扣除上限】IRC §163(j) 规定，纳税人当期可税前扣除的净商业利息费用（Business Interest Expense）不得超过：商业利息收入 + 30% × 调整后应纳税所得额（Adjusted Taxable Income, ATI）+ 汽车经销商库存融资利息。\n【EBITDA 到 EBIT 的大幅收紧】2018–2021 纳税年度计算 ATI 时允许加回折旧、摊销与耗竭（近似税法 EBITDA）；自 2022 年起该加回条款到期，ATI 收紧为税法 EBIT 口径，导致高杠杆与重资产制造业企业面临显著的利息扣除受限与递延所得税资产（DTA）确认压力。",
+          "seq": 2
+        },
+        {
+          "no": "IRC §163(j)(2) & (7)",
+          "heading": "Indefinite Carryforward, Small Business Exemption & Real Property Elections",
+          "text": "【无限期结转与小微豁免】当期受限未能扣除的超额商业利息费用可向以后年度无限期结转（Indefinite carryforward），在以后年度 30% 限额有富余时扣除（在 ASC 740 下需评估是否计提 DTA 估值备抵 Valuation Allowance）。\n【豁免与选择性退出】近三年平均年总收入不超过通胀调整门槛（2024 年约 3,000 万美元）的小企业豁免适用；房地产行业与农业企业可不可撤销地选择退出 §163(j) 限制，代价是须放弃部分加速折旧改用 ADS 较长年限直线法折旧。",
+          "seq": 3
+        },
+        {
           "no": "Cross-Framework Comparison",
           "heading": "US vs. International (ISA/OECD/COSO) & China Context",
           "text": "• Comparable to OECD BEPS Action 4 (30% EBITDA interest barrier) and China's thin-capitalization debt-to-equity ratio rule (2:1 / 5:1 under Enterprise Income Tax Law Art. 46).",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official Regulatory / Statutory Source",
           "text": "Official Source (Office of the Law Revision Counsel (U.S. Code)): https://uscode.house.gov/\nStatus: in_force.",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -1158,16 +1266,28 @@
           "seq": 1
         },
         {
+          "no": "IRC §482 & Treas. Reg. §1.482-1",
+          "heading": "Arm's Length Standard, Best Method Rule & Comparability Analysis",
+          "text": "【独立交易原则与最佳方法规则】IRC §482 授权 IRS 在受同一控制的两个或多个实体间重新分配收入、扣除或抵免，以防止避税并清晰反映所得。美国财政部条例（Reg. §1.482）确立「最佳方法规则（Best Method Rule）」，不设僵化方法顺位，而是综合可比性程度与数据/假设可靠性选取最可靠定价方法。\n【有形货物与服务定价法】涵盖可比非受控价格法（CUP）、再销售价格法（RPM）、成本加成法（Cost Plus）、可比利润法（CPM，实务最常用，对应 OECD TNMM）及利润分割法（PSM）；服务交易另设简化服务成本法（SCM）。",
+          "seq": 2
+        },
+        {
+          "no": "IRC §482 (Commensurate with Income) & Reg. §1.482-7",
+          "heading": "Intangibles, Commensurate with Income (CWI) & Cost Sharing Arrangements",
+          "text": "【无形资产与「与所得相称」条款（CWI）】针对高价值知识产权（IP）跨境许可或转让，§482 第二句规定转让定价必须「与该无形资产产生的实际所得相称（Commensurate with the income attributable to the intangible）」，赋予 IRS 依据事后实际盈利大幅事后追溯调整特许权使用费率的权力。\n【成本分摊协议（CSA）与合规罚则】跨国科技与药企常通过 CSA 共同分摊研发成本并按预期收益比例（RAB Share）分享境外 IP 权利，新加入方须支付平台贡献交易（PCT / Buy-in）对价。同期资料须在报税截止日前备妥以豁免 IRC §6662(e) 20%–40% 的转让定价重罚，重大争议可通过双边预约定价安排（APA）提前锁定。",
+          "seq": 3
+        },
+        {
           "no": "Cross-Framework Comparison",
           "heading": "US vs. International (ISA/OECD/COSO) & China Context",
           "text": "• Broadly aligned with the OECD Transfer Pricing Guidelines (CPM ≈ TNMM), though US Reg. §1.482-7 Cost Sharing Arrangements (CSAs) and the statutory 'commensurate with income' rule have distinct US litigation history.",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official Regulatory / Statutory Source",
           "text": "Official Source (Office of the Law Revision Counsel (U.S. Code)): https://uscode.house.gov/\nStatus: in_force.",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -1222,16 +1342,28 @@
           "seq": 1
         },
         {
+          "no": "IRC §951 (Subpart F) & §951A (GILTI)",
+          "heading": "Controlled Foreign Corporations (CFC), Subpart F & GILTI Mechanics",
+          "text": "【CFC 与美国股东界定】当合计持股超过 50%（按表决权或价值）的「美国股东」（单个持股 ≥10% 的美国实体或个人）控制某境外公司时，该公司构成受控外国企业（CFC）。\n【Subpart F 消极所得（§951）】针对 CFC 取得的股息、利息、特许权使用费、关联方转口贸易/服务利润等高度流动性的消极/基侵蚀所得，无论是否分红，美国股东均须在当期全额计入美国应税所得。\n【GILTI 全球无形资产低税所得（§951A）】针对 CFC 除 Subpart F 外的其余积极经营利润，扣除境外有形固定资产（QBAI）10% 常规回报后的全部超额利润，按年合并计入美国股东当期所得征税。",
+          "seq": 2
+        },
+        {
+          "no": "IRC §250, §960(d) & High-Tax Exception",
+          "heading": "§250 50% Deduction (10.5% Effective Rate), 80% FTC Haircut & FDII Companion",
+          "text": "【10.5% 优惠有效税率与 80% 税收抵免打折】美国 C 类公司对 GILTI 所得可享受 IRC §250 下的 50% 专项扣除（使名义有效税率降至 21% × 50% = 10.5%，法定计划于 2026 年后扣除率降至 37.5% 即 13.125%），但仅允许抵免境外已缴所得税的 80%（§960(d)）且不可跨年结转；因此在境外有效税率高于 13.125% 时（80% × 13.125% = 10.5%）通常无需在美补税。\n【高税例外与 FDII 配套】若 CFC 在境外实际税率超过美国 21% 税率的 90%（即 18.9%），可选择适用高税例外（High-Tax Exclusion）免予纳入 GILTI。配套的 §250 FDII（境外来源无形所得）对美国本土出口货物/服务利润给予 37.5% 扣除（13.125% 有效税率），形成「大棒（GILTI）+ 胡萝卜（FDII）」组合。",
+          "seq": 3
+        },
+        {
           "no": "Cross-Framework Comparison",
           "heading": "US vs. International (ISA/OECD/COSO) & China Context",
           "text": "• GILTI vs. OECD Pillar Two: GILTI aggregates CFC income globally ('global blending'), whereas OECD Pillar Two GloBE computes the 15% minimum tax jurisdiction-by-jurisdiction (making GILTI a 'blended CFC tax regime' requiring special Pillar Two allocation).",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official Regulatory / Statutory Source",
           "text": "Official Source (Office of the Law Revision Counsel (U.S. Code)): https://uscode.house.gov/\nStatus: in_force.",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -1280,16 +1412,28 @@
           "seq": 1
         },
         {
+          "no": "IRC §59A(e) & (d)",
+          "heading": "Applicability Thresholds ($500M Receipts & 3% Base Erosion Percentage)",
+          "text": "【适用双门槛】IRC §59A（税基侵蚀和反滥用税，BEAT）针对同时满足两项条件的美国 C 类公司（不含 RIC/REIT/S-Corp）：\n（1）规模门槛：前三个纳税年度合并集团平均年总收入 ≥ 5 亿美元；\n（2）税基侵蚀比例门槛：向境外关联方支付的可扣除「税基侵蚀付款（Base Erosion Payments，如特许权使用费、管理服务费、利息、关联固定资产折旧等）」占全部税前扣除总额的比例 ≥ 3%（银行与注册证券经纪商更严，门槛为 2%）。\n【核心排除项】正常购货形成的销货成本（COGS，含关联采购库存）及符合简化服务成本法（SCM）的无加成关联服务费不计入税基侵蚀付款。",
+          "seq": 2
+        },
+        {
+          "no": "IRC §59A(b)",
+          "heading": "Modified Taxable Income (MTI), 10%/12.5% Rate & Interaction with Tax Credits",
+          "text": "【计算公式与税率阶梯】BEAT 税额 = max(0, BEAT 税率 × 调整后应纳税所得额 MTI − 经调整的常规联邦所得税)。其中 MTI = 常规应纳税所得额 + 当期税基侵蚀扣除额 + 按比例调整的 NOL；BEAT 税率在 2019–2025 年为 10%（金融机构 11%），法定自 2026 年起升至 12.5%（金融机构 13.5%）。\n【研发抵免与支柱二交互】在计算 BEAT 差额时，研发税收抵免（R&D Credit）及部分清洁能源抵免（IRA 2022 后部分豁免）可减轻常规税额被冲减带来的 BEAT 触发风险；在 OECD 支柱二（GloBE）下，BEAT 的跨国税负归属与 QDMTT/IIR 存在复杂叠加效应。",
+          "seq": 3
+        },
+        {
           "no": "Cross-Framework Comparison",
           "heading": "US vs. International (ISA/OECD/COSO) & China Context",
           "text": "• Operates alongside OECD Pillar Two UTPR as a defensive US inbound base-erosion backstop; accounted for as a period cost under ASC 740 (no deferred tax remeasurement).",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official Regulatory / Statutory Source",
           "text": "Official Source (Office of the Law Revision Counsel (U.S. Code)): https://uscode.house.gov/\nStatus: in_force.",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -1337,16 +1481,28 @@
           "seq": 1
         },
         {
+          "no": "Art. 1, 4, 5 & 10–12",
+          "heading": "Saving Clause, Permanent Establishment & Withholding Tax Caps",
+          "text": "【美国特有「保留条款」（Saving Clause, Art. 1(4)）】美国税收协定范本（2016 版）的核心特色在于明文保留美国对其公民和居民按国内法全球征税的权利，即便条约其他条款另有规定亦不豁免（仅养老金、社会保障等极少数例外）。\n【常设机构（Art. 5）与预提税上限（Art. 10–12）】常规建筑工程常设机构门槛为 12 个月；股息预提税一般封顶 15%（控股 ≥10% 满 12 个月降至 5%），利息与特许权使用费在多数发达国家协定中降至 0%（但受「特殊税制 Special Tax Regime」条款制约，若缔约对方对利息/特许权给予超低税优惠则取消 0% 待遇）。",
+          "seq": 2
+        },
+        {
+          "no": "Art. 22 (Limitation on Benefits — LOB)",
+          "heading": "Strict Anti-Treaty-Shopping Rules (LOB) vs. OECD Principal Purpose Test (PPT)",
+          "text": "【客观刚性 LOB 条款】区别于 OECD 多边公约（MLI）广泛采用的主观「主要目的测试（PPT）」，美国协定体系坚持以高度客观、细致的「利益限制条款（Limitation on Benefits, Art. 22）」防范择协避税（Treaty Shopping）。\n【主要合格路径】境外实体必须满足以下客观测试之一方可享受美方协定减免：（1）公开上市股票主要交易测试（Publicly Traded Test）；（2）所有权与税基侵蚀双测试（Ownership & Base Erosion Test，通常要求 ≥50% 股权归缔约国合格居民且向非合格方支付扣除额 <50%）；（3）积极贸易或经营测试（Active Trade or Business Test）；（4）衍生利益测试（Derivative Benefits Test）；或向 IRS 申请自由裁量救济。",
+          "seq": 3
+        },
+        {
           "no": "Cross-Framework Comparison",
           "heading": "US vs. International (ISA/OECD/COSO) & China Context",
           "text": "• Diverges from the OECD Model Tax Convention primarily through its strict objective LOB article (vs. OECD Principal Purpose Test — PPT) and citizenship-based Saving Clause.",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official Regulatory / Statutory Source",
           "text": "Official Source (US Department of the Treasury): https://home.treasury.gov/policy-issues/tax-policy/treaties\nStatus: in_force.",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -1409,16 +1565,28 @@
           "seq": 1
         },
         {
+          "no": "SOX Sec. 101, 201 & 301",
+          "heading": "PCAOB Oversight, Auditor Independence & Independent Audit Committee",
+          "text": "【终结行业自律（Sec. 101–107）】SOX 法案设立受 SEC 监管的 PCAOB，对所有审计美股上市公司的国内外会计师事务所实施强制注册、定期质量检查与执法惩戒。\n【严禁九类非审计服务与合伙人轮换（Sec. 201–203）】明令禁止审计师为同一审计客户提供簿记、财务系统设计、评估精算、内审外包、管理职能等九类非鉴证服务；主审合伙人与复核合伙人强制每 5 年轮换一次。\n【审计委员会独立性（Sec. 301）】要求上市公司审计委员会全部由独立董事组成，直接负责聘任、定酬与监督外部审计师，并须建立匿名财务舞弊举报通道（Whistleblower Channel）。",
+          "seq": 2
+        },
+        {
+          "no": "SOX Sec. 302, 404, 802 & 906",
+          "heading": "Executive Certifications, ICFR Dual Attestation & Criminal Penalties",
+          "text": "【CEO/CFO 双重签字认证（Sec. 302 & 906）】Sec. 302 要求 CEO 与 CFO 在每份 10-K/10-Q/20-F 中声明已审阅报告、无重大虚假陈述且已评估披露控制有效性；Sec. 906 设定严厉刑事责任——明知报告不合规仍签字最高可判 10 年监禁与 100 万美元罚金，故意违规最高可判 20 年监禁与 500 万美元罚金。\n【内控双鉴证（Sec. 404(a) & 404(b)）】404(a) 要求全部上市公司管理层每年评估并报告财务报告内部控制（ICFR）有效性；404(b) 要求加速申报人（Accelerated & Large Accelerated Filers，不含新兴成长公司 EGC）由外部审计师按 PCAOB AS 2201 出具独立内控审计意见。\n【销毁底稿重罪与薪酬追回（Sec. 802 & 304）】故意销毁、篡改审计工作底稿或财务记录最高可判 20 年监禁（Sec. 802）；因不当行为导致财务重述的，CEO/CFO 须退回过去 12 个月奖金与股权激励收益（Sec. 304，后经 Dodd-Frank Sec. 954 扩展为无过错强制 Clawback 规则）。",
+          "seq": 3
+        },
+        {
           "no": "Cross-Framework Comparison",
           "heading": "US vs. International (ISA/OECD/COSO) & China Context",
           "text": "• Global Ripple Effect: SOX 404 catalyzed China's《企业内部控制基本规范》&《企业内部控制审计指引》(C-SOX) and Japan's J-SOX, making COSO ICIF the de facto global ICFR benchmark.",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official Regulatory / Statutory Source",
           "text": "Official Source (SEC / U.S. Congress): https://www.sec.gov/rules-regulations/2003/03/managements-report-internal-control-over-financial-reporting-certification-disclosure-exchange-act\nStatus: in_force.",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -1473,16 +1641,28 @@
           "seq": 1
         },
         {
+          "no": "Securities Act of 1933 (Sec. 5, 11 & 12)",
+          "heading": "Primary Market Registration, Form S-1/F-1 & Strict Liability for Misstatements",
+          "text": "【发行注册制核心（1933 年证券法）】规范一级市场证券公开发行，确立「无注册、不发行（Sec. 5）」原则（除非符合 Reg D 私募、Rule 144A 合格机构买家或 Reg S 境外发行等豁免条件）。美国本土公司通过 Form S-1、外国私人发行人（FPI，含中概股）通过 Form F-1 向 SEC 提交招股说明书并接受多轮问询。\n【Sec. 11 严格赔偿责任】若生效的注册声明存在重大虚假陈述或重大遗漏，发行人承担无过错严格责任，董事、高管、承销商及签字审计师则须证明已履行「合理尽职调查（Due Diligence Defense）」方能免责。",
+          "seq": 2
+        },
+        {
+          "no": "Securities Exchange Act of 1934 (Sec. 10(b), 10A, 13 & 16)",
+          "heading": "Periodic Reporting (10-K/10-Q/8-K/20-F), Rule 10b-5 Anti-Fraud & Sec. 10A",
+          "text": "【持续信息披露体系（1934 年证券交易法）】规范二级市场交易与 SEC 设立：美国本土上市公司须提交年报 Form 10-K、季报 Form 10-Q 及重大事件临时报告 Form 8-K（通常 4 个工作日内）；外国私人发行人提交年报 Form 20-F 与临时报告 Form 6-K。\n【Rule 10b-5 反欺诈核心武器】禁止在证券买卖中实施任何欺诈手段、重大虚假陈述或内幕交易，是 SEC 执法与美股证券集体诉讼的核心法律依据。\n【Sec. 10A 审计师强制上报】要求审计师在发现可能对财务报表产生重大影响的违法行为且管理层/董事会未采取及时补救措施时，必须向董事会正式报告，并在 1 个工作日内直接上报 SEC。",
+          "seq": 3
+        },
+        {
           "no": "Cross-Framework Comparison",
           "heading": "US vs. International (ISA/OECD/COSO) & China Context",
           "text": "• Critical for Cross-Border Issuers: Since 2007, Foreign Private Issuers (including US-listed Chinese/European companies) may file Form 20-F using IFRS as issued by the IASB without US GAAP reconciliation, while still complying with SOX 302/404 and PCAOB audit standards.",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official Regulatory / Statutory Source",
           "text": "Official Source (U.S. Securities and Exchange Commission (SEC)): https://www.sec.gov/rules-regulations/2003/03/managements-report-internal-control-over-financial-reporting-certification-disclosure-exchange-act\nStatus: in_force.",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -1537,16 +1717,28 @@
           "seq": 1
         },
         {
+          "no": "Reg. S-X Art. 2, 3 & 10",
+          "heading": "Auditor Independence (Rule 2-01), Comparative Periods & Interim Statements",
+          "text": "【审计师独立性总纲（Rule 2-01）】规定「理性投资者测试（Reasonable Investor Test）」作为独立性总标准，细化财务利益、雇佣关系、业务关系及非审计服务红线，与 PCAOB 独立性规则共同构成美股审计红线。\n【比较报表期间（Art. 3）】一般上市公司须列报 2 年期经审计资产负债表及 3 年期经审计利润表、综合收益表、现金流量表与股东权益变动表（EGC 首次 IPO 及小型报告公司 SRC 可缩减为 2 年）。\n【中期简明报表（Art. 10）】规范 Form 10-Q 季度简明财务报表的列报与附注省略边界，要求披露季节性影响与自上年度末以来的重大变动。",
+          "seq": 2
+        },
+        {
+          "no": "Reg. S-X Rule 3-05, 3-09, 4-08 & Art. 11",
+          "heading": "Significant Acquisitions (Rule 3-05), Equity Investees (3-09) & Pro Forma (Art. 11)",
+          "text": "【重大并购标的财务报表（Rule 3-05）与备考报表（Art. 11）】收购业务按投资测试（Investment Test）、资产测试（Asset Test）与收入/利润测试（Income Test）三项重要性指标判定：最高测试值 >20% 须披露标的 1 年审计报表，>40% 须披露 2 年审计报表，并同步依据 Art. 11 编制模拟合并备考财务信息（Pro Forma Financial Information，含交易会计调整与可选管理层协同调整）。\n【重大联营企业（Rule 3-09）与受限净资产（Rule 4-08(e)）】当单个权益法被投资方投资或损益占比超 20% 时，须单独报送该被投资方的经审计财务报表；当子公司受限净资产（含跨境外汇/分红限制）超合并净资产 25% 时，须在 Schedule I 披露母公司单独简明财务报表（中概股 VIE 架构高频触发项）。",
+          "seq": 3
+        },
+        {
           "no": "Cross-Framework Comparison",
           "heading": "US vs. International (ISA/OECD/COSO) & China Context",
           "text": "• Bridges FASB ASC and SEC filings: Even when a company follows US GAAP (or IASB IFRS on Form 20-F), SEC Regulation S-X dictates financial statement age, significant acquiree financials, and auditor independence.",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official Regulatory / Statutory Source",
           "text": "Official Source (SEC / eCFR (17 CFR Part 210)): https://www.sec.gov/rules-regulations/2003/03/managements-report-internal-control-over-financial-reporting-certification-disclosure-exchange-act\nStatus: in_force.",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -1604,16 +1796,28 @@
           "seq": 1
         },
         {
+          "no": "Reg. S-K Item 10(e) & Item 303 (MD&A)",
+          "heading": "Non-GAAP Financial Measures & Management's Discussion and Analysis (MD&A)",
+          "text": "【Non-GAAP 指标严监管（Item 10(e) & C&DIs）】上市公司披露 Adjusted EBITDA、Non-GAAP EPS 等非公认会计指标时，必须遵守四项铁律：（1）最直接可比的 GAAP 指标必须置于同等或更显著位置（Equal or Greater Prominence）；（2）提供清晰的定量调节表（Reconciliation）；（3）阐明管理层使用理由与对投资者的有用性；（4）严禁剔除正常、经常性现金经营费用或采用定制收入确认口径（Tailored Accounting）。\n【管理层讨论与分析（Item 303 MD&A）】要求从管理层视角分析经营成果、流动性与资本来源、重大表外安排及已知趋势与不确定性，重点披露「关键会计估计（Critical Accounting Estimates）」的敏感性与不确定性，避免机械复述会计政策。",
+          "seq": 2
+        },
+        {
+          "no": "Reg. S-K Item 105, 106, 402 & 404",
+          "heading": "Risk Factors, Cybersecurity (Item 106), Executive Compensation & Related Parties",
+          "text": "【风险因素（Item 105）与网络安全新规（Item 106）】风险因素超过 15 页须附摘要，禁止空泛套话；2023 年生效的 Item 106 要求在年报披露网络安全风险管理流程与董事会监督职责，并在认定发生重大网络安全事件后 4 个工作日内通过 Form 8-K Item 1.05 强制披露。\n【高管薪酬与关联交易（Item 402 & 404）】Item 402 要求详尽披露高管薪酬表（Summary Compensation Table）、CEO 与员工中位数薪酬比（Pay Ratio）、薪酬与业绩挂钩表（Pay Versus Performance）及财务重述薪酬追回政策（Clawback）；Item 404 要求披露金额超过 12 万美元的关联方交易。",
+          "seq": 3
+        },
+        {
           "no": "Cross-Framework Comparison",
           "heading": "US vs. International (ISA/OECD/COSO) & China Context",
           "text": "• Item 303 MD&A parallels IFRS Practice Statement 1 (Management Commentary), while Item 10(e) Non-GAAP rules parallel IFRS 18's new Management-Defined Performance Measures (MPMs).",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official Regulatory / Statutory Source",
           "text": "Official Source (SEC / eCFR (17 CFR Part 229)): https://www.sec.gov/rules-regulations/2003/03/managements-report-internal-control-over-financial-reporting-certification-disclosure-exchange-act\nStatus: in_force.",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -1675,16 +1879,28 @@
           "seq": 1
         },
         {
+          "no": "15 U.S.C. §78dd-1 to §78dd-3",
+          "heading": "Anti-Bribery Provisions — Scope, Corrupt Intent & Third-Party Liability",
+          "text": "【反贿赂条款核心要件】FCPA 禁止美股发行人（含通过 ADR 在美上市的外国公司）、美国本土主体及在美国境内实施相关行为的外国主体，为获取或维持业务，向「外国政府官员（Foreign Officials，司法实践广义涵盖国有企业高管与公立医院医生）」行贿或提供任何有价物（Anything of value，不限现金，含豪华招待、慈善捐赠、安排亲属就业等）。\n【第三方代理穿透追责】即便通过当地经销商、咨询顾问或合资伙伴间接行贿，只要公司对行贿存在「明知（Knowing，含蓄意回避查证的 Conscious Avoidance / Head-in-the-Sand）」即构成违法；仅对极窄范围的「疏通费（Facilitating Payments，加速例行非裁量政务）」保留法定抗辩（但须如实入账且在英国《反贿赂法》等多数辖区仍属违法）。",
+          "seq": 2
+        },
+        {
+          "no": "15 U.S.C. §78m(b)(2) (Accounting Provisions)",
+          "heading": "Books and Records & Internal Accounting Controls — Strict SEC Civil Enforcement",
+          "text": "【会计条款双支柱（仅适用于 SEC 发行人）】FCPA 会计条款不要求证明存在境外行贿行为即可独立触发 SEC 执法：\n（1）账簿与记录条款（Books and Records）：要求以合理细节准确、公允地反映资产交易与处置，将贿赂伪装为「咨询费」「营销费」「差旅费」即直接违法；\n（2）内部会计控制条款（Internal Accounting Controls）：要求建立足以合理保证交易经管理层授权、按 GAAP 记录并定期核对资产的内控体系。\n【DOJ 与 SEC 联合执法】司法部（DOJ）主导刑事追诉与暂缓起诉协议（DPA/NPA），SEC 主导民事没收违法所得（Disgorgement）与高额罚款；企业主动自查披露与有效合规体系可依据 DOJ 企业执法政策争取大幅减免。",
+          "seq": 3
+        },
+        {
           "no": "Cross-Framework Comparison",
           "heading": "US vs. International (ISA/OECD/COSO) & China Context",
           "text": "• Directly reinforces COSO Internal Control, FATF anti-corruption/AML standards, and OECD MNE Guidelines Chapter VII (Combating Bribery), with major compliance impact on multinational subsidiaries and US-listed foreign issuers.",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official Regulatory / Statutory Source",
           "text": "Official Source (SEC & DOJ FCPA Resource Guide): https://www.sec.gov/spotlight/fcpa/fcpa-resource-guide.pdf\nStatus: in_force.",
-          "seq": 3
+          "seq": 5
         }
       ]
     }

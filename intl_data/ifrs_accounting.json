@@ -241,22 +241,34 @@
           "seq": 1
         },
         {
+          "no": "IFRS 2.10–29 (Equity-Settled)",
+          "heading": "Equity-Settled Share-Based Payments — Grant Date Fair Value & Vesting Conditions",
+          "text": "【权益结算股份支付计量】向雇员授予股票期权或限制性股票（RSU）按「授予日（Grant Date）」权益工具公允价值计量，在等待期内分期计入费用与权益，且后续不因股价波动重估。\n【三类条件差异处理】\n（1）服务条件与非市场业绩条件（如净利润/营收达标）：不纳入授予日公允价值估值，而在每个资产负债表日按最佳估计可行权数量动态调整累计费用；\n（2）市场条件（如股价目标、TSR 排名）与非可行权条件：直接纳入授予日公允价值估算；只要满足服务与非市场条件，即使市场条件最终未达成亦不得冲回已确认费用。\n【分期行权（Graded Vesting）】IFRS 2 强制要求将分期归属的激励视为多批独立授予，采用加速摊销法（Front-loaded）确认费用（US GAAP ASC 718 允许选择直线法）。",
+          "seq": 2
+        },
+        {
+          "no": "IFRS 2.30–43 (Cash-Settled & Modifications)",
+          "heading": "Cash-Settled SARs, Modifications, Cancellations & Group Schemes",
+          "text": "【现金结算股份支付（如股票增值权 SARs）】在每个报告期末及结算日均须按最新公允价值重新计量负债，公允价值变动全部计入当期损益。\n【条款修改与取消加速行权】有利修改（如调低行权价）须将增量公允价值在剩余等待期内追加确认；不利修改一般忽略（继续按原授予日公允价值确认）；雇主主动取消或结算激励视为「加速行权（Acceleration of Vesting）」，立即将剩余未确认费用全额计入当期损益。",
+          "seq": 3
+        },
+        {
           "no": "History",
           "heading": "Standard History & Amendments",
           "text": "In February 2004 the International Accounting Standards Board (Board) issued IFRS 2 Share‑based Payment. The Board amended IFRS 2 to clarify its scope in January 2008 and to incorporate the guidance contained in two related Interpretations (IFRIC 8 Scope of IFRS 2 and IFRIC 11 IFRS 2—Group and Treasury Share Transactions) in June 2009.\n\nIn June 2016 the Board issued Classification and Measurement of Share-based Payment Transactions (Amendments to IFRS 2). This amended IFRS 2 to clarify the accounting for (a) the effects of vesting and non-vesting conditions on the measurement of cash-settled share-based payments; (b) share-based payment transactions with a net settlement feature for withholding tax obligations; and (c) a modification to the terms and conditions of a share-based payment that changes the classification of the transaction from cash-settled to equity-settled.\n\nOther Standards have made minor consequential amendments to IFRS 2. They include IFRS 10 Consolidated Financial Statements (issued May 2011), IFRS 11 Joint Arrangements (issued May 2011), IFRS 13 Fair Value Measurement (issued May 2011), Annual Improvements to IFRSs 2010–2012 Cycle (issued December 2013), IFRS 9 Financial Instruments (issued July 2014), Amendments to References to the Conceptual Framework in IFRS Standards (issued March 2018) and Definition of Material (Amendments to IAS 1 and IAS 8) (issued October 2018).",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Support",
           "heading": "Related Projects & Implementation Support",
           "text": "[Related completed projects]\n• Classification and Measurement of Share-based Payment Transactions\n• Definition of 'Vesting Condition' (Amendments to IFRS 2)\n• Group Cash-settled Share-based Payment Transactions (Amendments to IFRS 2)\n• Share-based Payment—Sources of Accounting Complexity\n• Special Purpose Acquisition Companies (SPAC): Accounting for Warrants at Acquisition\n• Vesting Conditions and Cancellations (Amendments to IFRS 2)\n\n[Implementation support]\n• IFRS 2 supporting material",
-          "seq": 3
+          "seq": 5
         },
         {
           "no": "References",
           "heading": "Official Text Link & Public Practical Guidance",
           "text": "Official IFRS Foundation Page (English): https://www.ifrs.org/issued-standards/list-of-standards/ifrs-2-share-based-payment/\nAccess Note: Free access to the unaccompanied text of IFRS Accounting Standards on ifrs.org requires a free registered IFRS.org account; Basis for Conclusions and Illustrative Examples require an IFRS Digital Subscription.\nPublic Companion Overview: KPMG Insights into IFRS — An Overview (Sept 2026): https://assets.kpmg.com/content/dam/kpmgsites/xx/pdf/ifrg/2026/isg-2026-insights-an-overview.pdf\nKPMG IFRS Accounting Toolkit (Standard Handbooks): https://kpmg.com/xx/en/what-we-do/services/audit/corporate-reporting-institute/ifrs/toolkit.html",
-          "seq": 4
+          "seq": 6
         }
       ],
       "cited_codes": [
@@ -590,52 +602,64 @@
           "seq": 1
         },
         {
+          "no": "IFRS 7.6–30 (Balance Sheet & Hedge)",
+          "heading": "Significance of Financial Instruments, Credit Risk & Hedge Accounting Disclosures",
+          "text": "【分类与公允价值披露】IFRS 7 要求按金融资产/负债类别（AC、FVOCI、FVTPL）披露账面价值、重分类影响、担保抵押品及抵销总额/净额桥接表（与 ASC 210-20 趋同），并披露按摊余成本计量工具的公允价值及层级。\n【套期会计全景披露】要求详细披露风险管理策略、套期工具名义金额与平均价格、被套期项目敞口、套期无效部分及从套期储备重分类至损益的金额。",
+          "seq": 2
+        },
+        {
+          "no": "IFRS 7.31–42 (Risk Nature, ECL & Supplier Finance)",
+          "heading": "Credit (ECL Rollforward), Liquidity (Maturity) & Market Risk Sensitivity",
+          "text": "【三大金融风险定量与定性披露】\n（1）信用风险（IFRS 7.35A–35N）：披露三阶段预期信用损失（ECL）减值准备期初期末调节表（含阶段一/二/三迁徙与核销）、信用风险评级分布、前瞻性宏观经济假设及最大信用敞口；\n（2）流动性风险（IFRS 7.39）：披露非衍生与衍生金融负债按合同未折现现金流的到期期限分析表；\n（3）市场风险（IFRS 7.40）：披露利率、汇率及商品价格合理可能变动的定量敏感性分析（或 VaR 分析）。\n【供应链融资新规（2023 修订，2024 生效）】同步 IAS 7 要求在流动性风险附注中披露供应链融资（反向保理）安排的关键条款与集中度风险。",
+          "seq": 3
+        },
+        {
           "no": "History 1",
           "heading": "Standard History & Amendments",
           "text": "In April 2001 the International Accounting Standards Board (Board) adopted IAS 30 Disclosures in the Financial Statements of Banks and Similar Financial Institutions, which had originally been issued by the International Accounting Standards Committee in August 1990.\n\nIn August 2005 the Board issued IFRS 7 Financial Instruments, which replaced IAS 30 and carried forward the disclosure requirements in IAS 32 Financial Instruments: Disclosure and Presentation. IAS 32 was subsequently renamed as IAS 32 Financial Instruments: Presentation. IAS 1 Presentation of Financial Statements (as revised in 2007) amended the terminology used throughout IFRS, including IFRS 7. In March 2009 the IASB enhanced the disclosures about fair value and liquidity risks in IFRS 7.\n\nThe Board also amended IFRS 7 to reflect that a new financial instruments Standard was issued—IFRS 9 Financial Instruments, which related to the classification of financial assets and financial liabilities.",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "History 2",
           "heading": "Standard History & Amendments",
           "text": "IFRS 7 was also amended in October 2010 to require entities to supplement disclosures for all transferred financial assets that are not derecognised where there has been some continuing involvement in a transferred asset. The Board amended IFRS 7 in December 2011 to improve disclosures in netting arrangements associated with financial assets and financial liabilities.\n\nIn May 2017 when IFRS 17 Insurance Contracts was issued, it added disclosure requirements for when an entity applies an exemption for specified treasury shares or for an entity’s own repurchased financial liabilities in specific circumstances.\n\nIn September 2019 the Board amended IFRS 9 and IAS 39 by issuing Interest Rate Benchmark Reform to provide specific exceptions to hedge accounting requirements in IFRS 9 and IAS 39 for (a) highly probable requirement; (b) prospective assessments; (c) retrospective assessment (IAS 39 only); and (d) separately identifiable risk components. Interest Rate Benchmark Reform also amended IFRS 7 to add specific disclosure requirements for hedging relationships to which an entity applies the exceptions in IFRS 9 or IAS 39.",
-          "seq": 3
+          "seq": 5
         },
         {
           "no": "History 3",
           "heading": "Standard History & Amendments",
           "text": "In August 2020 the Board issued Interest Rate Benchmark Reform―Phase 2 which amended requirements in IFRS 9, IAS 39, IFRS 7, IFRS 4 and IFRS 16 relating to:\n\nchanges in the basis for determining contractual cash flows of financial assets, financial liabilities and lease liabilities;\n\nhedge accounting; and",
-          "seq": 4
+          "seq": 6
         },
         {
           "no": "History 4",
           "heading": "Standard History & Amendments",
           "text": "disclosures.\n\nThe Phase 2 amendments apply only to changes required by the interest rate benchmark reform to financial instruments and hedging relationships.\n\nIn April 2024 the Board issued IFRS 18 Presentation and Disclosure in Financial Statements and carried over from IAS 1 to IFRS 7 disclosure requirements on puttable financial instruments classified as equity instruments in accordance with IAS 32 and disclosure requirements for financial instruments reclassified between financial liabilities and equity.",
-          "seq": 5
+          "seq": 7
         },
         {
           "no": "History 5",
           "heading": "Standard History & Amendments",
           "text": "In May 2024, the Board issued Amendments to the Classification and Measurement of Financial Instruments which amended requirements in IFRS 9 and IFRS 7 relating to:\n\nfinancial liabilities settled using an electronic payment system;\n\nthe assessment of the contractual cash flow characteristics of financial assets; and",
-          "seq": 6
+          "seq": 8
         },
         {
           "no": "History 6",
           "heading": "Standard History & Amendments",
           "text": "disclosures.\n\nIn December 2024 the Board issued Contracts Referencing Nature-dependent Electricity to require an entity to provide additional disclosures about its contracts referencing nature-dependent electricity.\n\nOther Standards have made minor amendments to IFRS 7. They include Limited Exemption from Comparative IFRS 7 Disclosures for First-time Adopters (Amendments to IFRS 1) (issued January 2010), Improvements to IFRSs (issued May 2010), IFRS 10 Consolidated Financial Statements (issued May 2011), IFRS 11 Joint Arrangements (issued May 2011), IFRS 13 Fair Value Measurement (issued May 2011), Presentation of Items of Other Comprehensive Income (Amendments to IAS 1) (issued June 2011), Mandatory Effective Date and Transition Disclosures (Amendments to IFRS 9 (2009), IFRS 9 (2010) and IFRS 7) (issued December 2011), Investment Entities (Amendments to IFRS 10, IFRS 12 and IAS 27) (issued October 2012), IFRS 9 Financial Instruments (Hedge Accounting and amendments to IFRS 9, IFRS 7 and IAS 39) (issued November 2013), Annual Improvements to IFRSs 2012–2014 Cycle (issued September 2014), Disclosure Initiative (Amendments to IAS 1) (issued December 2014), IFRS 16 Leases (issued January 2016), Annual Improvements to IFRS Standards 2014–2016 Cycle (issued December 2016) and Amendments to IFRS 17 (issued June 2020), Disclosure of Accounting Policies (issued February 2021), Supplier Finance Arrangements (Amendments to IAS 7 and IFRS 7) (issued May 2023) and Annual Improvements to IFRS Accounting Standards—Volume 11 (issued July 2024).",
-          "seq": 7
+          "seq": 9
         },
         {
           "no": "Support",
           "heading": "Related Projects & Implementation Support",
           "text": "[Related active projects]\n• Financial Instruments with Characteristics of Equity\n• Post-implementation Review of IFRS 9—Hedge Accounting\n• Video: Post-implementation Review of hedge accounting requirements\n\n[Related completed projects]\n• Amendments to the Classification and Measurement of Financial Instruments\n• Annual Improvements to IFRS Accounting Standards—Disclosure of Deferred Difference between Fair Value and Transaction Price (Amendments to Guidance on implementing IFRS 7)\n• Annual Improvements to IFRS Accounting Standards—Gain or Loss on Derecognition (Amendments to IFRS 7)\n• Annual Improvements to IFRS Accounting Standards—Introduction and Credit Risk Disclosures (Amendments to Guidance on implementing IFRS 7)\n• Applicability of the Offsetting Amendments to IFRS 7 to Condensed Interim Financial Statements (Amendments to IFRS 7)\n• Disclosures—Transfers of Financial Assets (Amendments to IFRS 7)\n• IBOR Reform and its Effects on Financial Reporting—Phase 2\n• IFRS Accounting Taxonomy Update—Amendments to IAS 12, IAS 21, IAS 7 and IFRS 7\n• IFRS Accounting Taxonomy Update—Common Practice (Financial Instruments) and General Improvements\n• IFRS Accounting Taxonomy Update—Contracts Referencing Nature-dependent Electricity\n• IFRS Accounting Taxonomy Update—Subsidiaries without Public Accountability: Disclosures, Amendments to IFRS 7 and IFRS 9 and Annual Improvements\n• IFRS Taxonomy Update—Interest Rate Benchmark Reform (Amendments to IFRS 9, IAS 39 and IFRS 7)\n• IFRS Taxonomy Update—Interest Rate Benchmark Reform—Phase 2\n• Improving Disclosures about Financial Instruments (Amendments to IFRS 7)\n• Limited Exemption from Capital Comparative (Amendments to IFRS 1)\n• Offsetting Financial Assets and Financial Liabilities (Amendments to IFRS 7)\n• Post-implementation Review of IFRS 9—Impairment\n• Power Purchase Agreements\n• Reclassification of Financial Assets (Amendments to IAS 39 and IFRS 7)\n• Servicing Contracts (Amendments to IFRS 7)\n• Supplier Finance Arrangements\n• Supply Chain Financing Arrangements—Reverse Factoring\n• Understand and apply the new amendments for nature-dependent electricity contracts\n• Video: IASB Member Ann Tarca explains proposed changes to IFRS Accounting Taxonomy 2023",
-          "seq": 8
+          "seq": 10
         },
         {
           "no": "References",
           "heading": "Official Text Link & Public Practical Guidance",
           "text": "Official IFRS Foundation Page (English): https://www.ifrs.org/issued-standards/list-of-standards/ifrs-7-financial-instruments-disclosures/\nAccess Note: Free access to the unaccompanied text of IFRS Accounting Standards on ifrs.org requires a free registered IFRS.org account; Basis for Conclusions and Illustrative Examples require an IFRS Digital Subscription.\nPublic Companion Overview: KPMG Insights into IFRS — An Overview (Sept 2026): https://assets.kpmg.com/content/dam/kpmgsites/xx/pdf/ifrg/2026/isg-2026-insights-an-overview.pdf",
-          "seq": 9
+          "seq": 11
         }
       ],
       "cited_codes": [
@@ -1133,22 +1157,34 @@
           "seq": 1
         },
         {
+          "no": "IFRS 13.9–33 (Core Measurement)",
+          "heading": "Exit Price, Principal Market, Non-Financial Highest & Best Use & Own Credit",
+          "text": "【统一公允价值框架】IFRS 13 定义公允价值为计量日市场参与者之间有序交易中出售资产收到或转移负债支付的脱手价格（Exit Price）。优先采用主要市场（Principal Market）报价，无主要市场时采用最有利市场；交易费用不调整公允价值。\n【负债不履约风险与最佳用途】负债公允价值计量必须反映主体自身的不履约风险（Non-Performance Risk，含自身信用风险）；非金融资产按物理可能、法律允许、财务可行的「最佳用途（Highest and Best Use）」估值。",
+          "seq": 2
+        },
+        {
+          "no": "IFRS 13.61–99 (Hierarchy & Quantitative Sensitivity)",
+          "heading": "Three-Level Hierarchy, Day-1 Profit Restriction & Level 3 Disclosures",
+          "text": "【三层公允价值层级】Level 1（活跃市场相同资产未经调整报价，严禁大宗折价 Blockage Factor）、Level 2（直接或间接可观察输入值）、Level 3（不可观察输入值），整体层级由对计量有重大影响的最低层级输入值决定。\n【首日损益限制与 Level 3 敏感性】当交易价格与估值模型公允价值存在差异时，IFRS 13/IFRS 9 严格限制仅在公允价值基于活跃市场报价或全部采用可观察数据的估值技术时方可确认首日损益（否则递延）。对持续性 Level 3 金融工具，IFRS 13.93(h)(ii) 强制要求披露改变不可观察假设的「定量敏感性分析」（US GAAP ASC 820 仅要求定性描述）。",
+          "seq": 3
+        },
+        {
           "no": "History",
           "heading": "Standard History & Amendments",
           "text": "In May 2011 the International Accounting Standards Board issued IFRS 13 Fair Value Measurement. IFRS 13 defines fair value and replaces the requirement contained in individual Standards.\n\nOther Standards have made minor consequential amendments to IFRS 13. They include IAS 19 Employee Benefits (issued June 2011), Annual Improvements to IFRSs 2011–2013 Cycle (issued December 2013), IFRS 9 Financial Instruments (issued July 2014), IFRS 16 Leases (issued January 2016), IFRS 18 Presentation and Disclosure in Financial Statements (issued April 2024) and IFRS 19 Subsidiaries without Public Accountability: Disclosures (issued in May 2024).",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Support",
           "heading": "Related Projects & Implementation Support",
           "text": "[Related completed projects]\n• Disclosure Initiative—Targeted Standards-level Review of Disclosures\n• Discount Rates\n• Fair Value Measurement\n• Fair Value Measurement: Unit of Account (Amendments to IFRS 13)\n• IFRS Taxonomy Update—Common Practice (IFRS 13)\n• Post-implementation Review of IFRS 13 Fair Value Measurement\n• Recoverable Amount Disclosures for Non-financial Assets (Amendments to IAS 36)\n• Scope of Paragraph 52 (Portfolio Exception)\n• Short-term Receivables and Payables (Amendments to IFRS 13)\n\n[Related IFRS Standards]\n• IAS 40 Investment Property\n• IAS 41 Agriculture\n• IFRS 9 Financial Instruments\n\n[Implementation support]\n• IFRS 13 supporting material",
-          "seq": 3
+          "seq": 5
         },
         {
           "no": "References",
           "heading": "Official Text Link & Public Practical Guidance",
           "text": "Official IFRS Foundation Page (English): https://www.ifrs.org/issued-standards/list-of-standards/ifrs-13-fair-value-measurement/\nAccess Note: Free access to the unaccompanied text of IFRS Accounting Standards on ifrs.org requires a free registered IFRS.org account; Basis for Conclusions and Illustrative Examples require an IFRS Digital Subscription.\nPublic Companion Overview: KPMG Insights into IFRS — An Overview (Sept 2026): https://assets.kpmg.com/content/dam/kpmgsites/xx/pdf/ifrg/2026/isg-2026-insights-an-overview.pdf\nKPMG IFRS Accounting Toolkit (Standard Handbooks): https://kpmg.com/xx/en/what-we-do/services/audit/corporate-reporting-institute/ifrs/toolkit.html",
-          "seq": 4
+          "seq": 6
         }
       ],
       "cited_codes": [
@@ -1507,28 +1543,40 @@
           "seq": 1
         },
         {
+          "no": "IFRS 17.14–44 (GMM & CSM)",
+          "heading": "General Measurement Model (GMM), Contractual Service Margin (CSM) & Onerous Contracts",
+          "text": "【通用计量模型（GMM / 积木法）】IFRS 17（2023 年生效，全面取代 IFRS 4）要求按「合同组合（Portfolio）+ 盈利性三档（初始亏损、无显著可能变为亏损、其余）+ 年度群组（Annual Cohort）」分组计量保险合同负债，由两大模块构成：\n（1）履约现金流（Fulfilment Cash Flows, FCF）= 未来现金流无偏概率加权现值（按现行折现率）+ 非金融风险调整（Risk Adjustment, RA）；\n（2）合同服务边际（Contractual Service Margin, CSM）：代表未赚取利润，在保险责任期内随保险服务提供（按保额/覆盖单元 Coverage Units）系统释放确认为保险服务收入；若合同组初始即亏损，严禁确认负 CSM，亏损全额立即计入当期损益。",
+          "seq": 2
+        },
+        {
+          "no": "IFRS 17.45–71 (VFA, PAA & Presentation)",
+          "heading": "Variable Fee Approach (VFA), Premium Allocation Approach (PAA) & P&L Split",
+          "text": "【浮动收费法（VFA）】适用于具有直接参与分红特征的寿险合同（如分红险、投连险），底层资产公允价值变动中归属保险人的份额直接调整 CSM 而非立即冲击当期利润表。\n【保费分配法（PAA）】针对保障期 ≤1 年的短期产险/意外险合同提供的简化模型（类似未赚保费准备金），大幅降低财险公司实施复杂度。\n【利润表结构巨变】彻底废除「保费收入」直接入账的做法，保险服务收入剔除全部投资成分（退保/满期返还本金），并将承保业绩（保险服务业绩）与投资业绩（保险财务收益或费用，允许选择将折现率变动计入 OCI 以平滑利润波动）清晰拆分。我国 CAS 25（2020 修订）与 IFRS 17 实质全面趋同，而 US GAAP（ASC 944 LDTI）采用改良历史模型并未全面采用 CSM 体系。",
+          "seq": 3
+        },
+        {
           "no": "History 1",
           "heading": "Standard History & Amendments",
           "text": "In March 2004 the International Accounting Standards Board (Board) issued IFRS 4 Insurance Contracts. IFRS 4 was an interim standard which was meant to be in place until the Board completed its project on insurance contracts. IFRS 4 permitted entities to use a wide variety of accounting practices for insurance contracts, reflecting national accounting requirements and variations of those requirements, subject to limited improvements and specified disclosures.\n\nIn May 2017, the Board completed its project on insurance contracts with the issuance of IFRS 17 Insurance Contracts. IFRS 17 replaces IFRS 4 and sets out principles for the recognition, measurement, presentation and disclosure of insurance contracts within the scope of IFRS 17.\n\nIn June 2020, the Board issued Amendments to IFRS 17. The objective of the amendments is to assist entities implementing the Standard, while not unduly disrupting implementation or diminishing the usefulness of the information provided by applying IFRS 17.",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "History 2",
           "heading": "Standard History & Amendments",
           "text": "Other Standards have made minor consequential amendments to IFRS 17, including Amendments to References to the Conceptual Framework in IFRS Standards (issued March 2018), Definition of Material (Amendments to IAS 1 and IAS 8) (issued October 2018), IFRS 18 Presentation and Disclosure in Financial Statements (issued April 2024) and IFRS 19 Subsidiaries without Public Accountability: Disclosures (issued in May 2024).",
-          "seq": 3
+          "seq": 5
         },
         {
           "no": "Support",
           "heading": "Related Projects & Implementation Support",
           "text": "[Related active projects]\n• Post-implementation Review of IFRS 17 Insurance Contracts\n\n[Related completed projects]\n• Amendments to IFRS 17 Insurance Contracts\n• Applying IFRS 9 Financial Instruments with IFRS 4 Insurance Contracts\n• IFRS Accounting Taxonomy Update—Initial Application of IFRS 17 and IFRS 9―Comparative Information\n• IFRS Taxonomy Update—Amendments to IFRS 17, IFRS 4 and IAS 16\n• IFRS Taxonomy Update—IFRS 17 Insurance Contracts\n• Initial Application of IFRS 17 and IFRS 9―Comparative Information (Amendment to IFRS 17)\n• Insurance Contracts\n• Multi-currency Groups of Insurance Contracts (IFRS 17 and IAS 21)\n• Premiums Receivable from an Intermediary (IFRS 17 and IFRS 9)\n• Transfer of Insurance Coverage under a Group of Annuity Contracts (IFRS 17)\n\n[Related IFRS Standards]\n• IFRS 4 Insurance Contracts\n\n[Implementation support]\n• IFRS 17 supporting material",
-          "seq": 4
+          "seq": 6
         },
         {
           "no": "References",
           "heading": "Official Text Link & Public Practical Guidance",
           "text": "Official IFRS Foundation Page (English): https://www.ifrs.org/issued-standards/list-of-standards/ifrs-17-insurance-contracts/\nAccess Note: Free access to the unaccompanied text of IFRS Accounting Standards on ifrs.org requires a free registered IFRS.org account; Basis for Conclusions and Illustrative Examples require an IFRS Digital Subscription.\nPublic Companion Overview: KPMG Insights into IFRS — An Overview (Sept 2026): https://assets.kpmg.com/content/dam/kpmgsites/xx/pdf/ifrg/2026/isg-2026-insights-an-overview.pdf",
-          "seq": 5
+          "seq": 7
         }
       ],
       "cited_codes": [
@@ -2504,28 +2552,46 @@
           "seq": 1
         },
         {
+          "no": "IAS 19.11–54 (Short-Term & Defined Contribution)",
+          "heading": "Short-Term Employee Benefits & Defined Contribution Plans",
+          "text": "【短期薪酬确认】短期雇员福利（工资、奖金、带薪年假、非货币性福利）在雇员提供服务的当期按未折现金额确认为负债与费用；累积带薪缺勤（如可结转年假）按期末预期额外支付额计提负债，利润分享/奖金计划在存在现时法定或推定义务且可可靠估计时确认。\n【设定提存计划（Defined Contribution Plans）】主体仅承担向独立基金缴纳固定缴存额的义务（如中国基本养老保险/企业年金、美国 401(k)），精算风险与投资风险由雇员承担；在雇员提供服务期间将应付缴存额直接计入当期损益或相关资产成本。",
+          "seq": 2
+        },
+        {
+          "no": "IAS 19.55–134 (Defined Benefit Plans)",
+          "heading": "Defined Benefit Plans — Projected Unit Credit, Net Interest & OCI Remeasurements",
+          "text": "【设定受益计划（Defined Benefit Plans）核算】采用预期累计福利单位法（Projected Unit Credit Method）精算设定受益义务现值（DBO），折现率参照资产负债表日高质量公司债（若无深度市场则用国债）市场收益率；资产负债表按「设定受益义务现值 − 计划资产公允价值」列示净负债/净资产（净资产受资产上限 Asset Ceiling 限制）。\n【损益与 OCI 严格拆分】服务成本（当期服务成本、过去服务成本含计划修改/缩减、结算利得或损失）及设定受益净负债/资产的「净利息」计入当期损益；重新计量设定受益计划净负债/资产导致的变动（精算利得/损失、计划资产回报扣除净利息部分、资产上限变动）计入其他综合收益（OCI）且「以后期间严禁重分类进损益」（与 US GAAP ASC 715 允许精算损益通过走廊法摊销进损益形成重大差异）。",
+          "seq": 3
+        },
+        {
+          "no": "IAS 19.153–171 (Other Long-Term & Termination)",
+          "heading": "Termination Benefits Recognition Timing & Cross-Framework Notes",
+          "text": "【辞退福利确认时点】仅在以下两者孰早确认：（1）主体不能单方面撤回辞退福利提议之日；（2）主体确认涉及支付辞退福利的重组成本（IAS 37）之日。\n【与 CAS 9 / ASC 715 对比】我国 CAS 9 与 IAS 19 高度趋同（重新计量均入 OCI 永不转回损益）；US GAAP（ASC 715）要求区分预期资产回报与实际回报，且精算损益超 10% 走廊部分分期重分类进损益。",
+          "seq": 4
+        },
+        {
           "no": "History 1",
           "heading": "Standard History & Amendments",
           "text": "In April 2001 the International Accounting Standards Board (Board) adopted IAS 19 Employee Benefits, which had originally been issued by the International Accounting Standards Committee in February 1998. IAS 19 Employee Benefits replaced IAS 19 Accounting for Retirement Benefits in the Financial Statements of Employers (issued in January 1983). IAS 19 was further amended in 1993 and renamed as IAS 19 Retirement Benefit Costs.\n\nThe Board amended the accounting for multi‑employer plans and group plans in December 2004. In June 2011 the Board revised IAS 19; this included eliminating an option that allowed an entity to defer the recognition of changes in net defined benefit liability and amending some of the disclosure requirements for defined benefit plans and multi‑employer plans.\n\nIn November 2013 IAS 19 was amended by Defined Benefit Plans: Employee Contributions (Amendments to IAS 19). The amendments simplified the requirements for contributions from employees or third parties to a defined benefit plan, when those contributions are applied to a simple contributory plan that is linked to service.",
-          "seq": 2
+          "seq": 5
         },
         {
           "no": "History 2",
           "heading": "Standard History & Amendments",
           "text": "Other Standards have made minor consequential amendments to IAS 19, including Annual Improvements to IFRSs 2012–2014 Cycle (issued September 2014), Annual Improvements to IFRS Standards 2014–2016 Cycle (issued December 2016), IFRS 17 Insurance Contracts (issued May 2017), Plan Amendment, Curtailment or Settlement (Amendments to IAS 19) (issued February 2018), Amendments to References to the Conceptual Framework in IFRS Standards (issued March 2018) and IFRS 18 Presentation and Disclosure in Financial Statements (issued April 2024).",
-          "seq": 3
+          "seq": 6
         },
         {
           "no": "Support",
           "heading": "Related Projects & Implementation Support",
           "text": "[Related completed projects]\n• Attributing Benefit to Periods of Service (IAS 19)\n• Availability of a Refund (Amendments to IFRIC 14)\n• Defined Benefit Plans: Employee Contributions (Amendments to IAS 19)\n• Disclosure Initiative—Targeted Standards-level Review of Disclosures\n• Discount Rate for Employee Benefits (Amendments to IAS 19)\n• Discount Rate in a Country that has Adopted Another Country’s Currency (IAS 19)\n• Discount Rate: Regional Market Issue (Amendments to IAS 19)\n• Discount Rates\n• Effect of a Potential Discount on Plan Classification (IAS 19)\n• Employee Benefits (2011 revision of IAS 19)\n• IFRS Taxonomy Update—Common Practice (IAS 19 Employee Benefits)\n• Pension Benefits that Depend on Asset Returns\n• Plan Amendment, Curtailment or Settlement (Amendment to IAS 19)\n• Post-employment Benefits\n• Prepayments of a Minimum Funding Requirement (Amendments to IFRIC 14)\n• Termination Benefits (Amendments to IAS 19)\n\n[Related IFRS Standards]\n• IAS 19 Employee Benefits\n\n[Related IFRIC Interpretations]\n• IFRIC 14 IAS 19—The Limit on a Defined Benefit Asset, Minimum Funding Requirements and their Interaction\n\n[Implementation support]\n• IAS 19 supporting material",
-          "seq": 4
+          "seq": 7
         },
         {
           "no": "References",
           "heading": "Official Text Link & Public Practical Guidance",
           "text": "Official IFRS Foundation Page (English): https://www.ifrs.org/issued-standards/list-of-standards/ias-19-employee-benefits/\nAccess Note: Free access to the unaccompanied text of IFRS Accounting Standards on ifrs.org requires a free registered IFRS.org account; Basis for Conclusions and Illustrative Examples require an IFRS Digital Subscription.\nPublic Companion Overview: KPMG Insights into IFRS — An Overview (Sept 2026): https://assets.kpmg.com/content/dam/kpmgsites/xx/pdf/ifrg/2026/isg-2026-insights-an-overview.pdf",
-          "seq": 5
+          "seq": 8
         }
       ],
       "cited_codes": [
@@ -2645,28 +2711,40 @@
           "seq": 1
         },
         {
+          "no": "IAS 21.8–34 (Functional Currency & Transactions)",
+          "heading": "Functional Currency Determination & Foreign Currency Transactions",
+          "text": "【记账本位币（Functional Currency）判定】主体须依据主要经济环境确定记账本位币：首要指标为影响商品/劳务销售价格及竞争法规的货币、影响人工与材料成本的货币；辅助指标为筹资活动货币与留存经营现金货币。一旦确定不得随意变更，除非底层交易环境发生实质变化。\n【外币交易折算】初始确认按交易日即期汇率折算；资产负债表日：（1）外币货币性项目（现金、应收/应付、借款）按期末即期汇率折算，汇兑差额计入当期损益；（2）历史成本计量的非货币性项目（存货、固定资产、预收/预付，IFRIC 22 明确预付/预收以付款日汇率锁定）保持原交易日汇率不变；（3）公允价值计量的非货币性项目按公允价值确定日汇率折算，汇兑差额随公允价值变动一并入损益或 OCI。",
+          "seq": 2
+        },
+        {
+          "no": "IAS 21.38–49 (Translation & Disposal)",
+          "heading": "Translation to Presentation Currency, Hyperinflation & Disposal Recycling",
+          "text": "【外币财务报表折算（境外经营）】资产与负债按资产负债表日即期汇率折算，收入与费用按交易日即期汇率（或系统合理的平均汇率）折算，折算差额确认为其他综合收益（OCI — 外币报表折算储备）；并购境外经营形成的商誉与公允价值调整视为境外经营资产，按期末汇率折算。\n【处置境外经营重分类】丧失控制权处置境外经营时，累计计入 OCI 的折算差额全额重分类转入当期损益；部分处置但不丧失控制权时，按比例归属少数股东权益（NCI）而不转入损益。\n【缺乏可兑换性新规（2023 修订，2025 年生效）】明确评估货币是否可兑换的标准，在货币缺乏可兑换性时要求估计即期汇率并强化披露。",
+          "seq": 3
+        },
+        {
           "no": "History 1",
           "heading": "Standard History & Amendments",
           "text": "In April 2001 the International Accounting Standards Board (IASB) adopted IAS 21 The Effects of Changes in Foreign Exchange Rates, which had originally been issued by the International Accounting Standards Committee in December 1983. IAS 21 The Effects of Changes in Foreign Exchange Rates replaced IAS 21 Accounting for the Effects of Changes in Foreign Exchange Rates (issued in July 1983).\n\nIn December 2003 the IASB issued a revised IAS 21 as part of its initial agenda of technical projects. The revised IAS 21 also incorporated the guidance contained in three related Interpretations (SIC‑11 Foreign Exchange—Capitalisation of Losses Resulting from Severe Currency Devaluations, SIC‑19 Reporting Currency—Measurement and Presentation of Financial Statements under IAS 21 and IAS 29 and SIC‑30 Reporting Currency—Translation from Measurement Currency to Presentation Currency). The Board also amended SIC‑7 Introduction of the Euro.\n\nThe IASB amended IAS 21 in December 2005 to require that some types of exchange differences arising from a monetary item should be separately recognised as equity.",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "History 2",
           "heading": "Standard History & Amendments",
           "text": "In August 2023 the Board issued Lack of Exchangeability (Amendments to IAS 21) to require an entity to apply a consistent approach to assessing whether a currency is exchangeable into another currency and, when it is not, to determining the exchange rate to use and the disclosures to provide.\n\nOther Standards have made minor consequential amendments to IAS 21. They include Improvements to IFRSs (issued May 2010), IFRS 10 Consolidated Financial Statements (issued May 2011), IFRS 11 Joint Arrangements (issued May 2011), IFRS 13 Fair Value Measurement (issued May 2011), Presentation of Items of Other Comprehensive Income (Amendments to IAS 1) (issued June 2011), IFRS 9 Financial Instruments (Hedge Accounting and amendments to IFRS 9, IFRS 7 and IAS 39) (issued November 2013), IFRS 9 Financial Instruments (issued July 2014), IFRS 16 Leases (issued January 2016), Amendments to References to the Conceptual Framework in IFRS Standards (issued March 2018) and IFRS 18 Presentation and Disclosure in Financial Statements (issued April 2024).",
-          "seq": 3
+          "seq": 5
         },
         {
           "no": "Support",
           "heading": "Related Projects & Implementation Support",
           "text": "[Related completed projects]\n• Classification of a Foreign Exchange Difference from an Intragroup Monetary Liability (or Asset) (IFRS 18)\n• Cumulative Exchange Differences before a Foreign Operation becomes Hyperinflationary (IAS 21 & IAS 29)\n• Determination of the exchange rate when there is a long-term lack of exchangeability (IAS 21)\n• Foreign Currency Transactions and Advance Consideration (Amendments to IAS 21)\n• Foreign Currency Translation\n• IFRS Accounting Taxonomy Update—Amendments to IAS 12, IAS 21, IAS 7 and IFRS 7\n• Lack of Exchangeability (Amendments to IAS 21)\n• Multi-currency Groups of Insurance Contracts (IFRS 17 and IAS 21)\n• Presenting Comparative Amounts when a Foreign Operation First becomes Hyperinflationary (IAS 21 & IAS 29)\n• Translation of a Hyperinflationary Foreign Operation—Presenting Exchange Differences (IAS 21 & IAS 29)\n• Translation to a Hyperinflationary Presentation Currency (IAS 21)\n\n[Related IFRIC Interpretations]\n• IFRIC 16 Hedges of a Net Investment in a Foreign Operation\n• SIC-7 Introduction of the Euro\n\n[Unconsolidated amendments]\n• Absence de convertibilité (Modifications d’IAS 21)\n• Ausencia de Convertibilidad (Modificaciones a la NIC 21)\n• Nemogućnosti razmjene - Izmjene i dopune MRS-a 21\n• Неможливість обміну: Зміни, що вносяться до МСБО 21\n• Отсутствие возможности обмена валют Поправки к МСФО (IAS) 21\n\n[Implementation support]\n• IAS 21 supporting material",
-          "seq": 4
+          "seq": 6
         },
         {
           "no": "References",
           "heading": "Official Text Link & Public Practical Guidance",
           "text": "Official IFRS Foundation Page (English): https://www.ifrs.org/issued-standards/list-of-standards/ias-21-the-effects-of-changes-in-foreign-exchange-rates/\nAccess Note: Free access to the unaccompanied text of IFRS Accounting Standards on ifrs.org requires a free registered IFRS.org account; Basis for Conclusions and Illustrative Examples require an IFRS Digital Subscription.\nPublic Companion Overview: KPMG Insights into IFRS — An Overview (Sept 2026): https://assets.kpmg.com/content/dam/kpmgsites/xx/pdf/ifrg/2026/isg-2026-insights-an-overview.pdf",
-          "seq": 5
+          "seq": 7
         }
       ],
       "cited_codes": [
@@ -2789,28 +2867,40 @@
           "seq": 1
         },
         {
+          "no": "IAS 24.9–12 (Scope & Definitions)",
+          "heading": "Definition of Related Parties — Individuals, Entities & Key Management Personnel",
+          "text": "【关联方界定双维度】IAS 24.9 将关联方划分为：（1）个人及其关系密切家庭成员：对报告主体实施控制/共同控制、具有重大影响，或担任报告主体或其母公司关键管理人员（KMP）；（2）实体：同属一集团（母/子/同级子公司）、互为联营或合营企业、同受第三方合营、受上述个人控制/共同控制、为报告主体或其关联方设立的离职后福利计划，以及向报告主体提供 KMP 服务的管理实体。\n【非关联方排除】仅拥有共同董事或 KMP、仅共同控制同一合营企业的合营方、单一主要客户/供应商/银行/政府机构，不单纯因此构成关联方。",
+          "seq": 2
+        },
+        {
+          "no": "IAS 24.13–27 (Disclosures & Government Exemption)",
+          "heading": "Mandatory Disclosures, KMP Compensation & Government-Related Entities Exemption",
+          "text": "【必披露核心项】无论是否发生交易，均须披露直接母公司及最终控制方名称；必须按五大类别（短期福利、离职后福利、其他长期福利、辞退福利、股份支付）披露关键管理人员薪酬总额；发生关联交易时须披露交易金额、未结余额（含担保与坏账准备）及交易条款。\n【国有/政府关联实体豁免（IAS 24.25）】与我国 CAS 36 及中国国企实务高度相关：仅因同受国家控制而不构成关联方豁免，报告主体可豁免逐笔披露与其他政府关联实体的交易，但须披露政府名称、控制关系以及个别或合计重大交易的性质与规模。",
+          "seq": 3
+        },
+        {
           "no": "History 1",
           "heading": "Standard History & Amendments",
           "text": "In April 2001 the International Accounting Standards Board (Board) adopted IAS 24 Related Party Disclosures, which had originally been issued by the International Accounting Standards Committee in July 1984.\n\nIn December 2003 the Board issued a revised IAS 24 as part of its initial agenda of technical projects that included amending disclosures on management compensation and related party disclosures in separate financial statements. The Board revised IAS 24 again to address the disclosures in government‑related entities.\n\nIn November 2009 the Board issued a revised IAS 24 to simplify the definition of ‘related party’ and to provide an exemption from the disclosure requirements for some government‑related entities.",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "History 2",
           "heading": "Standard History & Amendments",
           "text": "Other Standards have made minor consequential amendments to IAS 24. They include IFRS 10 Consolidated Financial Statements (issued May 2011), IFRS 11 Joint Arrangements (issued May 2011), IFRS 12 Disclosure of Interests in Other Entities (issued May 2011), IAS 19 Employee Benefits (issued June 2011), Investment Entities (Amendments to IFRS 10, IFRS 12 and IAS 27) (issued October 2012), Annual Improvements to IFRSs 2010–2012 Cycle (issued December 2013) and IFRS 18 Presentation and Disclosure in Financial Statements (issued April 2024).",
-          "seq": 3
+          "seq": 5
         },
         {
           "no": "Support",
           "heading": "Related Projects & Implementation Support",
           "text": "[Related completed projects]\n• Key Management Personnel (Amendments to IAS 24)\n• Related Party Disclosures (Amendments to IAS 24)\n\n[Implementation support]\n• IAS 24 supporting material",
-          "seq": 4
+          "seq": 6
         },
         {
           "no": "References",
           "heading": "Official Text Link & Public Practical Guidance",
           "text": "Official IFRS Foundation Page (English): https://www.ifrs.org/issued-standards/list-of-standards/ias-24-related-party-disclosures/\nAccess Note: Free access to the unaccompanied text of IFRS Accounting Standards on ifrs.org requires a free registered IFRS.org account; Basis for Conclusions and Illustrative Examples require an IFRS Digital Subscription.\nPublic Companion Overview: KPMG Insights into IFRS — An Overview (Sept 2026): https://assets.kpmg.com/content/dam/kpmgsites/xx/pdf/ifrg/2026/isg-2026-insights-an-overview.pdf",
-          "seq": 5
+          "seq": 7
         }
       ],
       "cited_codes": [
@@ -3133,28 +3223,40 @@
           "seq": 1
         },
         {
+          "no": "IAS 32.11–27 (Liability vs. Equity)",
+          "heading": "Financial Liability vs. Equity Instrument & The 'Fixed-for-Fixed' Rule",
+          "text": "【负债与权益划分核心原则】IAS 32 以「是否存在无法无条件避免交付现金或其他金融资产的合同义务」作为金融负债的唯一核心判据（实质重于形式）。例如可强制赎回优先股或附固定分红义务的永续债须确认为金融负债。\n【固定换固定原则（Fixed-for-Fixed Rule, IAS 32.16）】将以主体自身权益工具结算的衍生合同（如可转债转股权、认股权证）归类为权益工具，必须严格满足「以固定金额现金（以主体记账本位币计价）换取固定数量自身权益工具」；若转股价含反稀释以外的下修条款或以外币计价，则整项衍生工具须确认为 FVTPL 金融负债（按期公允价值波动进损益）。",
+          "seq": 2
+        },
+        {
+          "no": "IAS 32.28–42 (Compound, Treasury & Offsetting)",
+          "heading": "Compound Instruments Split Accounting, Treasury Shares & Strict Offsetting",
+          "text": "【复合金融工具分拆（可转债）】发行同时包含负债与权益成分的工具（如常规可转债）时，先按无转股权同类债券的市场利率折现确定负债成分公允价值，剩余发行价款确认为权益成分（资本公积），且后续不重估权益部分。\n【库存股与发行费用】回购自身权益工具直接冲减权益，不得确认利得或损失；权益交易直接相关的增量发行费用扣除所得税后冲减权益。\n【严格抵销规则（IAS 32.42）】仅当主体「现时具有法定可执行抵销权（不得依赖未来违约触发）」且「计划以净额结算或同时变现资产并清偿负债」时方可抵销，与 US GAAP ASC 210-20 允许按 ISDA 总互抵协议净额列示形成重大差异。",
+          "seq": 3
+        },
+        {
           "no": "History 1",
           "heading": "Standard History & Amendments",
           "text": "In April 2001 the International Accounting Standards Board (Board) adopted IAS 32 Financial Instruments: Disclosure and Presentation, which had been issued by the International Accounting Standards Committee in 2000. IAS 32 Financial Instruments: Disclosure and Presentation had originally been issued in June 1995 and had been subsequently amended in 1998 and 2000.\n\nThe Board issued a revised IAS 32 in December 2003 as part of its initial agenda of technical projects. This revised IAS 32 also incorporated the guidance contained in related Interpretations (SIC‑5 Classification of Financial Instruments‑Contingent Settlement Provisions, SIC‑16 Share Capital‑Reacquired Own Equity Instruments (Treasury Shares) and SIC‑17 Equity—Costs of an Equity Transaction). It also incorporated guidance previously proposed in draft SIC Interpretation D34 Financial Instruments—Instruments or Rights Redeemable by the Holder.\n\nIn December 2005 the Board amended IAS 32 by relocating all disclosures relating to financial instruments to IFRS 7 Financial Instruments: Disclosures. Consequently, the title of IAS 32 changed to Financial Instruments: Presentation.",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "History 2",
           "heading": "Standard History & Amendments",
           "text": "In February 2008 IAS 32 was changed to require some puttable financial instruments and obligations arising on liquidation to be classified as equity. In October 2009 the Board amended IAS 32 to require some rights that are denominated in a foreign currency to be classified as equity. The application guidance in IAS 32 was amended in December 2011 to address some inconsistencies relating to the offsetting financial assets and financial liabilities criteria.\n\nIn May 2017 when IFRS 17 Insurance Contracts was issued, it amended the treasury share requirements to provide an exemption in specific circumstances.\n\nOther Standards have made minor consequential amendments to IAS 32. They include Improvements to IFRSs (issued May 2010), IFRS 10 Consolidated Financial Statements (issued May 2011), IFRS 11 Joint Arrangements (issued May 2011), IFRS 13 Fair Value Measurement (issued May 2011), Presentation of Items of Other Comprehensive Income (Amendments to IAS 1) (issued June 2011), Disclosures—Offsetting Financial Assets and Financial Liabilities (Amendments to IFRS 7) (issued December 2011), Annual Improvements to IFRSs 2009–2011 Cycle (issued May 2012), Investment Entities (Amendments to IFRS 10, IFRS 12 and IAS 27) (issued October 2012), IFRS 9 Financial Instruments (Hedge Accounting and amendments to IFRS 9, IFRS 7 and IAS 39) (issued November 2013), IFRS 15 Revenue from Contracts with Customers (issued May 2014), IFRS 9 Financial Instruments (issued July 2014), IFRS 16 Leases (issued January 2016), Annual Improvements to IFRS Standards 2015–2017 Cycle (issued December 2017), Amendments to References to the Conceptual Framework in IFRS Standards (issued March 2018), Amendments to IFRS 17 (issued June 2020), IFRS 18 Presentation and Disclosure in Financial Statements (issued April 2024) and IFRS 19 Subsidiaries without Public Accountability: Disclosures (issued in May 2024).",
-          "seq": 3
+          "seq": 5
         },
         {
           "no": "Support",
           "heading": "Related Projects & Implementation Support",
           "text": "[Related active projects]\n• Financial Instruments with Characteristics of Equity\n\n[Related completed projects]\n• Accounting for Warrants that are Classified as Financial Liabilities on Initial Recognition (IAS 32)\n• Centrally Cleared Client Derivatives (IAS 32)\n• Offsetting Financial Assets and Financial Liabilities (Amendments to IFRS 7)\n• Puttable Financial Instruments and Obligations Arising on Liquidation (Amendments to IAS 32 and IAS 1)\n• Special Purpose Acquisition Companies (SPAC): Accounting for Warrants at Acquisition\n• Special Purpose Acquisition Companies (SPAC): Classification of Public Shares as Financial Liabilities or Equity (IAS 32)\n• Tax Effect of Distribution to Holders of Equity Instruments\n\n[Related IFRS Standards]\n• IFRS 9 Financial Instruments\n\n[Related IFRIC Interpretations]\n• IFRIC 2 Members’ Shares in Co-operative Entities and Similar Instruments\n\n[Implementation support]\n• IAS 32 supporting material",
-          "seq": 4
+          "seq": 6
         },
         {
           "no": "References",
           "heading": "Official Text Link & Public Practical Guidance",
           "text": "Official IFRS Foundation Page (English): https://www.ifrs.org/issued-standards/list-of-standards/ias-32-financial-instruments-presentation/\nAccess Note: Free access to the unaccompanied text of IFRS Accounting Standards on ifrs.org requires a free registered IFRS.org account; Basis for Conclusions and Illustrative Examples require an IFRS Digital Subscription.\nPublic Companion Overview: KPMG Insights into IFRS — An Overview (Sept 2026): https://assets.kpmg.com/content/dam/kpmgsites/xx/pdf/ifrg/2026/isg-2026-insights-an-overview.pdf",
-          "seq": 5
+          "seq": 7
         }
       ],
       "cited_codes": [

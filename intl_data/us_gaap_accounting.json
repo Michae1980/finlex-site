@@ -129,16 +129,28 @@
           "seq": 1
         },
         {
+          "no": "ASC 105-10-05 (GAAP Hierarchy)",
+          "heading": "Single Source of Authoritative US GAAP & SEC Sections",
+          "text": "【两层权威结构】ASC 105 确立 FASB 会计准则汇编（ASC）为非政府实体适用的唯一权威 US GAAP 来源，废除了历史上的四级层级（A/B/C/D）；对 SEC 注册人，SEC 发布的 Reg S-X、FRR 与 SAB 作为额外权威指引纳入汇编对应主题的 S99 节。\n【非权威参考路径】若某类交易在 ASC 中无直接指引，主体应首先类比适用类似交易的 ASC 权威条款；仅在无可类比条款时，方可参考非权威文献（包括 FASB 概念公告 CON 8、AICPA 技术问答、行业实务惯例及 IFRS 准则）。",
+          "seq": 2
+        },
+        {
+          "no": "ASC 105-10-15 & 105-20",
+          "heading": "Codification Numbering Architecture & Reference Rate Reform",
+          "text": "【四级编号体系】ASC 采用 `XXX-YY-ZZ-PP` 结构：`XXX` 为主题号（100 通用原则、200 列报、300 资产、400 负债、500 权益、600 收入、700 费用、800 广泛交易、900 行业专章）；`YY` 为分主题；`ZZ` 为章节（05 概述、15 范围、25 确认、30 初始计量、35 后续计量、45 列报、50 披露）；`PP` 为段落号。\n【与 IAS 8.10–12 对比】两者均遵循「直接条款 → 类似交易类比 → 概念框架/其他准则」的判断顺序，但 IAS 8 明确允许在无指引时参考相近概念框架的其他准则制定机构（含 US GAAP）。",
+          "seq": 3
+        },
+        {
           "no": "US GAAP vs. IFRS / CAS",
           "heading": "Key Cross-Framework Differences",
           "text": "• IFRS (IAS 8.10–12) provides a formal hierarchy allowing management to look to other standard-setters (including US GAAP) when no IFRS applies; US GAAP centers strictly on the Codification.",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official FASB Codification & Reference Entry",
           "text": "Official Portal (FASB Accounting Standards Codification®): https://asc.fasb.org/\nStatus: in_force (FASB ASC free Basic View available at https://asc.fasb.org/).",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -635,16 +647,28 @@
           "seq": 1
         },
         {
+          "no": "ASC 270-10-45 (Integral Approach)",
+          "heading": "Integral View of Interim Reporting — Tax Rate & Cost Allocation",
+          "text": "【整体观（Integral Approach）】ASC 270 将每个中期（季报）视为整个会计年度不可分割的组成部分，而非独立会计期间。核心体现包括：\n（1）年度预计有效税率（AETR）：每季度所得税费用按「预计全年有效税率 × 累计税前利润」计算，仅离散事项（如税法变动、估值备抵重估）在发生当季全额确认；\n（2）季节性成本与存货减值：若存货跌价预期在年内恢复，中期可暂不确认；年度性维修或广告费用受益于多个季度时可在年内合理分摊（IFRS IAS 34 严禁提前预提或递延）。",
+          "seq": 2
+        },
+        {
+          "no": "ASC 270-10-50",
+          "heading": "Minimum Interim Disclosures & Fourth-Quarter Cutoff Rules",
+          "text": "【简明披露与第四季度调节】中期报告可省略自上年度年报以来未发生重大变化的常规附注，但须重点披露会计政策变更、分部损益、重大并购处置、或有事项及公允价值层级更新。\n【与 IAS 34 / CAS 32 对比】IAS 34 与我国 CAS 32 采用「独立观（Discrete Approach）」，中期原则上适用与年度完全一致的确认与计量标准（仅所得税同样采用预计年度有效税率）；ASC 270 的整体观在中期费用平滑与存货跌价处理上与 IFRS/CAS 存在显著差异。",
+          "seq": 3
+        },
+        {
           "no": "US GAAP vs. IFRS / CAS",
           "heading": "Key Cross-Framework Differences",
           "text": "• Integral vs. Discrete View: ASC 270 follows an INTEGRAL approach (allowing deferral of certain interim variances/costs expected to reverse by year-end), whereas IAS 34 follows a DISCRETE approach (each interim period stands alone, except for annual effective tax rate).",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official FASB Codification & Reference Entry",
           "text": "Official Portal (FASB Accounting Standards Codification®): https://asc.fasb.org/\nStatus: in_force (FASB ASC free Basic View available at https://asc.fasb.org/).",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -697,16 +721,28 @@
           "seq": 1
         },
         {
+          "no": "ASC 275-10-50",
+          "heading": "Four Mandatory Risk & Uncertainty Disclosure Categories",
+          "text": "【四大必披露风险领域】ASC 275 要求主体在财务报表附注中披露四类核心不确定性：\n（1）经营性质（Nature of Operations）：主要产品、服务及核心市场；\n（2）财务报表编制中管理层估计的使用（Use of Estimates）：标准声明实际结果可能与估计存在差异；\n（3）特定重大估计（Certain Significant Estimates）：若合理可能（Reasonably Possible）在资产负债表日起一年内发生重大变动且影响严重，须专门预警；\n（4）现行集中度脆弱性（Current Vulnerability Due to Certain Concentrations）：针对单一重要客户、供应商、融资来源、特定地理市场或关键专利/特许经营权集中度披露潜在冲击风险。",
+          "seq": 2
+        },
+        {
+          "no": "ASC 275-10-50-16~21",
+          "heading": "Concentrations of Labor, Revenue & Supply Chain vs. IAS 1.125",
+          "text": "【集中度触发门槛】ASC 275 不设统一百分比硬门槛（区别于 ASC 280 的 10% 单一大客户披露），而是基于「短期内（一年内）发生严重近期影响（Severe near-term impact）的合理可能性」作出专业判断。\n【与 IAS 1.125 对比】IAS 1.125 要求披露导致下一财年资产/负债账面价值重大调整的估计不确定性主要来源（含账面价值定量信息）；ASC 275 在估计敏感性上偏重定性预警，但对供应链、劳动力与融资集中度的披露要求比 IAS 1 更具针对性。",
+          "seq": 3
+        },
+        {
           "no": "US GAAP vs. IFRS / CAS",
           "heading": "Key Cross-Framework Differences",
           "text": "• Analogous to IAS 1.122–133 (sources of estimation uncertainty) and IFRS 7/IFRS 8 concentration disclosures, consolidated into a dedicated US GAAP topic.",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official FASB Codification & Reference Entry",
           "text": "Official Portal (FASB Accounting Standards Codification®): https://asc.fasb.org/\nStatus: in_force (FASB ASC free Basic View available at https://asc.fasb.org/).",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -827,16 +863,28 @@
           "seq": 1
         },
         {
+          "no": "ASC 310-10 & ASC 310-20",
+          "heading": "Trade Receivables, Nonrefundable Loan Fees & Effective Yield Deferral",
+          "text": "【应收款项初始与后续计量】应收账款与贷款一般按摊余成本计量（扣除 ASC 326 CECL 预期信用损失备抵）；金融机构向借款人收取的不可退还贷款发放费（Origination Fees）及直接贷款发放成本（Direct Loan Origination Costs）不得当期确认，须递延并在贷款存续期内按实际利率法调整利息收益（ASC 310-20）。\n【持有待售贷款（Loans Held for Sale）】分类为持有待售的贷款按成本与公允价值孰低（LOCOM）计量（若选择 ASC 825 公允价值选择权则按 FVTPL）。",
+          "seq": 2
+        },
+        {
+          "no": "ASC 310-10-50 (ASU 2022-02)",
+          "heading": "Elimination of TDR Accounting & Vintage Gross Write-Off Disclosures",
+          "text": "【ASU 2022-02 重大改革】FASB 彻底取消了沿用多年的「困境债务重组（Troubled Debt Restructuring, TDR）」单独确认与计量模型，统一并入一般贷款修改规则（ASC 310-20-35），要求对陷入财务困难借款人的本金减免、降息、展期或延迟付款进行增强定量披露。\n【账龄与核销穿透（Vintage Disclosures）】公众企业须按贷款发放年份（Vintage Year）披露当期总核销金额（Gross Write-offs），显著提升银行与消费金融公司资产质量透明度。",
+          "seq": 3
+        },
+        {
           "no": "US GAAP vs. IFRS / CAS",
           "heading": "Key Cross-Framework Differences",
           "text": "• Credit impairment of receivables is governed by ASC 326 (lifetime CECL from day 1), whereas IFRS 9 applies a 3-stage model (with a simplified lifetime ECL option for trade receivables).",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official FASB Codification & Reference Entry",
           "text": "Official Portal (FASB Accounting Standards Codification®): https://asc.fasb.org/\nStatus: in_force (FASB ASC free Basic View available at https://asc.fasb.org/).",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -1252,16 +1300,28 @@
           "seq": 1
         },
         {
+          "no": "ASC 340-40-25 (Contract Costs)",
+          "heading": "Incremental Costs of Obtaining a Contract & Costs to Fulfill a Contract",
+          "text": "【与 ASC 606 配套的合同成本专章】ASC 340-40 规范与客户合同直接相关的两类资本化成本：\n（1）取得合同的增量成本（Incremental Costs of Obtaining a Contract，如销售佣金）：仅当「不签合同就不会发生」且预期可收回时资本化；若摊销期 ≤1 年，允许采用实务权宜法直接费用化；\n（2）履行合同的成本（Costs to Fulfill，如定制化实施搭建成本）：若不属于存货/固定资产/无形资产范围，且同时满足与合同直接相关、生成或增强未来履约资源、预期可收回三条件，则资本化。",
+          "seq": 2
+        },
+        {
+          "no": "ASC 340-40-35 & ASC 340-10",
+          "heading": "Amortization Period (Expected Customer Life), Impairment & Advertising Costs",
+          "text": "【摊销期限与 SaaS 实务】资本化的销售佣金须按与相关商品/服务控制权转移一致的系统方法摊销；在 SaaS 订阅实务中，若续约不支付同等佣金，摊销期须涵盖「预期续约周期（Expected Customer Life，通常 3–5 年）」而非仅首年合同期。\n【减值测试与广告费（ASC 340-20）】合同资产/成本减值按剩余预期对价减尚未确认直接成本测试，且 US GAAP 严禁减值转回（IFRS 15.104 与 CAS 14 允许转回）。此外，ASC 720-35 / 340-20 要求一般广告费在发生时或首次投放时直接费用化。",
+          "seq": 3
+        },
+        {
           "no": "US GAAP vs. IFRS / CAS",
           "heading": "Key Cross-Framework Differences",
           "text": "• Converged with IFRS 15.91–104 on contract cost capitalization, EXCEPT impairment reversal of capitalized contract costs is prohibited under ASC 340-40.",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official FASB Codification & Reference Entry",
           "text": "Official Portal (FASB Accounting Standards Codification®): https://asc.fasb.org/\nStatus: in_force (FASB ASC free Basic View available at https://asc.fasb.org/).",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -1478,16 +1538,28 @@
           "seq": 1
         },
         {
+          "no": "ASC 405-20 & 405-40",
+          "heading": "Extinguishment of Liabilities & Joint and Several Liability Arrangements",
+          "text": "【负债终止确认双标准（ASC 405-20）】债务人仅在满足以下任一条件时方可终止确认负债：（1）向债权人付款并解除义务；（2）依法或经债权人书面解除主要债务人责任（Legally released as primary obligor）。注意：实质性解除（In-substance defeasance，仅将资产置入信托偿债但未获债权人免责）在 US GAAP 下不得终止确认负债。\n【连带责任安排（ASC 405-40）】当主体与其他实体对固定金额债务承担连带责任（如集团共同借款协议）时，按本主体约定承担额加上预期替其他违约连带方代偿的额外金额之和确认负债。",
+          "seq": 2
+        },
+        {
+          "no": "ASC 405-50 (ASU 2022-04)",
+          "heading": "Supplier Finance Programs (Reverse Factoring) Disclosures",
+          "text": "【供应链融资透明化新规（ASC 405-50）】针对买方主导的供应链融资/反向保理项目（供应商可将应收账款提前折价转让给合作金融机构），ASU 2022-04 强制买方披露：（1）融资安排核心条款（付款期限延长、抵押担保等）；（2）期末已确认应付金融机构但尚未清偿的义务总额及所在资产负债表科目；（3）年度期初期末余额调节表（Rollforward：期初 + 当期新增确认 − 当期已清偿 = 期末，2024 年报全面生效），严防企业借应付账款隐匿实质性短期借款。",
+          "seq": 3
+        },
+        {
           "no": "US GAAP vs. IFRS / CAS",
           "heading": "Key Cross-Framework Differences",
           "text": "• Supplier finance disclosures are closely aligned with IAS 7 / IFRS 7 Supplier Finance Arrangements amendments (effective 2024).",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official FASB Codification & Reference Entry",
           "text": "Official Portal (FASB Accounting Standards Codification®): https://asc.fasb.org/\nStatus: in_force (FASB ASC free Basic View available at https://asc.fasb.org/).",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -1548,16 +1620,28 @@
           "seq": 1
         },
         {
+          "no": "ASC 410-20 (Asset Retirement Obligations)",
+          "heading": "ARO Initial Fair Value (Credit-Adjusted Risk-Free Rate) & Accretion",
+          "text": "【弃置义务（ARO）确认与计量】当主体因法律、法规或合同对有形长期资产（如核电站、油气井、矿山、租赁场地复原）负有法定弃置义务（Legal Obligation，不含纯商业意图）时，在义务发生日按「公允价值（预期现金流法）」确认为负债并同步计入相关长期资产成本。\n【信用调整无风险利率锁定】ASC 410-20 强制使用「信用调整后无风险利率（Credit-Adjusted Risk-Free Rate）」折现；后续期间因时间推移产生的利息费用记为「增长费用（Accretion Expense，计入营业费用而非利息费用）」，且原折现率锁死不变，仅现金流向上调增层按新利率折现。",
+          "seq": 2
+        },
+        {
+          "no": "ASC 410-30 (Environmental Remediation)",
+          "heading": "Environmental Remediation Liabilities vs. IAS 37 / CAS 13",
+          "text": "【环境治理负债（ASC 410-30）】因历史污染触发的强制环境修复责任按 ASC 450 很可能（Probable）且可合理估计标准确认，除非支付金额与时间均固定或可可靠确定，否则一般「不折现」。\n【与 IAS 37 / CAS 13 重大差异】第一，IAS 37/CAS 13 涵盖「推定义务（Constructive Obligation）」，而 ASC 410-20 仅限法定/合同义务；第二，IAS 37 要求每期按现行市场折现率重估整个弃置负债，而 ASC 410-20 锁定历史信用调整无风险利率且增长费用不入财务费用。",
+          "seq": 3
+        },
+        {
           "no": "US GAAP vs. IFRS / CAS",
           "heading": "Key Cross-Framework Differences",
           "text": "• Major Divergence from IAS 37 / IFRIC 1: IAS 37 includes CONSTRUCTIVE obligations and remeasures the entire provision each period using the current pre-tax market discount rate; ASC 410-20 covers legal obligations only and locks historical credit-adjusted rates by layer.",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official FASB Codification & Reference Entry",
           "text": "Official Portal (FASB Accounting Standards Codification®): https://asc.fasb.org/\nStatus: in_force (FASB ASC free Basic View available at https://asc.fasb.org/).",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -1672,16 +1756,28 @@
           "seq": 1
         },
         {
+          "no": "ASC 460-10-25 & 30",
+          "heading": "Dual Obligation Model — Noncontingent Stand-Ready vs. Contingent Loss",
+          "text": "【担保双重义务模型】ASC 460 将担保人承担的责任拆分为两项独立义务：\n（1）非或有备付义务（Noncontingent Stand-Ready Obligation）：担保人在合同生效日即承担「随时准备在违约时赔付」的义务，无论赔付可能性多低，均须在初始日按公允价值确认负债（如收取的担保费或隐含公允价值），后续随风险释放系统摊销进损益；\n（2）或有赔付义务（Contingent Obligation）：适用 ASC 326（信用担保按 CECL 计提预期信用损失备抵）或 ASC 450（非信用担保如业绩担保在 Probable 且可估计时计提预计负债）。",
+          "seq": 2
+        },
+        {
+          "no": "ASC 460-10-50",
+          "heading": "Product Warranties, Residual Value Guarantees & Maximum Potential Exposure",
+          "text": "【范围豁免与披露】产品质保（Warranties）豁免初始公允价值确认非或有负债，直接按 ASC 450 计提质保准备（或按 ASC 606 服务型质保递延收入），但仍须披露质保准备期初期末调节表。\n【最大潜在赔付敞口披露】担保人必须披露每类担保的性质、期限、触发事件、无上限或定量「最大潜在未来付款额（Maximum Potential Amount of Future Payments）」及可追偿抵押品情况。",
+          "seq": 3
+        },
+        {
           "no": "US GAAP vs. IFRS / CAS",
           "heading": "Key Cross-Framework Differences",
           "text": "• Financial guarantee contracts under IFRS 9 are measured at the higher of the ECL allowance and the unamortized initial fair value; US GAAP tracks the ASC 460 stand-ready liability and ASC 326 credit allowance separately.",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official FASB Codification & Reference Entry",
           "text": "Official Portal (FASB Accounting Standards Codification®): https://asc.fasb.org/\nStatus: in_force (FASB ASC free Basic View available at https://asc.fasb.org/).",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -1881,16 +1977,28 @@
           "seq": 1
         },
         {
+          "no": "ASC 505-10 & 505-30 (Treasury Stock)",
+          "heading": "Stock Splits, Stock Dividends & Treasury Stock (Cost vs. Par Value Method)",
+          "text": "【股票股利与拆股区分（ASC 505-20）】小额股票股利（通常增发比例 <20%–25%）按公允价值从留存收益转入股本与资本公积；大额股票股利（>25%）及拆股按面值结转或仅调整股数与面值。\n【库存股核算（ASC 505-30）】实务普遍采用成本法（Cost Method），回购股份按支付对价计入权益备抵项「Treasury Stock」；再发行售价高于成本部分计入资本公积（APIC），低于成本部分先冲减同来源 APIC 再冲减留存收益，严禁确认损益。",
+          "seq": 2
+        },
+        {
+          "no": "ASC 505-50 & ASC 480 / 815-40",
+          "heading": "Equity-Based Payments to Nonemployees & Mezzanine Equity (SEC S99)",
+          "text": "【临时权益 / 夹层权益（Mezzanine Equity, ASR 268）】SEC 注册人发行的可由持有人选择赎回或因发行人不可控事件触发赎回的优先股（如 VC/PE 对赌可赎回优先股），即便按 ASC 480 未归类为负债，亦不得计入永久股东权益，必须单独列示于资产负债表负债与股东权益之间的「Temporary / Mezzanine Equity」区域（IFRS/IAS 32 直接归类为金融负债，无夹层权益概念）。\n【向非雇员发行股份支付】ASU 2018-07 已将原 ASC 505-50 向非雇员授予股份支付整体并入 ASC 718，与雇员股份支付统一按授予日公允价值计量。",
+          "seq": 3
+        },
+        {
           "no": "US GAAP vs. IFRS / CAS",
           "heading": "Key Cross-Framework Differences",
           "text": "• Largely aligned with IAS 32 on treasury shares (no P&L recognition), while US GAAP preserves specific small vs. large stock dividend capitalization conventions.",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official FASB Codification & Reference Entry",
           "text": "Official Portal (FASB Accounting Standards Codification®): https://asc.fasb.org/\nStatus: in_force (FASB ASC free Basic View available at https://asc.fasb.org/).",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -2055,16 +2163,28 @@
           "seq": 1
         },
         {
+          "no": "ASC 610-20-25 & 32",
+          "heading": "Derecognition of Nonfinancial Assets & In-Substance Nonfinancial Assets",
+          "text": "【非客户交易资产处置专章】ASC 610-20 规范向「非客户（Noncustomers）」转让非金融资产（如不动产、固定资产、无形资产）及实质性非金融资产（In-Substance Nonfinancial Assets，即几乎全部公允价值集中于非金融资产的子公司股权，如房地产项目公司 SPV）的终止确认与利得/损失计量。\n【控制权转移与全额确认利得】全面对齐 ASC 606 控制权转移模型与交易价格计量（含可变对价限制）；当卖方丧失控制权时，即使保留部分少数股权，亦按公允价值计量保留股权并全额确认处置利得（无需再按原持股比例递延部分利得）。",
+          "seq": 2
+        },
+        {
+          "no": "ASC 610-20 vs. ASC 810 & IFRS 10",
+          "heading": "Partial Sales of Real Estate & Cross-Framework Boundary",
+          "text": "【与 ASC 810 业务处置分界】若转让的子公司构成一项「业务（Business，按 ASC 805 定义）」，适用 ASC 810-10 合并准则终止确认；若不构成业务且实质为非金融资产，则适用 ASC 610-20。\n【与 IFRS / CAS 对比】IFRS（IAS 16/38/IFRS 10）与我国 CAS 4/6/33 同样采用控制权转移原则，但 IFRS 10 与 IAS 28 对向联营/合营企业注入非业务资产存在部分利得抵销争议（IASB 已无限期推迟 2014 修订），而 US GAAP 通过 ASC 610-20 彻底消除了部分销售递延利得的复杂规则。",
+          "seq": 3
+        },
+        {
           "no": "US GAAP vs. IFRS / CAS",
           "heading": "Key Cross-Framework Differences",
           "text": "• Complements ASC 606 (customer contracts) and ASC 810 (deconsolidation of businesses); under IFRS, nonfinancial asset disposals sit inside IAS 16 / IAS 38 referencing IFRS 15 control transfer.",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official FASB Codification & Reference Entry",
           "text": "Official Portal (FASB Accounting Standards Codification®): https://asc.fasb.org/\nStatus: in_force (FASB ASC free Basic View available at https://asc.fasb.org/).",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -2117,16 +2237,28 @@
           "seq": 1
         },
         {
+          "no": "ASC 715-30 (Defined Benefit Pensions)",
+          "heading": "PBO Measurement, Expected Return on Plan Assets & Corridor Amortization",
+          "text": "【设定受益养老金核心机制】资产负债表按「预计给付义务（PBO） − 计划资产公允价值」确认净负债或净资产（无 IAS 19 的资产上限 Asset Ceiling 限制）。\n【利润表六大构成与 10% 走廊法】净定期养老金成本包含服务成本（唯一计入营业利润项，ASU 2017-07 要求其余项列示于营业利润之外）、利息成本、计划资产「预期回报（Expected Return on Plan Assets，基于长期预期收益率而非折现率）」、前期服务成本摊销及精算损益摊销。精算利得/损失先计入 OCI，当累计未确认精算损益超过 PBO 与计划资产市场相关价值孰高者的 10%（Corridor）时，超额部分按雇员平均剩余服务年限重分类摊销进损益。",
+          "seq": 2
+        },
+        {
+          "no": "ASC 715-60 & Cross-Framework",
+          "heading": "Other Postretirement Benefits (OPEB) vs. IAS 19 / CAS 9",
+          "text": "【退休后医疗福利（ASC 715-60）】规范美国企业常见的退休后医疗与人寿保险福利（OPEB），基于累计退休后福利义务（APBO）精算，对医疗成本通胀趋势率高度敏感。\n【与 IAS 19 / CAS 9 三大差异】第一，IAS 19/CAS 9 将精算损益永久留在 OCI 禁止转入损益，ASC 715 强制/允许通过走廊法重分类进损益；第二，IAS 19 对计划资产按与负债相同的折现率计算净利息，ASC 715 允许采用更高的「长期预期资产回报率」从而降低当期养老金费用；第三，过去服务成本在 IAS 19 下立即全额入损益，ASC 715 先入 OCI 再逐期摊销。",
+          "seq": 3
+        },
+        {
           "no": "US GAAP vs. IFRS / CAS",
           "heading": "Key Cross-Framework Differences",
           "text": "• Major Divergence from IAS 19 / CAS 9: IAS 19 calculates a single 'net interest' using the discount rate, recognizes past service cost IMMEDIATELY in P&L, and NEVER recycles OCI remeasurements to P&L; ASC 715 uses expected return on plan assets and recycles actuarial gains/losses and prior service cost from AOCI into P&L.",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official FASB Codification & Reference Entry",
           "text": "Official Portal (FASB Accounting Standards Codification®): https://asc.fasb.org/\nStatus: in_force (FASB ASC free Basic View available at https://asc.fasb.org/).",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -2249,16 +2381,28 @@
           "seq": 1
         },
         {
+          "no": "ASC 730-10-25 (Mandatory Expensing)",
+          "heading": "Immediate Expensing of R&D Costs & IPR&D Acquired in M&A",
+          "text": "【研发费用全面费用化铁律】ASC 730-10-25-1 强制要求几乎所有内部研发支出（涵盖研究阶段与开发阶段）在发生当期直接费用化（Expense as incurred），仅对具备「替代未来用途（Alternative Future Uses）」的研发设备/材料允许资本化并按期折旧摊销。\n【并购取得在研项目（IPR&D）】通过企业合并（ASC 805）取得的外购在研无形资产（In-Process R&D）须按公允价值资本化为使用寿命不确定的无形资产（不摊销、每年测减值），待研发成功转入摊销或失败核销；但若属单项资产收购（非业务合并）取得且无替代未来用途的 IPR&D，则须在购买日立即全额费用化（药企 BD 交易核心差异点）。",
+          "seq": 2
+        },
+        {
+          "no": "ASC 730-20 & Cross-Framework",
+          "heading": "R&D Funding Arrangements & Major Divergence from IAS 38 / CAS 6",
+          "text": "【合作研发融资安排（ASC 730-20）】评估主体是否将研发失败的实质性财务风险转移给第三方出资方：若主体实质承担偿还义务（无论研发成败），收款确认为借款负债；若风险实质转移给对方，则按合同履约服务核算。\n【与 IAS 38 / CAS 6 最显著利润表差异】IAS 38.57 与我国 CAS 6 强制要求将满足技术可行性等六项条件的「开发阶段支出」予以资本化；US GAAP（除 ASC 985-20 外售软件与 ASC 350-40 内部使用软件外）严禁资本化开发支出，直接造成美股药企与科技公司研发费用率显著高于同业 IFRS/A 股公司。",
+          "seq": 3
+        },
+        {
           "no": "US GAAP vs. IFRS / CAS",
           "heading": "Key Cross-Framework Differences",
           "text": "• Iconic Divergence from IAS 38 / CAS 6: IAS 38.57 and CAS 6 REQUIRE capitalization of internal development costs once 6 technical/commercial feasibility criteria are met; ASC 730 EXPENSES virtually all internal R&D as incurred (except software), significantly impacting EBITDA and R&D-heavy tech/pharma comparisons.",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official FASB Codification & Reference Entry",
           "text": "Official Portal (FASB Accounting Standards Codification®): https://asc.fasb.org/\nStatus: in_force (FASB ASC free Basic View available at https://asc.fasb.org/).",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -2707,16 +2851,28 @@
           "seq": 1
         },
         {
+          "no": "ASC 825-10-25 (Fair Value Option)",
+          "heading": "Unrestricted Fair Value Option (FVO) & Own Credit Risk in OCI",
+          "text": "【无门槛公允价值选择权（FVO）】ASC 825-10-25 允许主体在初始确认日，逐项、不可撤销地选择将绝大多数金融资产与金融负债（含权益法投资、非金融确定承诺及部分保险合同）按公允价值计量且变动计入损益（FVTPL），无需像 IFRS 9 那样证明存在「会计错配（Accounting Mismatch）」。\n【自身信用风险进 OCI（ASU 2016-01）】对选择 FVO 的金融负债，由主体「自身信用风险（Instrument-Specific Credit Risk）」变动引起的公允价值利得/损失须单独计入 OCI，避免企业信用恶化反而在利润表确认巨额「负债公允价值下降利得」，债务清偿时重分类转入损益（IFRS 9 禁止转入损益）。",
+          "seq": 2
+        },
+        {
+          "no": "ASC 825-10-50",
+          "heading": "Fair Value Disclosures for Amortized Cost Financial Instruments",
+          "text": "【摊余成本工具公允价值披露】公众企业须在附注中披露按摊余成本计量的金融资产与负债（如长期借款、HTM 债券、贷款组合）的估计公允价值及对应 ASC 820 公允价值层级（非公众企业获 ASU 2016-01 豁免）。\n【与 IFRS 9 / CAS 22 对比】IFRS 9 仅在消除会计错配或组合公允价值管理时允许指定 FVTPL，门槛高于 ASC 825；且 IFRS 9 下金融负债自身信用风险进 OCI 后永久不重分类进损益。",
+          "seq": 3
+        },
+        {
           "no": "US GAAP vs. IFRS / CAS",
           "heading": "Key Cross-Framework Differences",
           "text": "• Fair Value Option Bar: ASC 825 allows an unconditional FVO; IFRS 9.4.1.5 / 4.2.2 restricts the FVO to eliminating an accounting mismatch or managing a group on a fair value basis.",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official FASB Codification & Reference Entry",
           "text": "Official Portal (FASB Accounting Standards Codification®): https://asc.fasb.org/\nStatus: in_force (FASB ASC free Basic View available at https://asc.fasb.org/).",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -2773,16 +2929,28 @@
           "seq": 1
         },
         {
+          "no": "ASC 830-10 & 830-20",
+          "heading": "Functional Currency, Transaction Gains/Losses & Highly Inflationary Economies",
+          "text": "【功能货币与外币交易】ASC 830 以实体主要经营现金流环境确定功能货币（Functional Currency），外币货币性项目期末汇兑损益计入当期损益（构成对境外实体长期净投资的集团内部外币往来款汇兑差额计入 OCI — CTA）。\n【恶性通货膨胀经济体刚性门槛（ASC 830-10-45-11）】当某国三年累计通胀率达到或超过 100% 时，强制认定为恶性通胀经济体，该境外子公司必须直接采用母公司报告货币（如美元）作为功能货币（按时间法 Temporal Method 重新计量，汇兑损益直入利润表），而 IFRS（IAS 29）采用物价指数先重述本地报表再按期末汇率折算。",
+          "seq": 2
+        },
+        {
+          "no": "ASC 830-30 (Translation & CTA)",
+          "heading": "Current Rate Method Translation & Cumulative Translation Adjustment (CTA) Release",
+          "text": "【现行汇率法折算】资产与负债按期末汇率折算，损益按加权平均汇率折算，折算差额计入累计其他综合收益（AOCI 中的 CTA）。\n【CTA 重分类转出（ASC 830-30-40）】仅当完成对境外实体的「完全或实质性完全清算」或「丧失对包含境外实体的子公司的控制权」时，全额将 CTA 转入损益；若部分处置权益法境外联营企业，则按处置比例结转对应 CTA。",
+          "seq": 3
+        },
+        {
           "no": "US GAAP vs. IFRS / CAS",
           "heading": "Key Cross-Framework Differences",
           "text": "• Highly Inflationary Accounting: ASC 830 switches functional currency to the parent's reporting currency (temporal remeasurement); IAS 29 restates local-currency statements using a general price index before translating at the closing rate.",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official FASB Codification & Reference Entry",
           "text": "Official Portal (FASB Accounting Standards Codification®): https://asc.fasb.org/\nStatus: in_force (FASB ASC free Basic View available at https://asc.fasb.org/).",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -2835,16 +3003,28 @@
           "seq": 1
         },
         {
+          "no": "ASC 835-20 (Capitalization of Interest)",
+          "heading": "Qualifying Assets, Avoidable Interest & Prohibition of Interest Income Offset",
+          "text": "【可资本化利息（Avoidable Interest）】主体自建固定资产或为出售/租赁而单独建造的离散项目（如船舶、房地产开发）在资本化期间（支出已发生、建造活动在进行、利息已发生三条件同时满足）须将「可避免利息」资本化计入资产成本，上限为当期实际总利息费用。\n【与 IAS 23 / CAS 17 关键差异】第一，ASC 835-20 严禁将专项借款闲置资金取得的临时投资收益冲减资本化利息金额（IAS 23.12 与 CAS 17 强制冲减）；第二，ASC 835-20 仅对非常规大批量生产的离散存货资本化利息，且计算口径不包含外币借款汇兑差额。",
+          "seq": 2
+        },
+        {
+          "no": "ASC 835-30 (Imputation of Interest)",
+          "heading": "Effective Interest Method & Debt Issuance Costs Presentation",
+          "text": "【实际利率法与债务发行费用列报】无息或显著低于市场利率的长期应收/应付票据须按市场利率折现确认折价/溢价，并在存续期内按实际利率法摊销。依据 ASU 2015-03，债务发行费用（Debt Issuance Costs）不再确认为递延资产，而是作为对应债务账面价值的直接扣减项列示（与债务折价列报一致，对齐 IFRS 9 / CAS 22）。",
+          "seq": 3
+        },
+        {
           "no": "US GAAP vs. IFRS / CAS",
           "heading": "Key Cross-Framework Differences",
           "text": "• Temporary Investment Income: IAS 23.12 REQUIRES deducting temporary investment income earned on specific borrowings from capitalized borrowing costs; ASC 835-20 generally prohibits netting investment income.",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official FASB Codification & Reference Entry",
           "text": "Official Portal (FASB Accounting Standards Codification®): https://asc.fasb.org/\nStatus: in_force (FASB ASC free Basic View available at https://asc.fasb.org/).",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -2977,16 +3157,28 @@
           "seq": 1
         },
         {
+          "no": "ASC 845-10-30",
+          "heading": "Fair Value Baseline & Commercial Substance Exception",
+          "text": "【公允价值计量总则】非货币性资产交换原则上按换出资产（或更可靠确定的换入资产）的公允价值计量，并确认换出资产的处置利得或损失。\n【三大账面价值例外】当满足以下任一情形时，改按换出资产账面价值计量且不确认利得：（1）公允价值均无法合理确定；（2）旨在便利向客户销售的同类存货互换；（3）交易缺乏「商业实质（Commercial Substance）」，即换入与换出资产未来现金流的风险、时间或金额预期无显著变化，或主体特定价值无显著差异。",
+          "seq": 2
+        },
+        {
+          "no": "ASC 845-10-30 (Boot & Spin-Offs)",
+          "heading": "Monetary Boot (<25% Threshold) & Nonreciprocal Transfers to Owners",
+          "text": "【含货币补价（Boot）处理】若非货币性交换附带现金补价且现金占比 ≥25%，整笔交易视为货币性交易按公允价值确认损益；若缺乏商业实质且收到现金补价（<25%），收款方按收到现金占总对价比例确认部分利得。\n【向股东分派非货币资产（Spin-Off）】常规向股东分派非现金资产（如物业分红）按公允价值计量并确认损益；但将子公司业务分拆独立上市（Spin-Off）按账面价值结转，不确认利得（IFRIC 17 则要求绝大多数非现金分红按公允价值计量）。",
+          "seq": 3
+        },
+        {
           "no": "US GAAP vs. IFRS / CAS",
           "heading": "Key Cross-Framework Differences",
           "text": "• Broadly aligned with IAS 16.24 / IAS 38.45 and CAS 7 Non-monetary Asset Exchanges (note that exchanges with customers fall under ASC 606 non-cash consideration).",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official FASB Codification & Reference Entry",
           "text": "Official Portal (FASB Accounting Standards Codification®): https://asc.fasb.org/\nStatus: in_force (FASB ASC free Basic View available at https://asc.fasb.org/).",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -3038,16 +3230,28 @@
           "seq": 1
         },
         {
+          "no": "ASC 850-10-50",
+          "heading": "Related Party Definitions, Required Disclosures & Arm's Length Caveat",
+          "text": "【关联方范围与核心披露】ASC 850 涵盖联营企业、员工福利信托、主要股东（持股 >10%）、管理层及其直系亲属，以及受共同控制的实体。对重大关联交易须披露：（1）关联关系性质；（2）交易描述（即使金额为零但对理解报表重要亦须披露）；（3）交易金额及条款变动；（4）期末应收/应付关联方余额及结算方式。\n【严禁无证据宣称「公允定价」（ASC 850-10-50-5）】明确规定除非企业能够提供可验证的客观证据，否则不得在附注中宣称关联交易「按独立公平交易条款（Arm's-length terms）」达成。",
+          "seq": 2
+        },
+        {
+          "no": "ASC 850 vs. IAS 24 / CAS 36",
+          "heading": "Key Differences — KMP Compensation & Common Control Disclosure",
+          "text": "【关键管理人员薪酬披露差异】IAS 24.17 与 CAS 36 强制要求在财务报表附注中披露关键管理人员（KMP）薪酬总额；ASC 850 明确豁免在财务报表附注中披露常规雇员与高管薪酬（美股上市公司改由 SEC Reg S-K Item 402 在 Proxy Statement / 10-K 非财务章节详尽披露）。\n【共同控制预警】即使未发生任何交易，若报告主体与其他实体受同一控制且该控制关系可能导致财务状况或经营成果显著不同于独立经营，ASC 850-10-50-6 要求披露该控制关系。",
+          "seq": 3
+        },
+        {
           "no": "US GAAP vs. IFRS / CAS",
           "heading": "Key Cross-Framework Differences",
           "text": "• Key Difference from IAS 24 / CAS 36: ASC 850 excludes key management personnel (KMP) compensation disclosures from the financial statement footnotes (covered in SEC proxy statements for public companies), whereas IAS 24.17 mandates KMP compensation disclosures in the footnotes.",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official FASB Codification & Reference Entry",
           "text": "Official Portal (FASB Accounting Standards Codification®): https://asc.fasb.org/\nStatus: in_force (FASB ASC free Basic View available at https://asc.fasb.org/).",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -3100,16 +3304,28 @@
           "seq": 1
         },
         {
+          "no": "ASC 855-10-25",
+          "heading": "Recognized (Type I) vs. Nonrecognized (Type II) Subsequent Events",
+          "text": "【两类期后事项划分】\n（1）调整事项（Recognized Subsequent Events / Type I）：对资产负债表日「已存在状况」提供补充证据的事项（如期后客户破产证实期末应收账款已减值、期后诉讼和解印证期末预计负债金额），必须调整期末财务报表金额；\n（2）非调整事项（Nonrecognized Subsequent Events / Type II）：资产负债表日后「新发生」的状况（如期后火灾、重大并购、增发股票、股市暴跌），不得调整期末报表，但若不披露将导致报表误导，则须披露事件性质及财务影响估计。",
+          "seq": 2
+        },
+        {
+          "no": "ASC 855-10-25 & 50 (Evaluation Cutoff)",
+          "heading": "Issued vs. Available to Be Issued Cutoff & Reissuance Rules",
+          "text": "【评估截止日差异】SEC 注册人须评估期后事项直至财务报表「正式报出日（Date financial statements are issued，即提交 SEC 公开分发的日期）」，且无需在附注中披露该日期（SEC 规则豁免）；非 SEC 实体评估至「可供报出日（Available to be issued）」并必须在附注中明示该截止日期。\n【与 IAS 10 / CAS 29 对比】IAS 10 与 CAS 29 均以「董事会批准报出日（Date authorized for issue）」为截止日，与 US GAAP 的实际公开报出日存在实务时间差；此外，美股报表因重述或回溯调整重新发布（Reissuance）时，一般不针对原报告日之后新发生的非调整事项更新披露（双重日期除外）。",
+          "seq": 3
+        },
+        {
           "no": "US GAAP vs. IFRS / CAS",
           "heading": "Key Cross-Framework Differences",
           "text": "• Cutoff Date: ASC 855 runs through the date financial statements are ISSUED (for SEC filers), whereas IAS 10.3 runs through the date financial statements are AUTHORIZED FOR ISSUE (typically slightly earlier).",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official FASB Codification & Reference Entry",
           "text": "Official Portal (FASB Accounting Standards Codification®): https://asc.fasb.org/\nStatus: in_force (FASB ASC free Basic View available at https://asc.fasb.org/).",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -3162,16 +3378,28 @@
           "seq": 1
         },
         {
+          "no": "ASC 860-10-40 (Three Derecognition Criteria)",
+          "heading": "Financial-Components Approach — Legal Isolation, Pledge/Exchange & Effective Control",
+          "text": "【金融资产转移终止确认三要件（ASC 860-10-40-5）】US GAAP 采用「控制权导向的金融组件法（Financial-Components Approach）」，仅当同时满足三项刚性条件时，转出方方可作为销售（Sale）终止确认金融资产（否则视为质押借款 Secured Borrowing）：\n（1）法律隔离（Legal Isolation）：已转移资产与转出方实现破产隔离（通常需法律顾问出具 True Sale / Non-Consolidation 法律意见书）；\n（2）受让方自由处置权：受让方（或证券化实体受益人）有权不受实质限制地质押或交换该资产；\n（3）转出方丧失有效控制（No Effective Control）：转出方不持有强制回购协议或单方面强制买回特定非易得资产的权利。",
+          "seq": 2
+        },
+        {
+          "no": "ASC 860-20 & 860-50 (Repos & Servicing)",
+          "heading": "Repurchase Agreements, Securitization Servicing Assets vs. IFRS 9",
+          "text": "【回购协议与服务资产】常规回购协议（Repos）因转出方保留有效控制而作为抵押借款核算；资产证券化中保留的贷款服务权利（Servicing Assets/Liabilities）须单独按公允价值初始确认，后续可选择摊销法或公允价值法。\n【与 IFRS 9 / CAS 23 核心差异】IFRS 9 与 CAS 23 优先测试「风险与报酬转移（Risks and Rewards Test）」，仅在既未转移也未保留几乎全部风险报酬时才测试控制权，且包含「继续涉入（Continuing Involvement）」计量；ASC 860 则完全以法律隔离与控制权三要件为唯一判据，不设风险报酬测试与继续涉入模型。",
+          "seq": 3
+        },
+        {
           "no": "US GAAP vs. IFRS / CAS",
           "heading": "Key Cross-Framework Differences",
           "text": "• Major Divergence from IFRS 9.3.2 / CAS 23: IFRS 9 focuses primarily on transfer of RISKS AND REWARDS before evaluating control (and permits continuing-involvement partial derecognition); ASC 860 focuses strictly on LEGAL ISOLATION AND CONTROL.",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official FASB Codification & Reference Entry",
           "text": "Official Portal (FASB Accounting Standards Codification®): https://asc.fasb.org/\nStatus: in_force (FASB ASC free Basic View available at https://asc.fasb.org/).",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -3224,16 +3452,28 @@
           "seq": 1
         },
         {
+          "no": "ASC 944-40 (ASU 2018-12 LDTI)",
+          "heading": "Long-Duration Targeted Improvements (LDTI) — Cash Flow Assumptions & MRBs",
+          "text": "【寿险长险准则重大改革（LDTI，2023 年生效）】针对传统长险合同（寿险、年金、长期护理险），ASU 2018-12 废除了「锁定初始精算假设（Lock-In）」的旧规则：\n（1）未来保单给付负债（LFPB）：至少每年一次更新死亡率、退保率、费用率等现金流假设，变动追溯重算净保费率并计入当期损益；\n（2）现行折现率：每季度按高质量单 A 级固定收益工具收益率更新折现率，折现率变动影响直接计入 OCI（平滑利润表波动）；\n（3）市场风险福利（Market Risk Benefits, MRBs，如变额年金最低身故/提款保证）：强制统一按公允价值计量，变动入损益（自身信用风险变动入 OCI）。",
+          "seq": 2
+        },
+        {
+          "no": "ASC 944-30 & Cross-Framework",
+          "heading": "Simplified DAC Amortization & Divergence from IFRS 17 / CAS 25",
+          "text": "【递延获取成本（DAC）简化摊销】LDTI 取消了与毛利润挂钩的复杂 DAC 摊销及影子 DAC 调整，改为在保单预期存续期内按恒定水平基础（Constant-Level Basis，如有效保额）直线摊销，且不再计息。\n【与 IFRS 17 / CAS 25 根本分歧】US GAAP（ASC 944 LDTI）保留了传统「保费直接确认为收入」的利润表结构，且未引入合同服务边际（CSM）体系；而 IFRS 17 与我国 CAS 25 全面转向「履约现金流 + CSM 释放」模型并剔除保费中的投资成分，两者在寿险收入规模与利润释放节奏上完全不可直接横向对比。",
+          "seq": 3
+        },
+        {
           "no": "US GAAP vs. IFRS / CAS",
           "heading": "Key Cross-Framework Differences",
           "text": "• Major Divergence from IFRS 17 / CAS 25: IFRS 17 builds a unified current-value Contractual Service Margin (CSM) model across all insurance contracts; US GAAP (ASC 944 + LDTI) retains separate short-duration vs. long-duration models without a CSM.",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official FASB Codification & Reference Entry",
           "text": "Official Portal (FASB Accounting Standards Codification®): https://asc.fasb.org/\nStatus: in_force (FASB ASC free Basic View available at https://asc.fasb.org/).",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -3286,16 +3526,28 @@
           "seq": 1
         },
         {
+          "no": "ASC 985-20-25 (External-Use Software)",
+          "heading": "Technological Feasibility Threshold for Software to Be Sold or Licensed",
+          "text": "【外售软件资本化唯一窗口】ASC 985-20 适用于拟对外出售、许可或以其他方式商业化的软件产品（不含纯 SaaS 托管云服务，后者适用 ASC 350-40 内部使用软件规则）：\n（1）技术可行性（Technological Feasibility）达成前：所有规划、设计、编码与测试成本按 ASC 730 强制费用化；\n（2）技术可行性达成（完成详细程序设计或可运行原型模型 Working Model）至软件可供普遍商业发布（General Release）期间：直接编码与测试成本强制资本化；\n（3）商业发布后：维护与客户支持成本费用化。",
+          "seq": 2
+        },
+        {
+          "no": "ASC 985-20-35 & ASC 350-40 Boundary",
+          "heading": "Greater-of Amortization, NRV Ceiling & Agile/SaaS Practical Reality",
+          "text": "【摊销与减值】资本化软件成本按「当期毛收入占预期总毛收入比例法」与「剩余估计经济寿命直线法」两者孰高逐期摊销，每期末按未摊销成本与可变现净值（NRV）孰低测试减值（禁止转回）。\n【敏捷开发与 SaaS 实务】在现代敏捷开发（Agile）模式下，技术可行性往往在临近商业发布前才确立，因此实务中 ASC 985-20 资本化窗口极窄、绝大多数支出费用化；而云厂商提供 SaaS 服务（客户无权自行部署软件）时转入 ASC 350-40，应用开发阶段资本化比例远高于传统外售软件。",
+          "seq": 3
+        },
+        {
           "no": "US GAAP vs. IFRS / CAS",
           "heading": "Key Cross-Framework Differences",
           "text": "• Under US GAAP, software development has two distinct models (ASC 985-20 for external sale vs. ASC 350-40 for internal-use/SaaS); under IFRS, both sit under IAS 38's unified 6-criteria development model.",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official FASB Codification & Reference Entry",
           "text": "Official Portal (FASB Accounting Standards Codification®): https://asc.fasb.org/\nStatus: in_force (FASB ASC free Basic View available at https://asc.fasb.org/).",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -3362,16 +3614,28 @@
           "seq": 1
         },
         {
+          "no": "Deloitte / PwC / KPMG / EY Guides",
+          "heading": "Authoritative Big 4 Public US GAAP Technical Handbooks & Topic Mapping",
+          "text": "【四大公开免费 US GAAP 技术手册导航】实务中查证复杂 ASC 细则与 SEC 最新问询口径，四大发布的年度专题手册是最权威的免费公开工具书：\n• Deloitte Roadmap Series（dart.deloitte.com）：专题覆盖最细，尤以收入（ASC 606）、租赁（ASC 842）、合并与 VIE（ASC 810）、所得税（ASC 740）、每股收益（ASC 260）及 IFRS vs US GAAP 对照著称；\n• PwC Viewpoint Accounting Guides（viewpoint.pwc.com）：结构清晰，适合快速检索公允价值（ASC 820）、金融工具（ASC 320/321/326/815）、企业合并（ASC 805）与财务报表列报；\n• KPMG Financial Reporting View Handbooks（frv.kpmg.us）：问答体例详尽，突出实务分录示例与 IFRS 差异；\n• EY Financial Reporting Developments (FRD)（ey.com/en_us/assurance/accountinglink）：对 SEC Reg S-X / S-K 规则与行业准则解析最为深入。",
+          "seq": 2
+        },
+        {
+          "no": "Practical Lookup Workflow",
+          "heading": "Recommended Three-Step US GAAP & Cross-Framework Research Workflow",
+          "text": "【跨境财报对比三步检索法】处理中概股（20-F）、赴美 IPO 或跨国并购准则转换（CAS ↔ IFRS ↔ US GAAP）时，建议遵循：\n（1）在本站「⚖ 差异对照」工作台定位主题（如收入、租赁、ECL vs CECL、减值、所得税、并购商誉），快速锁定三体系核心差异点与权威条文坐标；\n（2）在阅读器打开对应 ASC 主题精要与官方 ASC/SEC 链接核实最新 ASU 生效日（如 ASU 2023-07 分部费用、ASU 2024-03 DISE）；\n（3）针对边界复杂交易（如 VIE 合并、混合债务分拆、SaaS 合同修改），查阅上述四大公开手册的实务案例与 SEC 评论信（Comment Letters）汇总。",
+          "seq": 3
+        },
+        {
           "no": "US GAAP vs. IFRS / CAS",
           "heading": "Key Cross-Framework Differences",
           "text": "• Reference guide only (non-authoritative); always verify against authoritative FASB ASC and IFRS texts.",
-          "seq": 2
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official FASB Codification & Reference Entry",
           "text": "Official Portal (Deloitte US (Public Roadmap)): https://www.deloitte.com/us/en/services/audit-assurance/articles/us-aers-a-comparison-of-ifrs-standards-and-us-gaap-bridging-the-differences.html\nStatus: in_force (FASB ASC free Basic View available at https://asc.fasb.org/).",
-          "seq": 3
+          "seq": 5
         }
       ]
     }
