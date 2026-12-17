@@ -5,13 +5,14 @@ FinLex 正式静态站点（site/ PWA）构建脚本（零第三方依赖，需 
 用法：
 - 本地全量同步与构建（自动检测 ../finlex/backend/data/finlex.db）：
     python3 scripts/build_site.py
-- GitHub Actions CI 构建（不依赖外部 finlex.db，基于仓库内已提交的脱敏分片数据重建 site/ HTML 与 PWA 资产）：
+- GitHub Actions CI 构建（不依赖外部 finlex.db，基于仓库内已提交的脱敏分片数据重建 site/ HTML、CSS 与 PWA 资产）：
     python3 scripts/build_site.py --ci
 """
 
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import shutil
 import struct
@@ -24,6 +25,7 @@ from build_prototype import DEFAULT_DB, PROJECT_ROOT, PROTOTYPE_DIR, build_from_
 PWA_SRC_DIR = PROTOTYPE_DIR / "pwa"
 SITE_DIR = PROJECT_ROOT / "site"
 TEMPLATE_PATH = PROTOTYPE_DIR / "template.html"
+APP_CSS_PATH = PROTOTYPE_DIR / "app.css"
 
 
 def _png_chunk(tag: bytes, data: bytes) -> bytes:
@@ -45,7 +47,6 @@ def generate_pwa_png(path: Path, size: int) -> None:
         row = bytearray([0])  # filter type 0
         t_y = y / max(1, size - 1)
         for x in range(size):
-            # 圆角透明裁切
             dx = max(radius - x, 0.0, x - (size - 1 - radius))
             dy = max(radius - y, 0.0, y - (size - 1 - radius))
             if dx * dx + dy * dy > radius * radius:
@@ -56,15 +57,12 @@ def generate_pwa_png(path: Path, size: int) -> None:
             g = int(58 + (99 - 58) * t)
             b = int(138 + (235 - 138) * t)
             a = 255
-            # 左侧半透明目录面板
             if left_x1 <= x <= left_x2 and left_y1 <= y <= left_y2:
                 r = int(r * 0.78 + 255 * 0.22)
                 g = int(g * 0.78 + 255 * 0.22)
                 b = int(b * 0.78 + 255 * 0.22)
-            # 右上主原文卡片（纯白）
             elif right_x1 <= x <= right_x2 and top_y1 <= y <= top_y2:
                 r, g, b = 248, 250, 252
-            # 右下关联图谱卡片（浅蓝）
             elif right_x1 <= x <= right_x2 and bot_y1 <= y <= bot_y2:
                 r, g, b = 147, 197, 253
             row.extend((r, g, b, a))
@@ -107,29 +105,50 @@ def main() -> int:
     args = parser.parse_args()
 
     ensure_pwa_icons()
+    html_raw = TEMPLATE_PATH.read_text(encoding="utf-8")
+    css_raw = APP_CSS_PATH.read_text(encoding="utf-8") if APP_CSS_PATH.exists() else ""
+    shell_ver = hashlib.sha1((html_raw + "\n" + css_raw).encode("utf-8")).hexdigest()[:8]
+    html_text = html_raw.replace("__SHELL_VER__", shell_ver)
+
+    pwa_files = ["manifest.webmanifest", "sw.js", "icon.svg", "icon-192.png", "icon-512.png"]
+
+    def sync_shell_and_pwa(target_dir: Path) -> None:
+        (target_dir / "index.html").write_text(html_text, encoding="utf-8")
+        if css_raw:
+            assets_dir = target_dir / "assets"
+            assets_dir.mkdir(parents=True, exist_ok=True)
+            (assets_dir / "app.css").write_text(css_raw, encoding="utf-8")
+        for fname in pwa_files:
+            src = PWA_SRC_DIR / fname
+            if not src.exists():
+                continue
+            if fname == "sw.js":
+                sw_txt = src.read_text(encoding="utf-8").replace("__SHELL_VER__", shell_ver)
+                (target_dir / fname).write_text(sw_txt, encoding="utf-8")
+            else:
+                shutil.copy2(src, target_dir / fname)
+
     if args.include_private:
         private_site_dir = PROJECT_ROOT / "site_private"
         private_site_dir.mkdir(parents=True, exist_ok=True)
         db_stats = build_from_db(args.db, include_private=True, out_root=private_site_dir)
-        pwa_files = ["manifest.webmanifest", "sw.js", "icon.svg", "icon-192.png", "icon-512.png"]
-        for fname in pwa_files:
-            src = PWA_SRC_DIR / fname
-            if src.exists():
-                shutil.copy2(src, private_site_dir / fname)
+        sync_shell_and_pwa(private_site_dir)
         print(
             json.dumps(
                 {
                     "mode": "private_local",
                     "site_dir": "site_private/",
+                    "shell_ver": shell_ver,
                     "pwa_assets": pwa_files,
                     "db_sync_stats": {
                         "documents": db_stats["documents"],
                         "articles": db_stats["articles"],
                         "doc_links": db_stats["doc_links"],
                         "index_js_kb": db_stats["index_js_kb"],
-                        "ft_shards": db_stats["ft_shards"],
-                        "ft_total_kb": db_stats["ft_total_kb"],
-                        "ft_max_shard_kb": db_stats["ft_max_shard_kb"],
+                        "link_pairs_kb": db_stats["link_pairs_kb"],
+                        "idx_shards": db_stats["idx_shards"],
+                        "idx_total_kb": db_stats["idx_total_kb"],
+                        "idx_max_shard_kb": db_stats["idx_max_shard_kb"],
                     },
                 },
                 ensure_ascii=False,
@@ -151,33 +170,28 @@ def main() -> int:
             print("ERROR: 未找到 site/data/index.js 或 finlex.db，无法构建静态站点。", file=sys.stderr)
             return 1
 
-    # 同步 HTML 与 PWA 静态资产到 site/ 和 prototype/
-    html_text = TEMPLATE_PATH.read_text(encoding="utf-8")
-    (SITE_DIR / "index.html").write_text(html_text, encoding="utf-8")
-    (PROTOTYPE_DIR / "index.html").write_text(html_text, encoding="utf-8")
-
-    pwa_files = ["manifest.webmanifest", "sw.js", "icon.svg", "icon-192.png", "icon-512.png"]
-    for fname in pwa_files:
-        src = PWA_SRC_DIR / fname
-        if src.exists():
-            shutil.copy2(src, SITE_DIR / fname)
-            shutil.copy2(src, PROTOTYPE_DIR / fname)
-
-    # GitHub Pages 禁止 Jekyll 忽略下划线或静态资源
+    sync_shell_and_pwa(SITE_DIR)
+    sync_shell_and_pwa(PROTOTYPE_DIR)
     (SITE_DIR / ".nojekyll").write_text("", encoding="utf-8")
 
     result = {
         "mode": "ci" if args.ci else ("db_sync" if db_stats else "cached_data"),
         "site_dir": "site/",
+        "shell_ver": shell_ver,
+        "index_html_kb": round((SITE_DIR / "index.html").stat().st_size / 1024, 1),
+        "app_css_kb": round((SITE_DIR / "assets" / "app.css").stat().st_size / 1024, 1)
+        if (SITE_DIR / "assets" / "app.css").exists()
+        else 0.0,
         "pwa_assets": pwa_files,
         "db_sync_stats": {
             "documents": db_stats["documents"],
             "articles": db_stats["articles"],
             "doc_links": db_stats["doc_links"],
             "index_js_kb": db_stats["index_js_kb"],
-            "ft_shards": db_stats["ft_shards"],
-            "ft_total_kb": db_stats["ft_total_kb"],
-            "ft_max_shard_kb": db_stats["ft_max_shard_kb"],
+            "link_pairs_kb": db_stats["link_pairs_kb"],
+            "idx_shards": db_stats["idx_shards"],
+            "idx_total_kb": db_stats["idx_total_kb"],
+            "idx_max_shard_kb": db_stats["idx_max_shard_kb"],
         }
         if db_stats
         else None,

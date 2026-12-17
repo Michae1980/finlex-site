@@ -15,8 +15,10 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import hashlib
 import json
 import re
+import shutil
 import sqlite3
 import sys
 from collections import Counter, defaultdict
@@ -35,6 +37,191 @@ OUTPUT_HTML = PROTOTYPE_DIR / "index.html"
 
 # 隐私红线检测正则：禁止泄漏任何本机绝对路径
 LOCAL_PATH_RE = re.compile(r"(/Users/[^\s\"'<>]+|[A-Za-z]:\\Users\\[^\s\"'<>]+)")
+
+# 16 桶 VLQ 压缩二元倒排索引工具
+VLQ_ALPHA = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/"
+IDX_TOK_RE = re.compile(r"[\u4e00-\u9fff]+|[a-z0-9]+")
+
+
+def content_ver(text: str | bytes) -> str:
+    raw = text.encode("utf-8") if isinstance(text, str) else text
+    return hashlib.sha1(raw).hexdigest()[:10]
+
+
+def encode_vlq(num: int) -> str:
+    out = []
+    n = int(num)
+    while True:
+        chunk = n & 31
+        n >>= 5
+        if n > 0:
+            out.append(VLQ_ALPHA[chunk | 32])
+        else:
+            out.append(VLQ_ALPHA[chunk])
+            break
+    return "".join(out)
+
+
+def extract_article_terms(text: str) -> set[str]:
+    terms: set[str] = set()
+    for m in IDX_TOK_RE.finditer((text or "").lower()):
+        seg = m.group(0)
+        if ord(seg[0]) > 127:
+            for ch in seg:
+                terms.add(ch)
+            for j in range(len(seg) - 1):
+                terms.add(seg[j : j + 2])
+        elif len(seg) >= 2:
+            terms.add(seg)
+    return terms
+
+
+def build_vlq_idx_shards(
+    documents: list[dict],
+    articles_by_doc: dict[int, list[dict]],
+    out_data_dir: Path,
+) -> tuple[list[dict], list[int]]:
+    """构建 16 桶 VLQ 压缩二元倒排索引 site/data/idx/idx_0..f.js，并清理旧版 ft/ 目录。"""
+    idx_dir = out_data_dir / "idx"
+    if idx_dir.exists():
+        shutil.rmtree(idx_dir)
+    idx_dir.mkdir(parents=True, exist_ok=True)
+    ft_dir = out_data_dir / "ft"
+    if ft_dir.exists():
+        shutil.rmtree(ft_dir)
+    old_monolith = out_data_dir / "fulltext.js"
+    if old_monolith.exists():
+        old_monolith.unlink()
+
+    idx_doc_ids = [int(d["id"]) for d in documents]
+    postings: dict[str, list[tuple[int, int]]] = defaultdict(list)
+    for doc_i, did in enumerate(idx_doc_ids):
+        term_counts: Counter = Counter()
+        for art in articles_by_doc.get(did, []):
+            txt = f"{art.get('no') or ''} {art.get('heading') or ''} {art.get('text') or ''}"
+            for t in extract_article_terms(txt):
+                term_counts[t] += 1
+        for t, cnt in term_counts.items():
+            postings[t].append((doc_i, cnt))
+
+    buckets: dict[str, dict[str, str]] = {f"{i:x}": {} for i in range(16)}
+    for term, plist in postings.items():
+        bid = f"{ord(term[0]) & 15:x}"
+        buf = []
+        prev = 0
+        for doc_i, cnt in plist:
+            buf.append(encode_vlq(doc_i - prev))
+            buf.append(encode_vlq(cnt))
+            prev = doc_i
+        buckets[bid][term] = "".join(buf)
+
+    idx_shards_meta: list[dict] = []
+    for i in range(16):
+        bid = f"{i:x}"
+        bmap = buckets[bid]
+        fname = f"idx/idx_{bid}.js"
+        content = (
+            f'window.__finlexIdxShardLoaded&&window.__finlexIdxShardLoaded("{bid}",'
+            + json.dumps(bmap, ensure_ascii=False, separators=(",", ":"))
+            + ");\n"
+        )
+        (out_data_dir / fname).write_text(content, encoding="utf-8")
+        idx_shards_meta.append(
+            {
+                "id": bid,
+                "file": fname,
+                "v": content_ver(content),
+                "terms": len(bmap),
+                "kb": round(len(content.encode("utf-8")) / 1024, 1),
+            }
+        )
+    return idx_shards_meta, idx_doc_ids
+
+
+def write_link_pairs(doc_links: list[dict], out_data_dir: Path) -> tuple[str, str, float]:
+    """将全部文档边的条文关联明细拆出至 data/link_pairs.js 懒加载，大幅瘦身 index.js。"""
+    pairs_map: dict[str, list[list]] = {}
+    for e in doc_links:
+        raw_pairs = e.get("pairs") or []
+        if not raw_pairs:
+            continue
+        packed = [
+            [
+                p.get("from_art_no") or "",
+                int(p.get("from_seq") or 0),
+                p.get("to_art_no") or "",
+                int(p.get("to_seq") or 0),
+                p.get("note") or "",
+            ]
+            for p in raw_pairs
+        ]
+        if packed:
+            pairs_map[str(e["id"])] = packed
+    fname = "link_pairs.js"
+    content = (
+        "window.__finlexLinkPairsLoaded&&window.__finlexLinkPairsLoaded("
+        + json.dumps(pairs_map, ensure_ascii=False, separators=(",", ":"))
+        + ");\n"
+    )
+    (out_data_dir / fname).write_text(content, encoding="utf-8")
+    return fname, content_ver(content), round(len(content.encode("utf-8")) / 1024, 1)
+
+
+DOC_COLUMNS = [
+    "id",
+    "framework",
+    "domain",
+    "doc_type",
+    "title",
+    "display_title",
+    "series_badge",
+    "revision_badge",
+    "doc_no",
+    "issuer",
+    "pub_date",
+    "effective_date",
+    "status",
+    "version_level",
+    "version_note",
+    "date_warning",
+    "replaced_by_doc_id",
+    "source_name",
+    "source_url",
+    "source_kind",
+    "summary",
+    "first_preview",
+    "article_count",
+    "authority_rank",
+    "is_case",
+    "topic_id",
+    "topic_label",
+    "out_degree",
+    "in_degree",
+    "total_degree",
+]
+
+
+def pack_slim_documents(documents: list[dict]) -> dict:
+    """将文档元数据压缩为列式表（columnar_v1）以将 index.js 压至 600 KB 以内，前端水合时还原对象。"""
+    rows = [[d.get(c) for c in DOC_COLUMNS] for d in documents]
+    return {"cols": DOC_COLUMNS, "rows": rows}
+
+
+def pack_doc_links(doc_links: list[dict]) -> list[list]:
+    """将文档边压缩为紧凑列式数组（pairs 已拆至 link_pairs.js）。"""
+    return [
+        [
+            e["id"],
+            e["from_doc_id"],
+            e["to_doc_id"],
+            e["rel_kind"],
+            e["strength"],
+            e["score"],
+            e["tier"],
+            e["count"],
+        ]
+        for e in doc_links
+    ]
 
 FRAMEWORK_META = [
     {"id": "CN", "label": "中国准则与法规", "short": "中国准则"},
@@ -1155,70 +1342,10 @@ def build_from_db(db_path: Path, *, include_private: bool = False, out_root: Pat
         if tid in topic_labels
     ]
 
-    # 按 (准则体系, 领域) + 单片 ~1.2MB 上限切分全文检索分片（彻底消除单体大文件，支持按体系/领域按需加载）
-    out_ft_dir.mkdir(parents=True, exist_ok=True)
-    old_monolith = out_data_dir / "fulltext.js"
-    if old_monolith.exists():
-        old_monolith.unlink()
-
-    fw_dom_by_doc = {d["id"]: (d.get("framework", "CN"), d["domain"]) for d in documents}
-    rows_by_bucket: dict[tuple[str, str], list[list]] = defaultdict(list)
-    for r in fulltext_rows:
-        rows_by_bucket[fw_dom_by_doc.get(r[0], ("CN", "general"))].append(r)
-
-    ft_shards_meta: list[dict] = []
-    written_ft_files: set[str] = set()
-    bucket_order = [
-        ("CN", "tax"), ("CN", "general"), ("CN", "audit"), ("CN", "accounting"),
-        ("INTL", "accounting"), ("INTL", "audit"), ("INTL", "tax"), ("INTL", "general"),
-        ("US", "accounting"), ("US", "audit"), ("US", "tax"), ("US", "general"),
-    ]
-    for fw, dom in bucket_order:
-        dom_rows = rows_by_bucket.get((fw, dom), [])
-        if not dom_rows:
-            continue
-        chunk: list[list] = []
-        chunk_bytes = 0
-        shard_idx = 0
-        fw_prefix = "" if fw == "CN" else f"{fw.lower()}_"
-
-        def flush_chunk(c_rows: list[list], idx: int) -> None:
-            shard_id = f"{fw_prefix}{dom}_{idx}"
-            fname = f"ft_{shard_id}.js"
-            fpath = out_ft_dir / fname
-            payload_str = (
-                f'window.__finlexFtShardLoaded("{shard_id}",'
-                + json.dumps(c_rows, ensure_ascii=False, separators=(",", ":"))
-                + ");\n"
-            )
-            fpath.write_text(payload_str, encoding="utf-8")
-            written_ft_files.add(fname)
-            ft_shards_meta.append(
-                {
-                    "id": shard_id,
-                    "framework": fw,
-                    "domain": dom,
-                    "file": f"ft/{fname}",
-                    "rows": len(c_rows),
-                    "kb": round(fpath.stat().st_size / 1024, 1),
-                }
-            )
-
-        for r in dom_rows:
-            r_bytes = len(json.dumps(r, ensure_ascii=False, separators=(",", ":")).encode("utf-8")) + 1
-            if chunk and chunk_bytes + r_bytes > FT_SHARD_MAX_BYTES:
-                flush_chunk(chunk, shard_idx)
-                shard_idx += 1
-                chunk = []
-                chunk_bytes = 0
-            chunk.append(r)
-            chunk_bytes += r_bytes
-        if chunk:
-            flush_chunk(chunk, shard_idx)
-
-    for stale in out_ft_dir.glob("ft_*.js"):
-        if stale.name not in written_ft_files:
-            stale.unlink()
+    # 构建 16 桶 VLQ 压缩二元倒排索引（idx/idx_0..f.js）并拆出 link_pairs.js 懒加载
+    out_data_dir.mkdir(parents=True, exist_ok=True)
+    idx_shards_meta, idx_doc_ids = build_vlq_idx_shards(documents, articles_by_doc, out_data_dir)
+    link_pairs_file, link_pairs_v, link_pairs_kb = write_link_pairs(doc_links, out_data_dir)
 
     home_news_items: list[dict] = []
     home_news_path = INTL_DATA_DIR / "home_news.json"
@@ -1227,13 +1354,19 @@ def build_from_db(db_path: Path, *, include_private: bool = False, out_root: Pat
 
     index_payload = {
         "meta": {
+            "schema_version": "finlex.v2",
             "built_at": dt.datetime.now().strftime("%Y-%m-%d %H:%M"),
             "document_count": len(documents),
             "article_count": sum(len(v) for v in articles_by_doc.values()),
             "raw_link_count": len(raw_links),
             "doc_link_count": len(doc_links),
             "connected_doc_count": sum(1 for d in documents if d["total_degree"] > 0),
-            "ft_shards": ft_shards_meta,
+            "idx_shards": idx_shards_meta,
+            "idx_doc_ids": idx_doc_ids,
+            "link_pairs_file": link_pairs_file,
+            "link_pairs_v": link_pairs_v,
+            "documents_format": "columnar_v1",
+            "doc_links_format": "packed_v1",
         },
         "taxonomy": {
             "frameworks": FRAMEWORK_META,
@@ -1243,8 +1376,8 @@ def build_from_db(db_path: Path, *, include_private: bool = False, out_root: Pat
             "topics": topics_list,
         },
         "home_news": home_news_items,
-        "documents": documents,
-        "doc_links": doc_links,
+        "documents": pack_slim_documents(documents),
+        "doc_links": pack_doc_links(doc_links),
     }
 
     # 写出首屏索引与按文档条文分片
@@ -1336,8 +1469,8 @@ def build_from_db(db_path: Path, *, include_private: bool = False, out_root: Pat
         out_html_path.write_text(TEMPLATE_PATH.read_text(encoding="utf-8"), encoding="utf-8")
 
     topic_counts = Counter(d["topic_label"] for d in documents)
-    ft_total_kb = round(sum(s["kb"] for s in ft_shards_meta), 1)
-    ft_max_kb = max((s["kb"] for s in ft_shards_meta), default=0.0)
+    idx_total_kb = round(sum(s["kb"] for s in idx_shards_meta), 1)
+    idx_max_kb = max((s["kb"] for s in idx_shards_meta), default=0.0)
     return {
         "documents": len(documents),
         "articles": index_payload["meta"]["article_count"],
@@ -1348,9 +1481,10 @@ def build_from_db(db_path: Path, *, include_private: bool = False, out_root: Pat
         "privacy_redactions": privacy_redactions,
         "warnings": warnings,
         "index_js_kb": round(index_js_path.stat().st_size / 1024, 1),
-        "ft_shards": len(ft_shards_meta),
-        "ft_total_kb": ft_total_kb,
-        "ft_max_shard_kb": ft_max_kb,
+        "link_pairs_kb": link_pairs_kb,
+        "idx_shards": len(idx_shards_meta),
+        "idx_total_kb": idx_total_kb,
+        "idx_max_shard_kb": idx_max_kb,
         "topic_distribution": dict(topic_counts.most_common()),
     }
 
