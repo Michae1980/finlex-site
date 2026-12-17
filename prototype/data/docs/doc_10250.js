@@ -1,0 +1,1 @@
+window.__finlexDocLoaded(10250,{"id":10250,"articles":[{"id":1001149,"no":"Historical Scope","heading":"Original Purpose & Scope of IAS 25","text":"[历史定位]\n• IAS 25 于 1986 年 3 月发布，统一涵盖短期投资、长期投资及投资性房地产，但允许成本、市值、成本与市值孰低及重估价值等多种宽松选项，导致报表可比性不足。\n\n[现行替代追踪]\n• 2001 年 1 月 1 日起，金融投资部分由 IAS 39《金融工具：确认和计量》（现已由 IFRS 9 全面替代）接管，投资性房地产部分由 IAS 40《投资性房地产》接管，IAS 25 正式废止。","seq":0}]});

@@ -1,0 +1,453 @@
+{
+  "schema_version": "intl-data.v1",
+  "framework": "US",
+  "domain": "accounting",
+  "generated_at": "2026-12-17",
+  "source": "SEC.gov Staff Accounting Bulletins & AAER Enforcement Releases",
+  "source_policy": "Public official regulator/standard-setter metadata and structured technical summaries with official links.",
+  "count": 8,
+  "documents": [
+    {
+      "code": "SEC SAB 99",
+      "framework": "US",
+      "domain": "accounting",
+      "doc_type": "guidance",
+      "title": "SEC Staff Accounting Bulletin No. 99 — Materiality (SAB Topic 1.M)",
+      "display_title": "SEC SAB 99: Materiality (Quantitative & Qualitative Assessment)",
+      "series_badge": "SEC Staff Guidance",
+      "doc_no": "SAB No. 99 (Topic 1.M)",
+      "issuer": "U.S. Securities and Exchange Commission (SEC)",
+      "pub_date": "1999-08-12",
+      "effective_date": "1999-08-12",
+      "status": "in_force",
+      "version_level": "guidance",
+      "version_note": "SEC staff interpretation codified in SAB Topic 1.M (ASC 250-10-S99-1); widely applied in US GAAP materiality judgements.",
+      "source_name": "SEC.gov",
+      "source_url": "https://www.sec.gov/interps/account/sab99.htm",
+      "source_kind": "official",
+      "summary": "SEC Staff Accounting Bulletin No. 99 clarifies that registrants and auditors may not rely exclusively on quantitative thresholds (such as 5% of net income) to conclude that a misstatement is immaterial; qualitative factors and intentional earnings management can render quantitatively small misstatements material.",
+      "cited_codes": [
+        "ASC 250",
+        "CON 8",
+        "SEC Regulation S-X",
+        "PCAOB AS 2110",
+        "SEC SAB 108"
+      ],
+      "cas_links": [
+        [
+          "企业会计准则——基本准则",
+          "基本准则第十七条重要性原则（结合性质与金额判断）"
+        ],
+        [
+          "企业会计准则第28号——会计政策、会计估计变更和差错更正",
+          "前期重要差错判定与追溯重述"
+        ]
+      ],
+      "ifrs_links": [
+        [
+          "Practice Statement 2",
+          "IFRS 重要性判断实务公告（定量与定性双维评估）"
+        ],
+        [
+          "IAS 8",
+          "会计政策、会计估计变更和差错（重大前期差错）"
+        ]
+      ],
+      "articles": [
+        {
+          "no": "Core Principle",
+          "heading": "Rejection of Mechanical 5% Thresholds & Qualitative Factors (SAB Topic 1.M)",
+          "text": "[定量门槛不得作为唯一依据]\n• SEC 工作人员明确反对以“净利润 5%”等机械定量经验法则作为判断错报是否重大的唯一标准；定量门槛仅可作为初步筛查起点，必须结合具体环境与定性因素进行综合评估。\n• 参照最高法院 TSC Industries v. Northway 与 Basic Inc. v. Levinson 判例，若合理投资者极可能认为省略或错报该信息会改变所获信息的“整体组合（Total Mix）”，即构成重大错报。\n\n[核心定性考量因素]\n• 是否掩盖盈利或其他关键指标的趋势变化；是否将亏损转为盈利或反之；是否导致未能达成分析师一致预期。\n• 是否涉及对发行人运营或盈利能力具有重要意义的特定业务分部；是否影响监管合规、贷款契约（Debt Covenants）或管理层薪酬/奖金触发条件。\n• 是否源于管理层有意操纵（Intentional Misstatement）：即使金额低于 5%，蓄意制造“平滑利润”或掩盖非法交易的错报通常被认定为重大，且可能触犯 Exchange Act Section 13(b)(2) 账簿与内控条款。",
+          "seq": 0
+        },
+        {
+          "no": "Aggregation & Audit",
+          "heading": "Aggregating Misstatements & Interaction with Auditors",
+          "text": "[汇总评估与不得随意抵销]\n• 编制者与审计师必须分别及汇总评估未更正错报对单个报表项目、小计及整体财务报表的影响，不得以某项高估与另一项性质不同的低估简单相抵从而掩盖重大错报。\n• 审计师在发现有意错报或疑似舞弊迹象时，须依 PCAOB AS 2401 与 Exchange Act Section 10A 向审计委员会报告并重新评估控制环境与审计风险。\n\n[三体系对照]\n• US GAAP（SAB 99 + CON 8）与 IFRS（IAS 1 / IAS 8 / Practice Statement 2）及中国 CAS 基本准则在“金额与性质并重”原则上高度一致，但 SEC 在执法中对管理层主观意图与盈余管理采取更严厉的零容忍标准。",
+          "seq": 1
+        }
+      ]
+    },
+    {
+      "code": "SEC SAB 108",
+      "framework": "US",
+      "domain": "accounting",
+      "doc_type": "guidance",
+      "title": "SEC Staff Accounting Bulletin No. 108 — Quantifying Financial Statement Misstatements (SAB Topic 1.N)",
+      "display_title": "SEC SAB 108: Rollover & Iron Curtain Dual-Method Error Evaluation",
+      "series_badge": "SEC Staff Guidance",
+      "doc_no": "SAB No. 108 (Topic 1.N)",
+      "issuer": "U.S. Securities and Exchange Commission (SEC)",
+      "pub_date": "2006-09-13",
+      "effective_date": "2006-11-15",
+      "status": "in_force",
+      "version_level": "guidance",
+      "version_note": "Codified in SAB Topic 1.N (ASC 250-10-S99-2); governs dual-method quantification and Big R vs. little r restatement analysis.",
+      "source_name": "SEC.gov",
+      "source_url": "https://www.sec.gov/rules-regulations/staff-guidance/staff-accounting-bulletins/staff-accounting-bulletin-no-108",
+      "source_kind": "official",
+      "summary": "SEC Staff Accounting Bulletin No. 108 requires registrants to quantify the impact of prior-year uncorrected misstatements using both the rollover (income statement) and iron curtain (balance sheet) approaches, preventing multi-year accumulation of balance sheet errors.",
+      "cited_codes": [
+        "ASC 250",
+        "SEC SAB 99",
+        "SEC Regulation S-X",
+        "SOX (2002)"
+      ],
+      "cas_links": [
+        [
+          "企业会计准则第28号——会计政策、会计估计变更和差错更正",
+          "前期差错累计影响评估与追溯重述"
+        ]
+      ],
+      "ifrs_links": [
+        [
+          "IAS 8",
+          "前期差错更正与可比期间追溯调整"
+        ]
+      ],
+      "articles": [
+        {
+          "no": "Dual Approach",
+          "heading": "Rollover Approach vs. Iron Curtain Approach (SAB Topic 1.N)",
+          "text": "[双重测试法（Dual Approach）]\n• 滚雪球法（Rollover Approach）：聚焦利润表视角，衡量当期新发生错报及前期错报转回对当期损益的净影响；缺陷是容易忽视资产负债表日复一日累积的跨期余额偏差。\n• 铁幕法（Iron Curtain Approach）：聚焦资产负债表视角，衡量期末资产负债表累计错报若全部在当期一次性更正对当期损益的冲击；缺陷是若前期与当期同向错报金额相近，可能掩盖单年损益扭曲。\n• SAB 108 强制要求同时采用滚雪球法与铁幕法量化错报：只要任一方法下结合 SAB 99 定性因素构成重大，即必须进行更正，不得仅挑对自己有利的单一口径。",
+          "seq": 0
+        },
+        {
+          "no": "Restatement",
+          "heading": "Big R (Item 4.02) vs. little r Revision & Clawback Impact",
+          "text": "[Big R 与 little r 重述路径]\n• Big R 重述（Reissuance Restatement）：错报对前期已发布财务报表构成重大影响，须提交 Form 8-K Item 4.02 公告前期报表不再可依赖，并重编前期报表。\n• little r 修订（Revision Restatement）：错报对前期报表不重大，但若留待当期一次性更正则会严重扭曲当期报表（铁幕法触发），须在下一期定期报告中修订可比期间数字并披露差错性质。\n• 合规外溢效应：自 SEC Rule 10D-1（薪酬追回规则）生效后，Big R 与 little r 两类会计重述均可能触发上市公司高管激励薪酬的强制追回（Clawback）测算。",
+          "seq": 1
+        }
+      ]
+    },
+    {
+      "code": "SEC AAER: Revenue Cutoff",
+      "framework": "US",
+      "domain": "accounting",
+      "doc_type": "case",
+      "title": "SEC AAER Enforcement Digest — Premature Revenue Recognition, Bill-and-Hold & Channel Stuffing",
+      "display_title": "SEC AAER Case: Premature Revenue, Bill-and-Hold & Channel Stuffing",
+      "series_badge": "SEC AAER Enforcement",
+      "doc_no": "SEC AAER (ASC 606 / Reg S-X)",
+      "issuer": "U.S. Securities and Exchange Commission (Division of Enforcement)",
+      "pub_date": "2025-09-30",
+      "effective_date": "2025-09-30",
+      "status": "in_force",
+      "version_level": "info",
+      "version_note": "Representative SEC Accounting and Auditing Enforcement Release (AAER) synthesis for compliance reference.",
+      "source_name": "SEC.gov AAER",
+      "source_url": "https://www.sec.gov/enforcement-litigation/accounting-auditing-enforcement-releases",
+      "source_kind": "official",
+      "summary": "Synthesizes recurring SEC Accounting and Auditing Enforcement Releases (AAERs) targeting premature revenue recognition, undisclosed side agreements, non-compliant bill-and-hold arrangements, and quarter-end channel stuffing under ASC 606 and Exchange Act Section 13(a)/(b).",
+      "cited_codes": [
+        "ASC 606",
+        "SEC SAB 99",
+        "Securities Acts (1933 / 1934)",
+        "SOX (2002)"
+      ],
+      "cas_links": [
+        [
+          "企业会计准则第14号——收入",
+          "控制权转移时点、售后代管与可变对价退货权"
+        ]
+      ],
+      "ifrs_links": [
+        [
+          "IFRS 15",
+          "收入确认控制权转移与售后代管安排（B79–B82）"
+        ],
+        [
+          "ESMA Case: IFRS 15 Revenue",
+          "欧洲监管机构收入确认执法国别对照"
+        ]
+      ],
+      "articles": [
+        {
+          "no": "Enforcement Pattern",
+          "heading": "Typical Violations: Quarter-End Pull-Ins, Side Letters & Bill-and-Hold",
+          "text": "[高频违法模式]\n• 期末跨期提前确认（Cutoff Manipulation）：为达成季度收入指引，在商品尚未交付承运人或控制权尚未转移前提前开票入账，甚至篡改发货单日期（Keeping the Books Open）。\n• 隐匿抽屉协议（Undisclosed Side Letters）：销售人员与经销商私下签订无条件退货权、延长付款期或价格保护补充协议，未向财务部门披露，导致 ASC 606 可变对价约束与退货负债严重低估。\n• 不合规售后代管（Bill-and-Hold）：未满足 ASC 606-10-55-83 全部四项实质性条件（客户主动要求且具商业实质、商品已单独识别、随时可供交付、卖方不得挪用或转售给他人）即确认收入。\n• 渠道压货（Channel Stuffing）：期末通过异常折扣向分销商大量倾销远超终端需求的库存，且未在 MD&A（Reg S-K Item 303）中披露对未来期间收入的透支影响。",
+          "seq": 0
+        },
+        {
+          "no": "Regulatory Remedies",
+          "heading": "SEC Sanctions, Disgorgement & Control Remediation",
+          "text": "[监管处罚与整改要求]\n• SEC 通常援引 Securities Act Section 17(a) 与 Exchange Act Sections 10(b)、13(a)、13(b)(2)(A)/(B) 提起执法，处以巨额民事罚款、没收违法所得（Disgorgement）、高管禁入（Officer & Director Bar）及独立合规监察员。\n• 实务警示：财务团队须建立订单-发货-签收三单匹配自动控制、经销商库存消化率监控及销售返利跨部门对账机制，并评估是否触发 Rule 10D-1 薪酬追回。",
+          "seq": 1
+        }
+      ]
+    },
+    {
+      "code": "SEC AAER: Non-GAAP & Segments",
+      "framework": "US",
+      "domain": "accounting",
+      "doc_type": "case",
+      "title": "SEC AAER Enforcement Digest — Misleading Non-GAAP Measures & Improper Segment Aggregation",
+      "display_title": "SEC AAER Case: Non-GAAP Prominence (Reg G) & Segment Aggregation",
+      "series_badge": "SEC AAER Enforcement",
+      "doc_no": "SEC AAER (Reg G / ASC 280)",
+      "issuer": "U.S. Securities and Exchange Commission (Division of Enforcement)",
+      "pub_date": "2025-06-30",
+      "effective_date": "2025-06-30",
+      "status": "in_force",
+      "version_level": "info",
+      "version_note": "Representative SEC AAER enforcement reference on Regulation G, Item 10(e), and ASC 280 segment reporting.",
+      "source_name": "SEC.gov AAER",
+      "source_url": "https://www.sec.gov/enforcement-litigation/accounting-auditing-enforcement-releases",
+      "source_kind": "official",
+      "summary": "Reviews SEC enforcement actions addressing misleading Non-GAAP financial measures (excluding normal recurring cash operating expenses or violating equal-or-greater GAAP prominence under Reg G / Item 10(e)) and improper segment aggregation under ASC 280 to mask unprofitable lines.",
+      "cited_codes": [
+        "ASC 280",
+        "SEC Regulation S-K",
+        "SEC Regulation S-X",
+        "Securities Acts (1933 / 1934)"
+      ],
+      "cas_links": [
+        [
+          "企业会计准则第35号——分部报告",
+          "经营分部识别、合并标准与披露要求"
+        ]
+      ],
+      "ifrs_links": [
+        [
+          "IFRS 8",
+          "经营分部（CODM 口径与合并条件）"
+        ],
+        [
+          "IFRS 18",
+          "管理层定义的业绩衡量指标（MPM）披露规范"
+        ]
+      ],
+      "articles": [
+        {
+          "no": "Non-GAAP Pitfalls",
+          "heading": "Regulation G & Item 10(e) Violations (Tailored Accounting & Prominence)",
+          "text": "[Non-GAAP 执法红线]\n• 剔除正常且经常性现金经营费用（Normal, Recurring Cash Operating Expenses）：将日常营销获客成本、常规门店筹备费或持续性研发支出包装为“一次性/非经常性调整项”，违反 SEC Non-GAAP C&DI Question 100.01。\n• 定制化会计原则（Individually Tailored Recognition）：例如把按 ASC 606 随时间确认的订阅收入强行改为按账单/现金收款确认的“Adjusted Revenue”，直接构成误导性披露。\n• 违反同等或更高显著性要求（Equal or Greater Prominence）：在业绩新闻稿标题或首段突出 Non-GAAP 利润而省略或后置对应 GAAP 指标，或未提供清晰定量调节表（Reconciliation）。",
+          "seq": 0
+        },
+        {
+          "no": "Segment Abuse",
+          "heading": "ASC 280 Operating Segment Misaggregation & ASU 2023-07 Focus",
+          "text": "[分部报告操纵与监管重点]\n• 典型违规：企业首席经营决策者（CODM）内部按多条业务线审阅业绩并分配资源，却在对外财报中将高增长业务与亏损业务强行合并为单一报告分部，以掩盖核心业务毛利下滑，违反 ASC 280-10-50-11 类似经济特征（Similar Economic Characteristics）要求。\n• 配合 ASU 2023-07 生效，SEC 进一步加强对定期向 CODM 提供的“重大分部费用（Significant Segment Expenses）”披露完整性的审查。",
+          "seq": 1
+        }
+      ]
+    },
+    {
+      "code": "SEC AAER: Reserves & Contingencies",
+      "framework": "US",
+      "domain": "accounting",
+      "doc_type": "case",
+      "title": "SEC AAER Enforcement Digest — Cookie-Jar Reserves & Delayed Loss Contingency Accruals",
+      "display_title": "SEC AAER Case: Cookie-Jar Reserves & Loss Contingencies (ASC 450)",
+      "series_badge": "SEC AAER Enforcement",
+      "doc_no": "SEC AAER (ASC 450 / SAB 99)",
+      "issuer": "U.S. Securities and Exchange Commission (Division of Enforcement)",
+      "pub_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "status": "in_force",
+      "version_level": "info",
+      "version_note": "Representative SEC AAER enforcement reference on earnings smoothing via unsupported reserves and ASC 450 contingencies.",
+      "source_name": "SEC.gov AAER",
+      "source_url": "https://www.sec.gov/enforcement-litigation/accounting-auditing-enforcement-releases",
+      "source_kind": "official",
+      "summary": "Examines SEC enforcement cases involving 'cookie-jar' reserves (over-accruing restructuring, warranty, or tax reserves in strong quarters and releasing them to hit EPS targets in weak quarters) and failure to accrue or disclose reasonably possible litigation losses under ASC 450-20.",
+      "cited_codes": [
+        "ASC 450",
+        "SEC SAB 99",
+        "ASC 250",
+        "SEC Regulation S-K"
+      ],
+      "cas_links": [
+        [
+          "企业会计准则第13号——或有事项",
+          "预计负债确认条件与或有负债披露"
+        ]
+      ],
+      "ifrs_links": [
+        [
+          "IAS 37",
+          "准备、或有负债和或有资产（严禁一般性准备平滑利润）"
+        ]
+      ],
+      "articles": [
+        {
+          "no": "Cookie-Jar Reserves",
+          "heading": "Unsupported Accruals & Opportunistic Releases for EPS Management",
+          "text": "[“饼干罐”准备操纵]\n• 在业绩超预期季度无依据地超额计提重组准备、质保准备、诉讼准备或坏账准备（“藏利润”），随后在业绩承压季度转回准备以精准达成每股收益（EPS）指引，属于 SEC 高度打击的盈余管理行为。\n• 依据 ASC 450-20，损失准备仅在同时满足“很可能发生（Probable）”且“金额可合理估计（Reasonably Estimable）”时方可计提，严禁计提无特定对应风险的“一般性/缓冲性准备（General Reserves）”。",
+          "seq": 0
+        },
+        {
+          "no": "Disclosure Failure",
+          "heading": "Omission of Reasonably Possible Loss Ranges (ASC 450-20-50)",
+          "text": "[或有损失延迟披露]\n• 当重大诉讼、监管调查或和解谈判已达“合理可能（Reasonably Possible）”阶段时，发行人不得仅以“结果无法预测”为由长期拒绝披露可能损失金额或区间（Range of Loss），直到宣布巨额和解当日才突然计提。\n• SEC 强调此类“悬崖式”计提损害投资者知情权，且往往同时暴露内部法律部门与财务部门沟通机制的重大控制缺陷。",
+          "seq": 1
+        }
+      ]
+    },
+    {
+      "code": "SEC AAER: Goodwill Impairment",
+      "framework": "US",
+      "domain": "accounting",
+      "doc_type": "case",
+      "title": "SEC AAER Enforcement Digest — Delayed Goodwill & Long-Lived Asset Impairment",
+      "display_title": "SEC AAER Case: Delayed Goodwill Impairment & Fair Value Assumptions",
+      "series_badge": "SEC AAER Enforcement",
+      "doc_no": "SEC AAER (ASC 350 / ASC 360)",
+      "issuer": "U.S. Securities and Exchange Commission (Division of Enforcement)",
+      "pub_date": "2025-04-30",
+      "effective_date": "2025-04-30",
+      "status": "in_force",
+      "version_level": "info",
+      "version_note": "Representative SEC AAER enforcement reference on interim triggering events and fair value inputs under ASC 350/360/820.",
+      "source_name": "SEC.gov AAER",
+      "source_url": "https://www.sec.gov/enforcement-litigation/accounting-auditing-enforcement-releases",
+      "source_kind": "official",
+      "summary": "Highlights SEC enforcement actions against issuers that ignored interim goodwill impairment triggering events (sustained market cap decline below book value, loss of major customers, or cash flow shortfalls) or used unsupported DCF projections and reporting unit reorganizations to delay impairment under ASC 350 and ASC 820.",
+      "cited_codes": [
+        "ASC 350",
+        "ASC 360",
+        "ASC 820",
+        "SEC Regulation S-K"
+      ],
+      "cas_links": [
+        [
+          "企业会计准则第8号——资产减值",
+          "商誉减值测试、资产组认定与关键参数披露"
+        ]
+      ],
+      "ifrs_links": [
+        [
+          "IAS 36",
+          "资产减值迹象、现金产出单元（CGU）与可收回金额"
+        ],
+        [
+          "ESMA Case: IAS 36 Impairment",
+          "欧洲监管机构商誉中期减值迹象执法国别对照"
+        ]
+      ],
+      "articles": [
+        {
+          "no": "Triggering Events",
+          "heading": "Ignoring Interim Indicators & Market Cap Reconciliation",
+          "text": "[忽视中期减值触发事件]\n• 依据 ASC 350-20-35-30，除年度固定日期测试外，若中期发生触发事件（如股价持续跌破净资产、核心客户流失、连续多季未达预算、行业监管剧变或利率飙升），必须立即开展中期商誉减值测试。\n• SEC 执法常见违规包括：强行以“市场短期非理性波动”为由忽视市值远低于报告单元公允价值合计的显著缺口，且无法提供具备市场证据支持的控制权溢价（Control Premium）调节。",
+          "seq": 0
+        },
+        {
+          "no": "Valuation Bias",
+          "heading": "Unsupported DCF Projections & Opportunistic Reporting Unit Changes",
+          "text": "[估值模型操纵与报告单元重组]\n• 采用与内部董事会预算或历史实际表现严重背离的乐观收入增长率与利润率假设，或刻意压低加权平均资本成本（WACC）以抬高报告单元公允价值。\n• 在减值前夕缺乏真实业务整合实质而重新划分报告单元（Reporting Units），试图用高盈余单元的缓冲空间掩盖并购标的商誉减值，违反 ASC 350-20 与 ASC 280 一致性原则。",
+          "seq": 1
+        }
+      ]
+    },
+    {
+      "code": "SEC AAER: ICFR & SOX 302/404",
+      "framework": "US",
+      "domain": "audit",
+      "doc_type": "case",
+      "title": "SEC AAER Enforcement Digest — ICFR Material Weakness Concealment & False SOX Certifications",
+      "display_title": "SEC AAER Case: ICFR Material Weakness & SOX 302/404 Failures",
+      "series_badge": "SEC AAER Enforcement",
+      "doc_no": "SEC AAER (SOX 302 / 404 / AS 2201)",
+      "issuer": "U.S. Securities and Exchange Commission (Division of Enforcement)",
+      "pub_date": "2025-08-15",
+      "effective_date": "2025-08-15",
+      "status": "in_force",
+      "version_level": "info",
+      "version_note": "Representative SEC AAER enforcement reference on internal control over financial reporting (ICFR) and SOX executive certifications.",
+      "source_name": "SEC.gov AAER",
+      "source_url": "https://www.sec.gov/enforcement-litigation/accounting-auditing-enforcement-releases",
+      "source_kind": "official",
+      "summary": "Covers SEC enforcement actions where issuers failed to maintain effective Internal Control over Financial Reporting (ICFR), improperly downgraded material weaknesses to significant deficiencies without sufficient compensating controls, or filed inaccurate SOX Section 302/404 certifications.",
+      "cited_codes": [
+        "SOX (2002)",
+        "PCAOB AS 2201",
+        "SEC Regulation S-K",
+        "SEC SAB 99"
+      ],
+      "cas_links": [
+        [
+          "企业内部控制基本规范",
+          "内部控制缺陷认定、重大缺陷披露与内控评价报告"
+        ]
+      ],
+      "ifrs_links": [
+        [
+          "ISA 265",
+          "向治理层和管理层通报内部控制缺陷"
+        ]
+      ],
+      "articles": [
+        {
+          "no": "ICFR Failures",
+          "heading": "Downplaying Material Weaknesses & Persistent Unremediated Deficiencies",
+          "text": "[内控重大缺陷认定偏差]\n• 依据 SEC Rule 13a-15 与 PCAOB AS 2201，重大缺陷（Material Weakness）指一项或多项内控缺陷组合，导致财务报表重大错报未能被及时预防或发现存在“合理可能性（Reasonable Possibility）”。\n• 典型违规：即便尚未发生实际重大错报，若潜在错报敞口重大（“Could Have”测试），仍构成重大缺陷；部分发行人仅因当期未发现实质错报便将缺陷降级为“重要缺陷（Significant Deficiency）”而不予披露，或连续多年未完成整改，遭到 SEC 专项执法。",
+          "seq": 0
+        },
+        {
+          "no": "Executive Liability",
+          "heading": "False SOX 302/906 Certifications & Disclosure Controls",
+          "text": "[高管签字责任与披露控制]\n• CEO 与 CFO 签署 SOX 302 认证时须对披露控制与程序（DCP）及 ICFR 有效性承担个人责任；若明知存在重大控制漏洞、管理层凌驾或未解决的舞弊线索仍签署“有效”结论，将面临个人罚款、禁入及 SOX 304 薪酬追回。\n• 关键合规要点：建立独立的管理层评审控制（MRC）精度阈值记录，完整留痕缺陷严重程度评估与补偿性控制测试证据。",
+          "seq": 1
+        }
+      ]
+    },
+    {
+      "code": "SEC AAER: Auditor Independence",
+      "framework": "US",
+      "domain": "audit",
+      "doc_type": "case",
+      "title": "SEC AAER Enforcement Digest — Auditor Independence Violations & Insufficient Audit Evidence",
+      "display_title": "SEC AAER Case: Auditor Independence (Reg S-X 2-01) & Audit Failures",
+      "series_badge": "SEC AAER Enforcement",
+      "doc_no": "SEC AAER (Reg S-X 2-01 / PCAOB)",
+      "issuer": "U.S. Securities and Exchange Commission (Division of Enforcement)",
+      "pub_date": "2025-10-15",
+      "effective_date": "2025-10-15",
+      "status": "in_force",
+      "version_level": "info",
+      "version_note": "Representative SEC AAER & Rule 102(e) enforcement reference on auditor independence and PCAOB auditing standard violations.",
+      "source_name": "SEC.gov AAER",
+      "source_url": "https://www.sec.gov/enforcement-litigation/accounting-auditing-enforcement-releases",
+      "source_kind": "official",
+      "summary": "Summarizes SEC Rule 102(e) and AAER proceedings against accounting firms and engagement partners for violating Regulation S-X Rule 2-01 independence requirements (prohibited non-audit services, partner rotation, financial relationships) and failing to obtain sufficient appropriate audit evidence on fraud-risk accounts.",
+      "cited_codes": [
+        "SEC Regulation S-X",
+        "PCAOB AS 1105",
+        "PCAOB AS 2401",
+        "PCAOB QC 1000",
+        "SOX (2002)"
+      ],
+      "cas_links": [
+        [
+          "中国注册会计师职业道德守则第4号——审计和审阅业务对独立性的要求",
+          "审计独立性禁止情形与轮换要求"
+        ]
+      ],
+      "ifrs_links": [
+        [
+          "IESBA Code Part 4A",
+          "国际审计与审阅业务独立性准则"
+        ],
+        [
+          "ISA 240",
+          "财务报表审计中与舞弊相关的责任"
+        ]
+      ],
+      "articles": [
+        {
+          "no": "Independence",
+          "heading": "Reg S-X Rule 2-01 Prohibited Services & General Standard",
+          "text": "[审计独立性红线（Rule 2-01）]\n• 除明确禁止清单（代编账簿/财务报表、估值服务、管理层职能、或有收费、未按期轮换主审合伙人等）外，Rule 2-01(b) 确立“一般标准”：若了解全部相关事实的合理投资者认为会计师无法保持客观公正的判断，即丧失独立性。\n• 执法后果：一旦独立性受损，不仅会计师事务所与合伙人面临 SEC Rule 102(e) 执业暂停或吊销资格，发行人亦可能因年报缺乏“独立审计报告”而违反 Exchange Act 申报义务，被迫重聘事务所重新审计。",
+          "seq": 0
+        },
+        {
+          "no": "Audit Execution",
+          "heading": "Lack of Professional Skepticism, Fake Confirmations & Workpaper Integrity",
+          "text": "[审计程序与底稿违规]\n• 高频违规包括：过度依赖管理层口头声明而未对异常大额收入、关联方资金往来执行充分函证或替代测试（违反 PCAOB AS 1105 / AS 2310 / AS 2401）；项目质量复核（AS 1220）流于形式；在监管检查前篡改或补填审计底稿（违反 AS 1215）。\n• 伴随 PCAOB QC 1000 与 AS 1000 落地，SEC 与 PCAOB 强化对事务所全所质量管理体系（QMS）与合伙人问责的联合执法。",
+          "seq": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+window.__finlexDocLoaded(10246,{"id":10246,"articles":[{"id":1001145,"no":"Historical Scope","heading":"Original Purpose & Scope of IAS 13","text":"[历史定位]\n• IAS 13 于 1979 年 11 月发布，专门界定流动资产与流动负债的划分标准（以正常营业周期或资产负债表日后一年为界）及其列报方式。\n\n[现行替代追踪]\n• 1997 年修订版 IAS 1 将原 IAS 1、IAS 5 与 IAS 13 统一整合，IAS 13 于 1998 年 7 月 1 日废止。相关流动性划分规则现行载于 IAS 1.60–76ZA（并将在 2027 年转入 IFRS 18）。","seq":0}]});

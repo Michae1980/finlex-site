@@ -1,0 +1,325 @@
+{
+  "schema_version": "intl-data.v1",
+  "framework": "INTL",
+  "domain": "accounting",
+  "generated_at": "2026-12-17",
+  "source": "ESMA EECS Enforcement Decisions Extended Topical Digest",
+  "source_policy": "Public official regulator/standard-setter metadata and structured technical summaries with official links.",
+  "count": 6,
+  "documents": [
+    {
+      "code": "ESMA Case: IFRS 15 Variable Consideration",
+      "framework": "INTL",
+      "domain": "accounting",
+      "doc_type": "case",
+      "title": "ESMA EECS Enforcement Decision — IFRS 15 Variable Consideration Constraint & Performance Obligations",
+      "display_title": "EECS Case: IFRS 15 Variable Consideration Constraint & Bundled Obligations",
+      "series_badge": "ESMA Enforcement",
+      "doc_no": "ESMA-EECS-IFRS15-VC",
+      "issuer": "ESMA (FRWG / EECS)",
+      "pub_date": "2025-11-20",
+      "effective_date": "2025-11-20",
+      "status": "in_force",
+      "version_level": "info",
+      "version_note": "ESMA EECS database enforcement reference (non-authoritative; consult official ESMA extracts).",
+      "source_name": "ESMA",
+      "source_url": "https://www.esma.europa.eu/document/list-decisions-published-extracts-eecss-database-enforcement",
+      "source_kind": "official",
+      "summary": "ESMA EECS enforcement extract clarifying the IFRS 15.56–58 variable consideration constraint for volume rebates, price concessions, and contingent milestones, as well as identifying distinct performance obligations in bundled software/service contracts.",
+      "cited_codes": [
+        "IFRS 15",
+        "ESMA Case: IFRS 15 Revenue",
+        "IAS 8"
+      ],
+      "cas_links": [
+        [
+          "企业会计准则第14号——收入",
+          "可变对价限制（极可能不会发生重大转回）与单项履约义务识别"
+        ]
+      ],
+      "ifrs_links": [
+        [
+          "ASC 606",
+          "US GAAP 可变对价约束（Probable vs Highly Probable 口径对照）"
+        ]
+      ],
+      "articles": [
+        {
+          "no": "Facts & Issue",
+          "heading": "Rebates, Milestone Bonuses & Unbundled Licensing Assessments",
+          "text": "[案情与争议焦点]\n• 发行人在长期制造与软件许可合同中包含阶梯返利、客户验收奖金及“软件许可 + 持续云端更新”打包条款。发行人按期望值法将大部分里程碑奖金提前计入交易价格，并将软件许可与定制集成拆分为两项独立履约义务，从而在交付日一次性确认许可收入。\n• 监管核心问题：可变对价是否满足 IFRS 15.56“极可能不会发生累计已确认收入重大转回（Highly Probable）”约束条件？以及在客户高度依赖后续集成/更新时，许可是否具有合同层面可明确区分性（IFRS 15.27(b)）？",
+          "seq": 0
+        },
+        {
+          "no": "EECS Decision",
+          "heading": "Strict Application of IFRS 15.56–57 Constraint & Distinctness Criteria",
+          "text": "[执法裁决与实务启示]\n• 监管机构否决了发行人的提前确认处理：当奖金取决于发行人控制范围之外的外部监管审批或长期市场表现且缺乏可比历史经验时，依据 IFRS 15.57 须施加可变对价约束，直至不确定性消除方可确认。\n• 若后续集成服务对基础软件作出重大修改或定制，两者构成高度关联的单一组合产出（IFRS 15.29(a)），不得拆分提前确认许可收入，须作为单一履约义务在履约期间内确认，并在附注中充分披露关键判断（IFRS 15.123–126）。",
+          "seq": 1
+        }
+      ]
+    },
+    {
+      "code": "ESMA Case: IFRS 16 Sale & Leaseback",
+      "framework": "INTL",
+      "domain": "accounting",
+      "doc_type": "case",
+      "title": "ESMA EECS Enforcement Decision — IFRS 16 Sale and Leaseback, Modifications & Discount Rate",
+      "display_title": "EECS Case: IFRS 16 Sale & Leaseback Transfer Control & Lease Modifications",
+      "series_badge": "ESMA Enforcement",
+      "doc_no": "ESMA-EECS-IFRS16-SLB",
+      "issuer": "ESMA (FRWG / EECS)",
+      "pub_date": "2025-11-20",
+      "effective_date": "2025-11-20",
+      "status": "in_force",
+      "version_level": "info",
+      "version_note": "ESMA EECS database enforcement reference (non-authoritative; consult official ESMA extracts).",
+      "source_name": "ESMA",
+      "source_url": "https://www.esma.europa.eu/document/list-decisions-published-extracts-eecss-database-enforcement",
+      "source_kind": "official",
+      "summary": "ESMA EECS enforcement extract addressing seller-lessee accounting in sale-and-leaseback transactions (IFRS 16.99–103), including IFRS 15 transfer-of-control evaluation, partial gain recognition, lease liability remeasurement upon variable payments, and incremental borrowing rate (IBR) determination.",
+      "cited_codes": [
+        "IFRS 16",
+        "IFRS 15",
+        "ESMA Case: IFRS 16 Leases"
+      ],
+      "cas_links": [
+        [
+          "企业会计准则第21号——租赁",
+          "售后租回交易销售认定、部分利得确认与增量借款利率"
+        ]
+      ],
+      "ifrs_links": [
+        [
+          "ASC 842",
+          "US GAAP 售后租回全额利得确认与 IFRS 16 部分利得确认的核心差异"
+        ]
+      ],
+      "articles": [
+        {
+          "no": "Facts & Issue",
+          "heading": "Repurchase Options, Full Gain Recognition & IBR Selection",
+          "text": "[案情与争议焦点]\n• 发行人将核心物流地产出售给金融机构并立即租回 15 年，合同附带固定价格回购选择权；发行人按出售对价与账面价值之差全额确认处置收益，并在租回负债计量时采用集团一般无抵押债券利率作为增量借款利率（IBR）。\n• 监管焦点：存在实质性回购选择权时资产转让是否构成 IFRS 15 意义上的销售？即便构成销售，能否全额确认收益？IBR 是否反映了抵押资产性质与租赁期限？",
+          "seq": 0
+        },
+        {
+          "no": "EECS Decision",
+          "heading": "Financing Treatment vs. Partial Gain & Asset-Specific IBR",
+          "text": "[执法裁决与实务启示]\n• 存在实质性回购选择权（IFRS 15.B66）表明买方兼出租人未获得资产控制权，交易须按 IFRS 16.103(a) 作为抵押融资处理（继续确认原资产并确认 IFRS 9 金融负债），不得确认出售收益。\n• 即使满足销售条件，卖方兼承租人亦仅能就“转移给买方兼出租人的权利份额”确认损益（IFRS 16.100(a)），与保留使用权对应的利得须抵减使用权资产成本；且 IBR 必须反映类似期限、类似担保条件（以标的资产为抵押）及所处经济环境的融资利率，不得简单套用母公司无担保信用债利率。",
+          "seq": 1
+        }
+      ]
+    },
+    {
+      "code": "ESMA Case: IFRS 9 Supply Chain Finance",
+      "framework": "INTL",
+      "domain": "accounting",
+      "doc_type": "case",
+      "title": "ESMA EECS Enforcement Decision — IFRS 9 Reverse Factoring (Supplier Finance) & SPPI Assessment",
+      "display_title": "EECS Case: IFRS 9 Supplier Finance Derecognition & SPPI Features",
+      "series_badge": "ESMA Enforcement",
+      "doc_no": "ESMA-EECS-IFRS9-SCF",
+      "issuer": "ESMA (FRWG / EECS)",
+      "pub_date": "2025-11-20",
+      "effective_date": "2025-11-20",
+      "status": "in_force",
+      "version_level": "info",
+      "version_note": "ESMA EECS database enforcement reference (non-authoritative; consult official ESMA extracts).",
+      "source_name": "ESMA",
+      "source_url": "https://www.esma.europa.eu/document/list-decisions-published-extracts-eecss-database-enforcement",
+      "source_kind": "official",
+      "summary": "ESMA EECS enforcement extract examining derecognition and balance sheet/cash flow presentation of supplier finance (reverse factoring) arrangements under IFRS 9.3.3.2 and IAS 7, alongside SPPI contractual cash flow assessments for ESG-linked and structured debt instruments.",
+      "cited_codes": [
+        "IFRS 9",
+        "IAS 7",
+        "IFRS 7",
+        "ESMA Case: IFRS 9 ECL"
+      ],
+      "cas_links": [
+        [
+          "企业会计准则第22号——金融工具确认和计量",
+          "金融负债终止确认与合同现金流量特征（SPPI）测试"
+        ],
+        [
+          "企业会计准则第31号——现金流量表",
+          "供应商融资安排现金流分类与附注披露"
+        ]
+      ],
+      "ifrs_links": [
+        [
+          "ASC 405",
+          "US GAAP ASC 405-50 供应链融资披露规范对照"
+        ]
+      ],
+      "articles": [
+        {
+          "no": "Facts & Issue",
+          "heading": "Extended Payment Terms in Reverse Factoring & Cash Flow Classification",
+          "text": "[案情与争议焦点]\n• 发行人与银行建立反向保理（供应链融资）计划，银行向供应商提前付款，同时发行人获得较原商业信用期显著延长的付款期限并向银行支付融资费用；发行人仍将相关余额列报为“应付账款”，并将到期向银行的还款全部计入经营活动现金流出。\n• 另涉及一类与 ESG 指标挂钩的债券资产，发行人未分析挂钩条款是否改变基本借贷安排即按摊余成本计量。",
+          "seq": 0
+        },
+        {
+          "no": "EECS Decision",
+          "heading": "Substantial Modification, Borrowings Reclassification & IAS 7 Disclosures",
+          "text": "[执法裁决与实务启示]\n• 若反向保理显著延长了原有账期、新增担保或根本改变了法律义务对象，原应付账款按 IFRS 9.3.3.2 构成实质性修改而终止确认，新负债应重分类为金融借款（Borrowings），向银行的偿付须按筹资活动现金流出列报（同时披露非现金交易），并全面遵守 IAS 7.44F–44H 供应商融资安排定量披露要求。\n• 对含 ESG 挂钩特征的金融资产，须结合 IFRS 9 2024 年分类与计量修订，严格评估或有事件是否与基本借贷风险相一致并通过 SPPI 测试，否则须以公允价值计量且其变动计入当期损益（FVTPL）。",
+          "seq": 1
+        }
+      ]
+    },
+    {
+      "code": "ESMA Case: IAS 36 Cash Flows & WACC",
+      "framework": "INTL",
+      "domain": "accounting",
+      "doc_type": "case",
+      "title": "ESMA EECS Enforcement Decision — IAS 36 Value in Use Cash Flow Projections, Terminal Growth & Discount Rate",
+      "display_title": "EECS Case: IAS 36 VIU Cash Flows, Terminal Growth & Pre-Tax WACC",
+      "series_badge": "ESMA Enforcement",
+      "doc_no": "ESMA-EECS-IAS36-VIU",
+      "issuer": "ESMA (FRWG / EECS)",
+      "pub_date": "2025-11-20",
+      "effective_date": "2025-11-20",
+      "status": "in_force",
+      "version_level": "info",
+      "version_note": "ESMA EECS database enforcement reference (non-authoritative; consult official ESMA extracts).",
+      "source_name": "ESMA",
+      "source_url": "https://www.esma.europa.eu/document/list-decisions-published-extracts-eecss-database-enforcement",
+      "source_kind": "official",
+      "summary": "ESMA EECS enforcement extract scrutinizing IAS 36 Value in Use (VIU) models, including excluding uncommitted future restructurings/enhancements, capping long-term terminal growth rates, ensuring pre-tax discount rate consistency, and aligning climate-transition capex with sustainability reports.",
+      "cited_codes": [
+        "IAS 36",
+        "ESMA Case: IAS 36 Impairment",
+        "IFRS S2",
+        "IAS 1"
+      ],
+      "cas_links": [
+        [
+          "企业会计准则第8号——资产减值",
+          "资产预计未来现金流量现值、永续增长率与税前折现率"
+        ]
+      ],
+      "ifrs_links": [
+        [
+          "ASC 350",
+          "US GAAP 商誉减值公允价值（市场参与者视角）与 IAS 36 使用价值对比"
+        ]
+      ],
+      "articles": [
+        {
+          "no": "Facts & Issue",
+          "heading": "Over-Optimistic VIU Projections, Uncommitted Capex & Climate Disconnect",
+          "text": "[案情与争议焦点]\n• 发行人在商誉减值测试（使用价值 VIU 模型）中纳入了尚未承诺的扩张性资本支出与未来重组带来的成本节约，采用高于行业长期通胀与 GDP 增速的永续增长率，且在可持续报告中承诺高额脱碳转型投资却未将其反映在 VIU 现金流出预测中。\n• 此外，发行人在敏感性分析中未披露“关键假设发生合理可能变动导致账面价值超过可收回金额”所需的具体变动幅度（IAS 36.134(f)）。",
+          "seq": 0
+        },
+        {
+          "no": "EECS Decision",
+          "heading": "IAS 36.33/44 Restrictions, Pre-Tax Rate & Connected Reporting",
+          "text": "[执法裁决与实务启示]\n• 依据 IAS 36.44，使用价值现金流必须基于资产当前状况（Current Condition），严禁包含尚未作出承诺的未来重组或资产改良所产生的现金流入与流出；若需纳入市场参与者预期的改良效应，应改用公允价值减去处置费用后的净额（FVLCD）。\n• 永续增长率通常不得超过所在行业或国家的长期平均增长率（IAS 36.33(c)）；折现率须为反映货币时间价值及资产特定风险的税前折现率（IAS 36.55）；且财务报表减值假设必须与气候/可持续发展报告中的碳价、资产淘汰年限和转型资本开支保持内在一致。",
+          "seq": 1
+        }
+      ]
+    },
+    {
+      "code": "ESMA Case: IFRS 3 Business Combinations",
+      "framework": "INTL",
+      "domain": "accounting",
+      "doc_type": "case",
+      "title": "ESMA EECS Enforcement Decision — IFRS 3 Business vs. Asset Acquisition, Contingent Consideration & PPA",
+      "display_title": "EECS Case: IFRS 3 Business Definition, Contingent Consideration & PPA",
+      "series_badge": "ESMA Enforcement",
+      "doc_no": "ESMA-EECS-IFRS3-PPA",
+      "issuer": "ESMA (FRWG / EECS)",
+      "pub_date": "2025-11-20",
+      "effective_date": "2025-11-20",
+      "status": "in_force",
+      "version_level": "info",
+      "version_note": "ESMA EECS database enforcement reference (non-authoritative; consult official ESMA extracts).",
+      "source_name": "ESMA",
+      "source_url": "https://www.esma.europa.eu/document/list-decisions-published-extracts-eecss-database-enforcement",
+      "source_kind": "official",
+      "summary": "ESMA EECS enforcement extract covering the IFRS 3 concentration test and substantive process assessment for business vs. asset acquisitions, distinguishing contingent consideration from post-combination employee remuneration (IFRS 3.B55), and complete identification of separable intangible assets in Purchase Price Allocation (PPA).",
+      "cited_codes": [
+        "IFRS 3",
+        "IAS 38",
+        "IAS 19",
+        "IAS 12"
+      ],
+      "cas_links": [
+        [
+          "企业会计准则第20号——企业合并",
+          "非同一控制下企业合并、业务构成判断与可辨认无形资产公允价值"
+        ]
+      ],
+      "ifrs_links": [
+        [
+          "ASC 805",
+          "US GAAP 企业合并集中度测试与或有对价/员工薪酬区分"
+        ]
+      ],
+      "articles": [
+        {
+          "no": "Facts & Issue",
+          "heading": "Earn-Outs Tied to Employment & Residual Goodwill Inflation",
+          "text": "[案情与争议焦点]\n• 发行人收购一家科技公司，约定若创始股东继续留任满 3 年且达成业绩目标则支付额外对价（Earn-Out）；发行人将全部或有支付计入合并对价（商誉），且在收购价格分摊（PPA）中未将客户关系、核心技术许可单独确认为可辨认无形资产，导致几乎全部溢价归入不可摊销的商誉。\n• 另一收购交易仅购入单一房地产物业及租约而无实质管理流程，发行人却按企业合并处理并确认递延所得税负债与商誉。",
+          "seq": 0
+        },
+        {
+          "no": "EECS Decision",
+          "heading": "IFRS 3.B55 Automatic Forfeiture Rule & Separable Intangibles",
+          "text": "[执法裁决与实务启示]\n• 依据 IFRS 3.B55(a)，若或有支付在创始股东离职时自动失效（Automatic Forfeiture），则该支付实质上属于合并后职工薪酬（适用 IAS 19），必须在服务期内计入当期费用，不得计入企业合并对价与商誉。\n• 在 PPA 中必须系统识别满足“可分离性”或“源于合同/法定权利”标准的无形资产（客户关系、品牌、技术等），避免将应摊销的无形资产违规归入商誉；对几乎全部公允价值集中于单一或一组相似可辨认资产的收购，应适用集中度测试（IFRS 3.B7B）并按资产购买处理。",
+          "seq": 1
+        }
+      ]
+    },
+    {
+      "code": "ESMA Case: IAS 1 Going Concern & Covenants",
+      "framework": "INTL",
+      "domain": "accounting",
+      "doc_type": "case",
+      "title": "ESMA EECS Enforcement Decision — IAS 1 Going Concern Material Uncertainties & Debt Covenant Classification",
+      "display_title": "EECS Case: IAS 1 Going Concern Disclosures & Debt Covenant Classification",
+      "series_badge": "ESMA Enforcement",
+      "doc_no": "ESMA-EECS-IAS1-GC",
+      "issuer": "ESMA (FRWG / EECS)",
+      "pub_date": "2025-11-20",
+      "effective_date": "2025-11-20",
+      "status": "in_force",
+      "version_level": "info",
+      "version_note": "ESMA EECS database enforcement reference (non-authoritative; consult official ESMA extracts).",
+      "source_name": "ESMA",
+      "source_url": "https://www.esma.europa.eu/document/list-decisions-published-extracts-eecss-database-enforcement",
+      "source_kind": "official",
+      "summary": "ESMA EECS enforcement extract reinforcing IAS 1.25–26 going concern material uncertainty and 'close-call' significant judgement disclosures, alongside the 2024 IAS 1 amendments governing classification of non-current liabilities with covenants.",
+      "cited_codes": [
+        "IAS 1",
+        "IAS 10",
+        "IFRS 7",
+        "IFRS 18"
+      ],
+      "cas_links": [
+        [
+          "企业会计准则第30号——财务报表列报",
+          "持续经营评估与流动/非流动负债划分（含契约条款）"
+        ]
+      ],
+      "ifrs_links": [
+        [
+          "ASC 205",
+          "US GAAP ASC 205-40 持续经营评估期间与披露对照"
+        ]
+      ],
+      "articles": [
+        {
+          "no": "Facts & Issue",
+          "heading": "Close-Call Going Concern & Post-Balance-Sheet Covenant Waivers",
+          "text": "[案情与争议焦点]\n• 发行人面临大额债务于报告日后 12 个月内到期且已出现现金流紧张，管理层依赖尚未落地的再融资方案认定不存在持续经营重大不确定性，未在附注中披露关键判断与缓解措施可行性。\n• 同时，发行人某长期贷款在报告日已违反杠杆率契约条款，但于报告日后、报表批准报出前取得银行豁免函，发行人据此继续将该贷款列报为非流动负债。",
+          "seq": 0
+        },
+        {
+          "no": "EECS Decision",
+          "heading": "Mandatory Close-Call Judgements (IAS 1.122) & Reporting-Date Rights",
+          "text": "[执法裁决与实务启示]\n• 即使管理层最终得出“无重大不确定性”的临界结论（Close-Call Scenario），只要该结论涉及重大判断，亦必须依据 IAS 1.122 与 IFRS 解释委员会决议充分披露所依赖的关键假设、流动性缓冲及再融资条件。\n• 依据 IAS 1.72A–76ZA（附带契约条款的非流动负债修订），负债流动性分类严格以报告日当日存在的延期清偿权利为准：报告日已违约且豁免函系报告日后取得的，属于非调整事项（IAS 10），该负债在报告日必须重分类为流动负债；而仅在报告日后才需测试的未来契约不影响报告日分类，但须详细披露契约性质、合规风险及账面金额。",
+          "seq": 1
+        }
+      ]
+    }
+  ]
+}

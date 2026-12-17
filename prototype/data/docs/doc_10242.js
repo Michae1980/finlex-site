@@ -1,0 +1,1 @@
+window.__finlexDocLoaded(10242,{"id":10242,"articles":[{"id":1001141,"no":"Historical Scope","heading":"Original Purpose & Scope of IAS 4","text":"[历史定位]\n• IAS 4 于 1976 年 10 月发布，用于对各类应计折旧资产的折旧计提方法、使用寿命估计及披露作出统一规定。\n\n[现行替代追踪]\n• 随着资产分类准则不断细化，折旧与摊销条款逐步并入具体资产准则：IAS 16（不动产、厂场和设备）与 IAS 38（无形资产，1998 年发布）全面承接了 IAS 4 的核心规范，IAS 4 于 1999 年 7 月 1 日正式废止。","seq":0}]});

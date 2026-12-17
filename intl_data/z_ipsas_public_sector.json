@@ -1,0 +1,400 @@
+{
+  "schema_version": "intl-data.v1",
+  "framework": "INTL",
+  "domain": "accounting",
+  "generated_at": "2026-12-17",
+  "source": "IPSASB International Public Sector Accounting Standards Core Pack",
+  "source_policy": "Public official regulator/standard-setter metadata and structured technical summaries with official links.",
+  "count": 8,
+  "documents": [
+    {
+      "code": "IPSAS Conceptual Framework",
+      "framework": "INTL",
+      "domain": "accounting",
+      "doc_type": "standard",
+      "title": "IPSASB Conceptual Framework for General Purpose Financial Reporting by Public Sector Entities",
+      "display_title": "IPSAS Conceptual Framework: Public Sector Reporting & Service Potential",
+      "series_badge": "IPSASB Public Sector",
+      "doc_no": "IPSASB CF (2025 Amendments)",
+      "issuer": "IPSASB (IFAC)",
+      "pub_date": "2025-10-27",
+      "effective_date": "2025-10-27",
+      "status": "in_force",
+      "version_level": "core",
+      "version_note": "Updated 2023–2025 alongside IPSAS 46 (Measurement) and Definition of Material; 2026 Handbook also adds IPSAS 51 and IPSASB SRS 1.",
+      "source_name": "IPSASB",
+      "source_url": "https://www.ipsasb.org/standards-pronouncements",
+      "source_kind": "official",
+      "summary": "Establishes the foundational concepts for accrual-basis public sector financial reporting under IPSAS, emphasizing dual objectives of accountability and decision-making, service potential (not just cash inflows) in asset definitions, and public-sector measurement bases.",
+      "cited_codes": [
+        "IPSAS 1",
+        "IPSAS 46",
+        "IPSAS 47",
+        "Conceptual Framework"
+      ],
+      "cas_links": [
+        [
+          "企业会计准则——基本准则",
+          "与我国《政府会计准则——基本准则》（财政部令第78号）及企业基本准则对照：公共部门强调受托责任与服务潜能"
+        ]
+      ],
+      "ifrs_links": [
+        [
+          "Conceptual Framework",
+          "IASB 概念框架（营利导向现金流 vs IPSAS 公共部门服务潜能与受托责任）"
+        ]
+      ],
+      "articles": [
+        {
+          "no": "Objectives & Elements",
+          "heading": "Accountability, Service Potential & Public Sector Characteristics",
+          "text": "[公共部门核心特征]\n• 报告目标：通用目的财务报告（GPFR）服务于资源提供者（纳税人、债权人、捐赠方）与公共服务接受者，兼具受托责任（Accountability）与决策有用性双重目标。\n• 资产定义突破：公共部门资产（如道路、公立医院、国防设施、文化遗产）往往不产生直接商业现金流，因此 IPSAS 将“服务潜能（Service Potential）”与经济利益并列为资源的核心属性。\n• 2023–2026 最新演进：更新第 5 章（会计要素）与第 7 章（计量，引入现行运营价值 COV）、2025 年更新重要性定义，并在 2026 年手册中纳入 IPSAS 51（保育用有形自然资源）与首部公共部门气候披露准则 IPSASB SRS 1。",
+          "seq": 0
+        },
+        {
+          "no": "CN Gov Comparison",
+          "heading": "Comparison with China Government Accounting Basic Standard",
+          "text": "[与中国政府会计准则对照]\n• 我国《政府会计准则——基本准则》（财政部令第 78 号）同样引入“服务潜力”概念并确立财务会计（权责发生制）与预算会计（收付实现制）适度分离又相互衔接的“双功能、双基础、双报告”模式。\n• 差异要点：IPSAS 体系以全面权责发生制财务报表为主轴，另设 IPSAS 24 规范预算与实际执行对比；我国政府会计则在同一账套内并行生成政府决算报告与政府综合财务报告。",
+          "seq": 1
+        }
+      ]
+    },
+    {
+      "code": "IPSAS 1",
+      "framework": "INTL",
+      "domain": "accounting",
+      "doc_type": "standard",
+      "title": "IPSAS 1 — Presentation of Financial Statements",
+      "display_title": "IPSAS 1: Public Sector Financial Statement Presentation",
+      "series_badge": "IPSASB Public Sector",
+      "doc_no": "IPSAS 1",
+      "issuer": "IPSASB (IFAC)",
+      "pub_date": "2006-12-01",
+      "effective_date": "2008-01-01",
+      "status": "in_force",
+      "version_level": "core",
+      "version_note": "Derived from IAS 1 with public-sector terminology (Net Assets/Equity, Surplus or Deficit); updated Oct 2025 for Definition of Material.",
+      "source_name": "IPSASB",
+      "source_url": "https://www.ipsasb.org/standards-pronouncements",
+      "source_kind": "official",
+      "summary": "Prescribes the overall structure, minimum line items, and presentation principles for accrual-basis general purpose financial statements of public sector entities, including the Statement of Financial Position, Statement of Financial Performance, and Statement of Changes in Net Assets/Equity.",
+      "cited_codes": [
+        "IPSAS Conceptual Framework",
+        "IPSAS 45",
+        "IPSAS 47",
+        "IAS 1"
+      ],
+      "cas_links": [
+        [
+          "企业会计准则第30号——财务报表列报",
+          "报表结构与流动性划分对照；中国政府部门另按《政府会计制度》编制资产负债表、收入费用表与预算收支表"
+        ]
+      ],
+      "ifrs_links": [
+        [
+          "IAS 1",
+          "IPSAS 1 源自 IAS 1，将“利润/权益”调整为公共部门术语“盈余或赤字 / 净资产”"
+        ]
+      ],
+      "articles": [
+        {
+          "no": "Complete Set",
+          "heading": "Components of Public Sector Financial Statements & Terminology",
+          "text": "[完整报表构成]\n• 财务状况表（Statement of Financial Position）：区分流动与非流动资产负债，底部列报“净资产/权益（Net Assets/Equity）”而非股东权益。\n• 财务绩效表（Statement of Financial Performance）：列报公共部门收入、费用与“当期盈余或赤字（Surplus or Deficit）”，费用可按性质或公共职能分类。\n• 净资产/权益变动表、现金流量表（IPSAS 2）、经批准预算与实际金额对比表（如公开预算，依据 IPSAS 24）及重要会计政策附注。",
+          "seq": 0
+        },
+        {
+          "no": "CN Gov Comparison",
+          "heading": "Alignment with Chinese Government Financial Reporting",
+          "text": "[与中国政府财务报告对照]\n• 我国《政府会计制度——行政事业单位会计科目和报表》编制的财务报表体系（资产负债表、收入费用表、净资产变动表、现金流量表）在权责发生制口径上与 IPSAS 1 高度可比，同时在预算会计维度单独列报预算收入支出表、预算结转结余变动表及财政拨款预算收入支出表。",
+          "seq": 1
+        }
+      ]
+    },
+    {
+      "code": "IPSAS 17",
+      "framework": "INTL",
+      "domain": "accounting",
+      "doc_type": "standard",
+      "title": "IPSAS 17 — Property, Plant, and Equipment (Superseded by IPSAS 45 from 2025)",
+      "display_title": "IPSAS 17: Public Sector Property, Plant & Equipment (Legacy)",
+      "series_badge": "IPSASB Public Sector",
+      "doc_no": "IPSAS 17",
+      "issuer": "IPSASB (IFAC)",
+      "pub_date": "2006-12-01",
+      "effective_date": "2008-01-01",
+      "status": "outdated",
+      "version_level": "historical",
+      "version_note": "Superseded by IPSAS 45 (Property, Plant, and Equipment) effective January 1, 2025.",
+      "replaced_by_code": "IPSAS 45",
+      "source_name": "IPSASB",
+      "source_url": "https://www.ipsasb.org/standards-pronouncements",
+      "source_kind": "official",
+      "summary": "Legacy IPSASB standard adapted from IAS 16 governing recognition, cost/revaluation measurement, depreciation, and derecognition of public sector property, plant, and equipment (including military and infrastructure assets), superseded by IPSAS 45 effective January 1, 2025.",
+      "cited_codes": [
+        "IPSAS 45",
+        "IPSAS 46",
+        "IAS 16"
+      ],
+      "cas_links": [
+        [
+          "企业会计准则第4号——固定资产",
+          "固定资产折旧与后续计量对照；中国政府部门对应《政府会计准则第3号——固定资产》与《第5号——公共基础设施》"
+        ]
+      ],
+      "ifrs_links": [
+        [
+          "IAS 16",
+          "IPSAS 17 原型准则（IPSAS 17 额外涵盖军事资产与基础设施，且重估盈余按资产类别处理）"
+        ]
+      ],
+      "articles": [
+        {
+          "no": "Legacy Framework",
+          "heading": "Public Sector Adaptations & Transition to IPSAS 45",
+          "text": "[传统规则与过渡替代]\n• IPSAS 17 源自 IAS 16，针对公共部门特点将专业军事设备与公共基础设施（公路、供水管网、桥梁）明确纳入核算范围，并允许在历史成本模式与重估价模式间选择（重估盈余按资产类别而非单项资产抵销）。\n• 局限性与替代：IPSAS 17 未要求确认文化遗产资产，且基础设施折旧与计量实务分歧较大；IPSASB 已发布 IPSAS 45（2025 年 1 月 1 日生效）全面替代 IPSAS 17。",
+          "seq": 0
+        }
+      ]
+    },
+    {
+      "code": "IPSAS 23",
+      "framework": "INTL",
+      "domain": "accounting",
+      "doc_type": "standard",
+      "title": "IPSAS 23 — Revenue from Non-Exchange Transactions (Taxes and Transfers) (Superseded by IPSAS 47 from 2026)",
+      "display_title": "IPSAS 23: Non-Exchange Revenue — Taxes & Transfers (Legacy)",
+      "series_badge": "IPSASB Public Sector",
+      "doc_no": "IPSAS 23",
+      "issuer": "IPSASB (IFAC)",
+      "pub_date": "2006-12-01",
+      "effective_date": "2008-06-30",
+      "status": "outdated",
+      "version_level": "historical",
+      "version_note": "Superseded by IPSAS 47 (Revenue) effective January 1, 2026.",
+      "replaced_by_code": "IPSAS 47",
+      "source_name": "IPSASB",
+      "source_url": "https://www.ipsasb.org/standards-pronouncements",
+      "source_kind": "official",
+      "summary": "Landmark legacy IPSASB standard governing non-exchange public sector revenue (taxes, grants, fines, debt forgiveness, and transfers), distinguishing stipulations with return obligations ('conditions') from 'restrictions'; superseded by IPSAS 47 effective January 1, 2026.",
+      "cited_codes": [
+        "IPSAS 47",
+        "IPSAS Conceptual Framework",
+        "IAS 20"
+      ],
+      "cas_links": [
+        [
+          "企业会计准则第16号——政府补助",
+          "附条件转移与无条件补助确认逻辑对照；中国政府部门对应政府会计财政拨款与非同级财政拨款收入规范"
+        ]
+      ],
+      "ifrs_links": [
+        [
+          "IAS 20",
+          "企业端政府补助与公共部门端非交换收入（税收/转移支付）的镜像对照"
+        ]
+      ],
+      "articles": [
+        {
+          "no": "Taxes & Stipulations",
+          "heading": "Taxable Events, Conditions vs. Restrictions & Transition to IPSAS 47",
+          "text": "[非交换收入核心机制]\n• 税收收入：在应税事件（Taxable Event，如赚取应税所得、发生应税销售、资产持有日）发生且符合资产确认条件时确认应收税款与收入。\n• 转移支付与附加条款：严格区分“条件（Conditions，未履约须退回资金，初始确认为负债，履约时转收入）”与“限制（Restrictions，仅限定用途而无退回义务，收到时即确认为收入）”。\n• 替代路径：自 2026 年 1 月 1 日起，IPSAS 47《收入》合并取代 IPSAS 9、IPSAS 11 与 IPSAS 23，以“约束性安排（Binding Arrangement）”重构公共部门收入模型。",
+          "seq": 0
+        }
+      ]
+    },
+    {
+      "code": "IPSAS 43",
+      "framework": "INTL",
+      "domain": "accounting",
+      "doc_type": "standard",
+      "title": "IPSAS 43 — Leases",
+      "display_title": "IPSAS 43: Public Sector Leases (Aligned with IFRS 16)",
+      "series_badge": "IPSASB Public Sector",
+      "doc_no": "IPSAS 43",
+      "issuer": "IPSASB (IFAC)",
+      "pub_date": "2022-01-31",
+      "effective_date": "2025-01-01",
+      "status": "in_force",
+      "version_level": "core",
+      "version_note": "Effective January 1, 2025; replaces IPSAS 13 and brings IFRS 16 right-of-use model to the public sector.",
+      "source_name": "IPSASB",
+      "source_url": "https://www.ipsasb.org/standards-pronouncements",
+      "source_kind": "official",
+      "summary": "Establishes the right-of-use (ROU) asset and lease liability accounting model for public sector lessees—aligned with IFRS 16—while retaining dual finance/operating lease classification for lessors, replacing IPSAS 13 from January 1, 2025.",
+      "cited_codes": [
+        "IPSAS 45",
+        "IPSAS 46",
+        "IFRS 16"
+      ],
+      "cas_links": [
+        [
+          "企业会计准则第21号——租赁",
+          "承租人统一使用权资产模型与短期/低价值租赁豁免对照"
+        ]
+      ],
+      "ifrs_links": [
+        [
+          "IFRS 16",
+          "IPSAS 43 在承租人与出租人模型上直接对标 IFRS 16，并同步推进公共部门特许优惠租赁（Concessionary Leases）修订"
+        ]
+      ],
+      "articles": [
+        {
+          "no": "Lessee & Lessor",
+          "heading": "Right-of-Use Model & Public Sector Implementation",
+          "text": "[承租人与出租人核心规则]\n• 承租人全面上表：除短期租赁（<=12 个月）和低价值资产租赁豁免外，政府机构作为承租人须在租赁期开始日确认使用权资产与租赁负债，消除原 IPSAS 13 下经营租赁表外融资扭曲。\n• 出租人双轨保留：政府作为公共物业或土地出租人时，继续沿用融资租赁与经营租赁分类模型。\n• 公共部门特有议题：对公共部门常见的低价/象征性租金租赁（Concessionary Leases，如 1 美元租约），IPSASB 通过修订明确其初始公允价值/现行运营价值计量及与 IPSAS 47 收入衔接。",
+          "seq": 0
+        }
+      ]
+    },
+    {
+      "code": "IPSAS 45",
+      "framework": "INTL",
+      "domain": "accounting",
+      "doc_type": "standard",
+      "title": "IPSAS 45 — Property, Plant, and Equipment",
+      "display_title": "IPSAS 45: Public Sector PPE, Infrastructure & Heritage Assets",
+      "series_badge": "IPSASB Public Sector",
+      "doc_no": "IPSAS 45",
+      "issuer": "IPSASB (IFAC)",
+      "pub_date": "2023-05-15",
+      "effective_date": "2025-01-01",
+      "status": "in_force",
+      "version_level": "core",
+      "version_note": "Effective January 1, 2025; supersedes IPSAS 17 and integrates heritage assets, infrastructure assets, and IPSAS 46 measurement.",
+      "source_name": "IPSASB",
+      "source_url": "https://www.ipsasb.org/standards-pronouncements",
+      "source_kind": "official",
+      "summary": "Replaces IPSAS 17 from January 1, 2025, establishing updated recognition, measurement (historical cost or current value via IPSAS 46), and disclosure rules for public sector property, plant, and equipment, explicitly bringing heritage assets and infrastructure assets within its scope.",
+      "cited_codes": [
+        "IPSAS 46",
+        "IPSAS 17",
+        "IPSAS 43",
+        "IAS 16"
+      ],
+      "cas_links": [
+        [
+          "企业会计准则第4号——固定资产",
+          "固定资产确认与折旧；中国政府部门另有《政府会计准则第3号——固定资产》《第5号——公共基础设施》与《第11号——文物资源》"
+        ]
+      ],
+      "ifrs_links": [
+        [
+          "IAS 16",
+          "相较 IAS 16，IPSAS 45 专门解决政府文化遗产（文物/历史建筑）与长寿命基础设施计量与折旧难题"
+        ]
+      ],
+      "articles": [
+        {
+          "no": "Heritage & Infra",
+          "heading": "Heritage Assets, Infrastructure Assets & Current Value Model",
+          "text": "[三大核心突破]\n• 文化遗产资产纳入表内：废除原 IPSAS 17 对文化遗产的确认豁免，明确只要文物、历史遗迹满足资产定义且可可靠计量，即须确认入账；对使用寿命不确定的文化遗产不计提折旧，但须关注减值迹象。\n• 公共基础设施全生命周期核算：明确道路、桥梁、防洪工程等基础设施的组件拆分折旧与后续大修资本化规则。\n• 计量模式与 IPSAS 46 衔接：后续计量允许选择“历史成本模式”或“现行价值模式（采用现行运营价值或公允价值）”，强化公共资产真实重置成本透明度。",
+          "seq": 0
+        },
+        {
+          "no": "CN Gov Comparison",
+          "heading": "Comparison with China Government Accounting Standards No. 3, 5 & 11",
+          "text": "[与中国政府会计准则对照]\n• 我国通过《政府会计准则第 3 号——固定资产》《第 5 号——公共基础设施》及《第 11 号——文物资源》分项规范上述资产，在“文物资源不计提折旧、公共基础设施按组件折旧”等实务处理上与 IPSAS 45 高度呼应，但我国政府会计以历史成本计量为主，极少采用现行价值重估。",
+          "seq": 1
+        }
+      ]
+    },
+    {
+      "code": "IPSAS 46",
+      "framework": "INTL",
+      "domain": "accounting",
+      "doc_type": "standard",
+      "title": "IPSAS 46 — Measurement",
+      "display_title": "IPSAS 46: Public Sector Measurement & Current Operational Value",
+      "series_badge": "IPSASB Public Sector",
+      "doc_no": "IPSAS 46",
+      "issuer": "IPSASB (IFAC)",
+      "pub_date": "2023-05-15",
+      "effective_date": "2025-01-01",
+      "status": "in_force",
+      "version_level": "core",
+      "version_note": "Effective January 1, 2025; introduces Current Operational Value (COV) alongside Fair Value and Historical Cost.",
+      "source_name": "IPSASB",
+      "source_url": "https://www.ipsasb.org/standards-pronouncements",
+      "source_kind": "official",
+      "summary": "Provides a single unified measurement framework for IPSAS, aligning Fair Value with IFRS 13 while introducing a public-sector-specific measurement basis—Current Operational Value (COV)—for assets held primarily for operational service capacity rather than financial return.",
+      "cited_codes": [
+        "IPSAS Conceptual Framework",
+        "IPSAS 45",
+        "IPSAS 43",
+        "IFRS 13"
+      ],
+      "cas_links": [
+        [
+          "企业会计准则第39号——公允价值计量",
+          "公允价值三层级输入值对照；中国《政府会计准则——基本准则》亦纳入历史成本、重置成本、现值、公允价值与名义金额五类计量属性"
+        ]
+      ],
+      "ifrs_links": [
+        [
+          "IFRS 13",
+          "IPSAS 46 的公允价值定义与三层级架构直接对标 IFRS 13，但新增公共部门专属“现行运营价值（COV）”"
+        ]
+      ],
+      "articles": [
+        {
+          "no": "Measurement Bases",
+          "heading": "Historical Cost, Current Operational Value (COV) & Fair Value",
+          "text": "[四大计量基础]\n• 历史成本（Historical Cost）与履行成本（Cost of Fulfillment，主要用于非财务交易负债）。\n• 公允价值（Fair Value）：全面对标 IFRS 13 脱手价格定义与三层级输入值，适用于以财务回报或出售为目的持有的公共资产（如投资性房地产、金融工具）。\n• 现行运营价值（Current Operational Value, COV）：IPSAS 46 首创的公共部门专属计量基础，指在计量日按现有用途继续提供同等服务能力所需支付的金额（立足于当前运营场景而非商业最高最佳用途 Highest and Best Use），有效解决公立学校、医院、市政道路估值脱离公共职能的痛点。",
+          "seq": 0
+        }
+      ]
+    },
+    {
+      "code": "IPSAS 47",
+      "framework": "INTL",
+      "domain": "accounting",
+      "doc_type": "standard",
+      "title": "IPSAS 47 — Revenue",
+      "display_title": "IPSAS 47: Unified Public Sector Revenue (Binding Arrangements)",
+      "series_badge": "IPSASB Public Sector",
+      "doc_no": "IPSAS 47",
+      "issuer": "IPSASB (IFAC)",
+      "pub_date": "2023-05-15",
+      "effective_date": "2026-01-01",
+      "status": "in_force",
+      "version_level": "core",
+      "version_note": "Effective January 1, 2026; supersedes IPSAS 9, IPSAS 11, and IPSAS 23 with a single dual-model revenue standard.",
+      "source_name": "IPSASB",
+      "source_url": "https://www.ipsasb.org/standards-pronouncements",
+      "source_kind": "official",
+      "summary": "Replaces IPSAS 9, IPSAS 11, and IPSAS 23 from January 1, 2026, introducing a unified public sector revenue model that distinguishes transactions without binding arrangements (e.g., taxes, unconditional grants) from transactions with binding arrangements (aligned with IFRS 15 five-step compliance obligation accounting).",
+      "cited_codes": [
+        "IPSAS 23",
+        "IPSAS Conceptual Framework",
+        "IPSAS 1",
+        "IFRS 15"
+      ],
+      "cas_links": [
+        [
+          "企业会计准则第14号——收入",
+          "五步法履约义务模型对照"
+        ],
+        [
+          "企业会计准则第16号——政府补助",
+          "无约束性安排补助与附条件转移支付对照"
+        ]
+      ],
+      "ifrs_links": [
+        [
+          "IFRS 15",
+          "IPSAS 47 在约束性安排分支中借鉴 IFRS 15 五步法，并扩展适用于公共部门第三方受益人履约义务"
+        ]
+      ],
+      "articles": [
+        {
+          "no": "Dual Model",
+          "heading": "Without Binding Arrangement vs. With Binding Arrangement (Compliance Obligations)",
+          "text": "[统一收入双分支模型]\n• 分支一：无约束性安排的交易（Transactions without Binding Arrangements，如税收、罚款、无条件捐赠或一般性财政拨款）：当满足资产确认条件且不存在尚未履行的法定义务时，于交易或应税事件发生时确认收入。\n• 分支二：存在约束性安排的交易（Transactions with Binding Arrangements，含商业合同及具有可执行履约条款的专项拨款/资助协议）：借鉴 IFRS 15 五步法，以“合规义务（Compliance Obligations）”为核心，在向资源提供方或指定第三方受益人履行义务时（某一时点或某一时段）确认收入。\n• 重大意义：终结了原 IPSAS 9/11（交换交易）与 IPSAS 23（非交换交易）的二元割裂，显著提升政府专项资金与公共服务合同收入确认的清晰度与可比性。",
+          "seq": 0
+        }
+      ]
+    }
+  ]
+}

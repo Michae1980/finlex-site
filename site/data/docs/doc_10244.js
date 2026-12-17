@@ -1,0 +1,1 @@
+window.__finlexDocLoaded(10244,{"id":10244,"articles":[{"id":1001143,"no":"Historical Scope","heading":"Original Purpose & Scope of IAS 6","text":"[历史定位]\n• IAS 6 于 1977 年 6 月发布，回应 1970 年代西方高通胀背景，要求企业披露在财务报表中反映物价变动影响所采用的会计程序。\n\n[现行替代追踪]\n• IAS 6 于 1983 年 1 月 1 日被更具操作性的 IAS 15《反映物价变动影响的信息》替代；此后 IAS 15 亦于 2005 年撤回，现行 IFRS 体系中由 IAS 29《恶性通货膨胀经济中的财务报告》专门规范恶性通胀环境下的报表重述。","seq":0}]});

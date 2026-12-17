@@ -1,0 +1,536 @@
+{
+  "schema_version": "intl-data.v1",
+  "framework": "INTL",
+  "domain": "accounting",
+  "generated_at": "2026-12-17",
+  "source": "IFRS Foundation Historical Superseded IAS Standards Archive",
+  "source_policy": "Public official regulator/standard-setter metadata and structured technical summaries with official links.",
+  "count": 13,
+  "documents": [
+    {
+      "code": "IAS 3",
+      "framework": "INTL",
+      "domain": "accounting",
+      "doc_type": "standard",
+      "title": "IAS 3 — Consolidated Financial Statements (Superseded)",
+      "display_title": "IAS 3: Consolidated Financial Statements (Historical, 1976–1990)",
+      "series_badge": "IAS Historical Archive",
+      "doc_no": "IAS 3",
+      "issuer": "IASC / IASB",
+      "pub_date": "1976-06-01",
+      "effective_date": "1977-01-01",
+      "status": "outdated",
+      "version_level": "historical",
+      "version_note": "Superseded historical IAS standard; replaced in current IFRS by IFRS 10.",
+      "replaced_by_code": "IFRS 10",
+      "source_name": "IFRS Foundation",
+      "source_url": "https://www.ifrs.org/issued-standards/list-of-standards/",
+      "source_kind": "official",
+      "summary": "Historical IASC standard issued in June 1976 establishing the original international rules for consolidated financial statements and equity-method accounting for associates; superseded by IAS 27 and IAS 28 in 1990, and subsequently replaced by IFRS 10 for consolidation.",
+      "cited_codes": [
+        "IFRS 10",
+        "IAS 27",
+        "IAS 28"
+      ],
+      "cas_links": [
+        [
+          "企业会计准则第33号——合并财务报表",
+          "合并财务报表控制模型与合并范围"
+        ],
+        [
+          "企业会计准则第2号——长期股权投资",
+          "联营企业权益法"
+        ]
+      ],
+      "articles": [
+        {
+          "no": "Historical Scope",
+          "heading": "Original Purpose & Scope of IAS 3",
+          "text": "[历史定位]\n• IAS 3 于 1976 年 6 月由原国际会计准则委员会（IASC）发布，是国际会计准则体系中首部同时规范合并财务报表与联营企业权益法核算的基础准则。\n\n[现行替代追踪]\n• 1989 年 IASC 将其拆分为 IAS 27（合并财务报表及对子公司投资）与 IAS 28（对联营企业投资），并于 1990 年 1 月 1 日正式废止 IAS 3。2011 年 IASB 发布 IFRS 10《合并财务报表》建立统一控制模型，全面承接原合并报表规范，IAS 27 则保留为《单独财务报表》。",
+          "seq": 0
+        }
+      ]
+    },
+    {
+      "code": "IAS 4",
+      "framework": "INTL",
+      "domain": "accounting",
+      "doc_type": "standard",
+      "title": "IAS 4 — Depreciation Accounting (Superseded)",
+      "display_title": "IAS 4: Depreciation Accounting (Historical, 1976–1999)",
+      "series_badge": "IAS Historical Archive",
+      "doc_no": "IAS 4",
+      "issuer": "IASC / IASB",
+      "pub_date": "1976-10-01",
+      "effective_date": "1977-01-01",
+      "status": "outdated",
+      "version_level": "historical",
+      "version_note": "Superseded historical IAS standard; replaced in current IFRS by IAS 16.",
+      "replaced_by_code": "IAS 16",
+      "source_name": "IFRS Foundation",
+      "source_url": "https://www.ifrs.org/issued-standards/list-of-standards/",
+      "source_kind": "official",
+      "summary": "Historical IASC standard issued in October 1976 providing general principles for depreciating depreciable assets; withdrawn in 1999 once depreciation and amortisation rules were fully integrated into IAS 16, IAS 38, and IAS 40.",
+      "cited_codes": [
+        "IAS 16",
+        "IAS 38",
+        "IAS 40"
+      ],
+      "cas_links": [
+        [
+          "企业会计准则第4号——固定资产",
+          "固定资产折旧范围、方法与使用寿命复核"
+        ],
+        [
+          "企业会计准则第6号——无形资产",
+          "使用寿命有限无形资产摊销"
+        ]
+      ],
+      "articles": [
+        {
+          "no": "Historical Scope",
+          "heading": "Original Purpose & Scope of IAS 4",
+          "text": "[历史定位]\n• IAS 4 于 1976 年 10 月发布，用于对各类应计折旧资产的折旧计提方法、使用寿命估计及披露作出统一规定。\n\n[现行替代追踪]\n• 随着资产分类准则不断细化，折旧与摊销条款逐步并入具体资产准则：IAS 16（不动产、厂场和设备）与 IAS 38（无形资产，1998 年发布）全面承接了 IAS 4 的核心规范，IAS 4 于 1999 年 7 月 1 日正式废止。",
+          "seq": 0
+        }
+      ]
+    },
+    {
+      "code": "IAS 5",
+      "framework": "INTL",
+      "domain": "accounting",
+      "doc_type": "standard",
+      "title": "IAS 5 — Information to Be Disclosed in Financial Statements (Superseded)",
+      "display_title": "IAS 5: Financial Statement Disclosures (Historical, 1976–1998)",
+      "series_badge": "IAS Historical Archive",
+      "doc_no": "IAS 5",
+      "issuer": "IASC / IASB",
+      "pub_date": "1976-10-01",
+      "effective_date": "1977-01-01",
+      "status": "outdated",
+      "version_level": "historical",
+      "version_note": "Superseded historical IAS standard; replaced in current IFRS by IAS 1.",
+      "replaced_by_code": "IAS 1",
+      "source_name": "IFRS Foundation",
+      "source_url": "https://www.ifrs.org/issued-standards/list-of-standards/",
+      "source_kind": "official",
+      "summary": "Historical IASC standard issued in October 1976 prescribing minimum balance sheet and income statement disclosures; superseded by the comprehensive revision of IAS 1 (Presentation of Financial Statements) effective July 1998.",
+      "cited_codes": [
+        "IAS 1",
+        "IFRS 18"
+      ],
+      "cas_links": [
+        [
+          "企业会计准则第30号——财务报表列报",
+          "财务报表整体列报与最低披露项目"
+        ]
+      ],
+      "articles": [
+        {
+          "no": "Historical Scope",
+          "heading": "Original Purpose & Scope of IAS 5",
+          "text": "[历史定位]\n• IAS 5 于 1976 年 10 月发布，规定了资产负债表、利润表及附注应当披露的最低信息清单。\n\n[现行替代追踪]\n• 1997 年 IASC 对财务报表列报体系进行整体重构，将原 IAS 1（会计政策披露）、IAS 5（财务报表应披露信息）与 IAS 13（流动资产与流动负债列报）三合一整合为新版 IAS 1《财务报表列报》，IAS 5 于 1998 年 7 月 1 日废止；现行 IAS 1 将于 2027 年进一步由 IFRS 18 替代。",
+          "seq": 0
+        }
+      ]
+    },
+    {
+      "code": "IAS 6",
+      "framework": "INTL",
+      "domain": "accounting",
+      "doc_type": "standard",
+      "title": "IAS 6 — Accounting Responses to Changing Prices (Superseded)",
+      "display_title": "IAS 6: Accounting Responses to Changing Prices (Historical, 1977–1983)",
+      "series_badge": "IAS Historical Archive",
+      "doc_no": "IAS 6",
+      "issuer": "IASC / IASB",
+      "pub_date": "1977-06-01",
+      "effective_date": "1978-01-01",
+      "status": "outdated",
+      "version_level": "historical",
+      "version_note": "Superseded historical IAS standard; replaced in current IFRS by IAS 29.",
+      "replaced_by_code": "IAS 29",
+      "source_name": "IFRS Foundation",
+      "source_url": "https://www.ifrs.org/issued-standards/list-of-standards/",
+      "source_kind": "official",
+      "summary": "Historical IASC standard issued in June 1977 requiring disclosure of accounting procedures used to reflect the impact of changing prices during the 1970s inflation wave; superseded by IAS 15 in 1983 and ultimately by IAS 29 for hyperinflationary economies.",
+      "cited_codes": [
+        "IAS 29",
+        "IAS 15"
+      ],
+      "cas_links": [
+        [
+          "企业会计准则——基本准则",
+          "历史成本与现值/重置成本等计量属性基础"
+        ]
+      ],
+      "articles": [
+        {
+          "no": "Historical Scope",
+          "heading": "Original Purpose & Scope of IAS 6",
+          "text": "[历史定位]\n• IAS 6 于 1977 年 6 月发布，回应 1970 年代西方高通胀背景，要求企业披露在财务报表中反映物价变动影响所采用的会计程序。\n\n[现行替代追踪]\n• IAS 6 于 1983 年 1 月 1 日被更具操作性的 IAS 15《反映物价变动影响的信息》替代；此后 IAS 15 亦于 2005 年撤回，现行 IFRS 体系中由 IAS 29《恶性通货膨胀经济中的财务报告》专门规范恶性通胀环境下的报表重述。",
+          "seq": 0
+        }
+      ]
+    },
+    {
+      "code": "IAS 9",
+      "framework": "INTL",
+      "domain": "accounting",
+      "doc_type": "standard",
+      "title": "IAS 9 — Research and Development Costs (Superseded)",
+      "display_title": "IAS 9: Research and Development Costs (Historical, 1978–1999)",
+      "series_badge": "IAS Historical Archive",
+      "doc_no": "IAS 9",
+      "issuer": "IASC / IASB",
+      "pub_date": "1978-07-01",
+      "effective_date": "1980-01-01",
+      "status": "outdated",
+      "version_level": "historical",
+      "version_note": "Superseded historical IAS standard; replaced in current IFRS by IAS 38.",
+      "replaced_by_code": "IAS 38",
+      "source_name": "IFRS Foundation",
+      "source_url": "https://www.ifrs.org/issued-standards/list-of-standards/",
+      "source_kind": "official",
+      "summary": "Historical IASC standard issued in 1978 (revised 1993) establishing the distinction between expensed research costs and capitalisable development costs; superseded in July 1999 by IAS 38 Intangible Assets.",
+      "cited_codes": [
+        "IAS 38",
+        "ASC 730"
+      ],
+      "cas_links": [
+        [
+          "企业会计准则第6号——无形资产",
+          "内部研究开发项目研究阶段费用化与开发阶段资本化六条件"
+        ]
+      ],
+      "articles": [
+        {
+          "no": "Historical Scope",
+          "heading": "Original Purpose & Scope of IAS 9",
+          "text": "[历史定位]\n• IAS 9 于 1978 年发布并于 1993 年修订，奠定了国际会计准则区分“研究阶段（费用化）”与“开发阶段（满足技术可行性等条件时资本化）”的经典框架。\n\n[现行替代追踪]\n• 1998 年 IASC 发布综合性的 IAS 38《无形资产》，将内部研发支出处理完整纳入 IAS 38.52–67 条款，IAS 9 于 1999 年 7 月 1 日正式废止。现行 IAS 38 与中国 CAS 6 在开发阶段资本化条件上高度趋同，但与 US GAAP（ASC 730 原则上全部费用化）存在显著差异。",
+          "seq": 0
+        }
+      ]
+    },
+    {
+      "code": "IAS 13",
+      "framework": "INTL",
+      "domain": "accounting",
+      "doc_type": "standard",
+      "title": "IAS 13 — Presentation of Current Assets and Current Liabilities (Superseded)",
+      "display_title": "IAS 13: Current Assets & Current Liabilities (Historical, 1979–1998)",
+      "series_badge": "IAS Historical Archive",
+      "doc_no": "IAS 13",
+      "issuer": "IASC / IASB",
+      "pub_date": "1979-11-01",
+      "effective_date": "1981-01-01",
+      "status": "outdated",
+      "version_level": "historical",
+      "version_note": "Superseded historical IAS standard; replaced in current IFRS by IAS 1.",
+      "replaced_by_code": "IAS 1",
+      "source_name": "IFRS Foundation",
+      "source_url": "https://www.ifrs.org/issued-standards/list-of-standards/",
+      "source_kind": "official",
+      "summary": "Historical IASC standard issued in November 1979 governing the identification and presentation of current assets and current liabilities; absorbed into revised IAS 1 Presentation of Financial Statements effective July 1998.",
+      "cited_codes": [
+        "IAS 1",
+        "IFRS 18"
+      ],
+      "cas_links": [
+        [
+          "企业会计准则第30号——财务报表列报",
+          "资产负债表流动性划分标准（正常营业周期与一年标准）"
+        ]
+      ],
+      "articles": [
+        {
+          "no": "Historical Scope",
+          "heading": "Original Purpose & Scope of IAS 13",
+          "text": "[历史定位]\n• IAS 13 于 1979 年 11 月发布，专门界定流动资产与流动负债的划分标准（以正常营业周期或资产负债表日后一年为界）及其列报方式。\n\n[现行替代追踪]\n• 1997 年修订版 IAS 1 将原 IAS 1、IAS 5 与 IAS 13 统一整合，IAS 13 于 1998 年 7 月 1 日废止。相关流动性划分规则现行载于 IAS 1.60–76ZA（并将在 2027 年转入 IFRS 18）。",
+          "seq": 0
+        }
+      ]
+    },
+    {
+      "code": "IAS 14",
+      "framework": "INTL",
+      "domain": "accounting",
+      "doc_type": "standard",
+      "title": "IAS 14 — Segment Reporting (Superseded)",
+      "display_title": "IAS 14: Segment Reporting (Historical, 1981–2009)",
+      "series_badge": "IAS Historical Archive",
+      "doc_no": "IAS 14",
+      "issuer": "IASC / IASB",
+      "pub_date": "1981-08-01",
+      "effective_date": "1983-01-01",
+      "status": "outdated",
+      "version_level": "historical",
+      "version_note": "Superseded historical IAS standard; replaced in current IFRS by IFRS 8.",
+      "replaced_by_code": "IFRS 8",
+      "source_name": "IFRS Foundation",
+      "source_url": "https://www.ifrs.org/issued-standards/list-of-standards/",
+      "source_kind": "official",
+      "summary": "Historical IASC standard issued in 1981 (revised 1997) requiring primary and secondary segment reporting based on risks and returns (business and geographical segments); superseded by IFRS 8 Operating Segments (management approach) effective January 2009.",
+      "cited_codes": [
+        "IFRS 8",
+        "ASC 280"
+      ],
+      "cas_links": [
+        [
+          "企业会计准则第35号——分部报告",
+          "管理层视角（CODM）经营分部识别与披露"
+        ]
+      ],
+      "articles": [
+        {
+          "no": "Historical Scope",
+          "heading": "Original Purpose & Scope of IAS 14",
+          "text": "[历史定位]\n• IAS 14 于 1981 年发布并在 1997 年大幅修订，采用“风险与报酬法”要求上市公司区分主要报告形式与次要报告形式（业务分部与地区分部）并严格遵循财务报表会计政策口径。\n\n[现行替代追踪]\n• 为实现与 US GAAP（ASC 280 / 原 SFAS 131）趋同，IASB 于 2006 年发布 IFRS 8《经营分部》，转向基于首席经营决策者（CODM）内部报告口径的“管理层视角（Management Approach）”，IAS 14 于 2009 年 1 月 1 日正式废止。",
+          "seq": 0
+        }
+      ]
+    },
+    {
+      "code": "IAS 15",
+      "framework": "INTL",
+      "domain": "accounting",
+      "doc_type": "standard",
+      "title": "IAS 15 — Information Reflecting the Effects of Changing Prices (Withdrawn)",
+      "display_title": "IAS 15: Effects of Changing Prices (Historical, 1981–2005)",
+      "series_badge": "IAS Historical Archive",
+      "doc_no": "IAS 15",
+      "issuer": "IASC / IASB",
+      "pub_date": "1981-11-01",
+      "effective_date": "1983-01-01",
+      "status": "outdated",
+      "version_level": "historical",
+      "version_note": "Superseded historical IAS standard; replaced in current IFRS by IAS 29.",
+      "replaced_by_code": "IAS 29",
+      "source_name": "IFRS Foundation",
+      "source_url": "https://www.ifrs.org/issued-standards/list-of-standards/",
+      "source_kind": "official",
+      "summary": "Historical IASC standard issued in November 1981 replacing IAS 6 to encourage supplementary disclosures of current-cost or general-purchasing-power adjustments; made optional in 1989 and formally withdrawn in 2005.",
+      "cited_codes": [
+        "IAS 29",
+        "IAS 6"
+      ],
+      "cas_links": [
+        [
+          "企业会计准则——基本准则",
+          "货币计量假设与恶性通胀报表调整原则"
+        ]
+      ],
+      "articles": [
+        {
+          "no": "Historical Scope",
+          "heading": "Original Purpose & Scope of IAS 15",
+          "text": "[历史定位]\n• IAS 15 于 1981 年 11 月发布以替代 IAS 6，规定企业可采用一般购买力法或现行成本法补充披露物价变动对折旧、销售成本及货币性项目的影响。\n\n[现行替代追踪]\n• 由于全球主要经济体通胀回落且国际社会未能就物价变动会计达成共识，IASC 于 1989 年将其改为非强制性披露，IASB 最终在 2003 年改进项目中决定自 2005 年 1 月 1 日起正式撤回 IAS 15；恶性通胀情形由 IAS 29 规范。",
+          "seq": 0
+        }
+      ]
+    },
+    {
+      "code": "IAS 22",
+      "framework": "INTL",
+      "domain": "accounting",
+      "doc_type": "standard",
+      "title": "IAS 22 — Business Combinations (Superseded)",
+      "display_title": "IAS 22: Business Combinations (Historical, 1983–2004)",
+      "series_badge": "IAS Historical Archive",
+      "doc_no": "IAS 22",
+      "issuer": "IASC / IASB",
+      "pub_date": "1983-11-01",
+      "effective_date": "1985-01-01",
+      "status": "outdated",
+      "version_level": "historical",
+      "version_note": "Superseded historical IAS standard; replaced in current IFRS by IFRS 3.",
+      "replaced_by_code": "IFRS 3",
+      "source_name": "IFRS Foundation",
+      "source_url": "https://www.ifrs.org/issued-standards/list-of-standards/",
+      "source_kind": "official",
+      "summary": "Historical IASC standard issued in 1983 (revised 1993/1998) permitting both the purchase method and uniting-of-interests (pooling) method and requiring goodwill amortisation; superseded in March 2004 by IFRS 3, which abolished pooling and replaced goodwill amortisation with annual impairment testing.",
+      "cited_codes": [
+        "IFRS 3",
+        "ASC 805",
+        "IAS 36"
+      ],
+      "cas_links": [
+        [
+          "企业会计准则第20号——企业合并",
+          "非同一控制下购买法与商誉初始计量"
+        ]
+      ],
+      "articles": [
+        {
+          "no": "Historical Scope",
+          "heading": "Original Purpose & Scope of IAS 22",
+          "text": "[历史定位]\n• IAS 22 于 1983 年发布（1993、1998 年修订），允许在特定“权益结合”条件下采用权益结合法（Pooling of Interests），并要求对非同一控制合并产生的商誉在不超过 20 年内系统摊销。\n\n[现行替代追踪]\n• 2004 年 3 月 IASB 发布 IFRS 3《企业合并》（并于 2008 年与 FASB 联合修订），彻底废除权益结合法、全面推行购买法，并取消商誉摊销改由 IAS 36 实施年度减值测试，IAS 22 同步废止。",
+          "seq": 0
+        }
+      ]
+    },
+    {
+      "code": "IAS 25",
+      "framework": "INTL",
+      "domain": "accounting",
+      "doc_type": "standard",
+      "title": "IAS 25 — Accounting for Investments (Superseded)",
+      "display_title": "IAS 25: Accounting for Investments (Historical, 1986–2001)",
+      "series_badge": "IAS Historical Archive",
+      "doc_no": "IAS 25",
+      "issuer": "IASC / IASB",
+      "pub_date": "1986-03-01",
+      "effective_date": "1987-01-01",
+      "status": "outdated",
+      "version_level": "historical",
+      "version_note": "Superseded historical IAS standard; replaced in current IFRS by IFRS 9.",
+      "replaced_by_code": "IFRS 9",
+      "source_name": "IFRS Foundation",
+      "source_url": "https://www.ifrs.org/issued-standards/list-of-standards/",
+      "source_kind": "official",
+      "summary": "Historical IASC standard issued in March 1986 covering short-term, long-term, and investment-property investments with wide measurement options; superseded in 2001 by IAS 39 (later replaced by IFRS 9) and IAS 40 Investment Property.",
+      "cited_codes": [
+        "IFRS 9",
+        "IAS 39",
+        "IAS 40"
+      ],
+      "cas_links": [
+        [
+          "企业会计准则第22号——金融工具确认和计量",
+          "金融资产三分类与公允价值计量"
+        ],
+        [
+          "企业会计准则第3号——投资性房地产",
+          "投资性房地产成本模式与公允价值模式"
+        ]
+      ],
+      "articles": [
+        {
+          "no": "Historical Scope",
+          "heading": "Original Purpose & Scope of IAS 25",
+          "text": "[历史定位]\n• IAS 25 于 1986 年 3 月发布，统一涵盖短期投资、长期投资及投资性房地产，但允许成本、市值、成本与市值孰低及重估价值等多种宽松选项，导致报表可比性不足。\n\n[现行替代追踪]\n• 2001 年 1 月 1 日起，金融投资部分由 IAS 39《金融工具：确认和计量》（现已由 IFRS 9 全面替代）接管，投资性房地产部分由 IAS 40《投资性房地产》接管，IAS 25 正式废止。",
+          "seq": 0
+        }
+      ]
+    },
+    {
+      "code": "IAS 30",
+      "framework": "INTL",
+      "domain": "accounting",
+      "doc_type": "standard",
+      "title": "IAS 30 — Disclosures in the Financial Statements of Banks and Similar Financial Institutions (Superseded)",
+      "display_title": "IAS 30: Bank & Financial Institution Disclosures (Historical, 1990–2007)",
+      "series_badge": "IAS Historical Archive",
+      "doc_no": "IAS 30",
+      "issuer": "IASC / IASB",
+      "pub_date": "1990-08-01",
+      "effective_date": "1991-01-01",
+      "status": "outdated",
+      "version_level": "historical",
+      "version_note": "Superseded historical IAS standard; replaced in current IFRS by IFRS 7.",
+      "replaced_by_code": "IFRS 7",
+      "source_name": "IFRS Foundation",
+      "source_url": "https://www.ifrs.org/issued-standards/list-of-standards/",
+      "source_kind": "official",
+      "summary": "Historical IASC industry standard issued in August 1990 prescribing specialised income statement, balance sheet, maturity, and credit-risk disclosures for banks; superseded by IFRS 7 Financial Instruments: Disclosures effective January 2007.",
+      "cited_codes": [
+        "IFRS 7",
+        "IFRS 9",
+        "IAS 32"
+      ],
+      "cas_links": [
+        [
+          "企业会计准则第37号——金融工具列报",
+          "金融机构信用风险、流动性风险与市场风险定量披露"
+        ]
+      ],
+      "articles": [
+        {
+          "no": "Historical Scope",
+          "heading": "Original Purpose & Scope of IAS 30",
+          "text": "[历史定位]\n• IAS 30 于 1990 年 8 月发布，是国际准则中罕见的行业专项披露准则，针对商业银行及类似金融机构的资产负债期限错配、风险集中度、贷款损失及表外承诺作出专门披露规范。\n\n[现行替代追踪]\n• 随着各类非金融企业亦广泛参与金融工具交易，IASB 于 2005 年发布跨行业统一的 IFRS 7《金融工具：披露》，整合原 IAS 30 与 IAS 32 中的披露条款，IAS 30 自 2007 年 1 月 1 日起正式废止。",
+          "seq": 0
+        }
+      ]
+    },
+    {
+      "code": "IAS 31",
+      "framework": "INTL",
+      "domain": "accounting",
+      "doc_type": "standard",
+      "title": "IAS 31 — Interests in Joint Ventures (Superseded)",
+      "display_title": "IAS 31: Interests in Joint Ventures (Historical, 1990–2013)",
+      "series_badge": "IAS Historical Archive",
+      "doc_no": "IAS 31",
+      "issuer": "IASC / IASB",
+      "pub_date": "1990-12-01",
+      "effective_date": "1992-01-01",
+      "status": "outdated",
+      "version_level": "historical",
+      "version_note": "Superseded historical IAS standard; replaced in current IFRS by IFRS 11.",
+      "replaced_by_code": "IFRS 11",
+      "source_name": "IFRS Foundation",
+      "source_url": "https://www.ifrs.org/issued-standards/list-of-standards/",
+      "source_kind": "official",
+      "summary": "Historical IASC standard issued in 1990 (revised 2003) classifying joint ventures into jointly controlled operations, assets, and entities and permitting proportionate consolidation for jointly controlled entities; superseded by IFRS 11 Joint Arrangements effective January 2013.",
+      "cited_codes": [
+        "IFRS 11",
+        "IFRS 12",
+        "IAS 28"
+      ],
+      "cas_links": [
+        [
+          "企业会计准则第40号——合营安排",
+          "共同经营与合营企业区分（取消比例合并法）"
+        ]
+      ],
+      "articles": [
+        {
+          "no": "Historical Scope",
+          "heading": "Original Purpose & Scope of IAS 31",
+          "text": "[历史定位]\n• IAS 31 于 1990 年发布（2003 年修订），将合营划分为共同控制经营、共同控制资产与共同控制实体三类，并允许对共同控制实体在“比例合并法”与“权益法”之间自由选择。\n\n[现行替代追踪]\n• 2011 年 IASB 发布 IFRS 11《合营安排》（2013 年 1 月 1 日生效），废除法律形式导向与比例合并法选择权，改为按参与方实质权利与义务划分为“共同经营（按份额确认资产负债）”和“合营企业（强制采用权益法）”，IAS 31 同步废止。",
+          "seq": 0
+        }
+      ]
+    },
+    {
+      "code": "IAS 35",
+      "framework": "INTL",
+      "domain": "accounting",
+      "doc_type": "standard",
+      "title": "IAS 35 — Discontinuing Operations (Superseded)",
+      "display_title": "IAS 35: Discontinuing Operations (Historical, 1998–2005)",
+      "series_badge": "IAS Historical Archive",
+      "doc_no": "IAS 35",
+      "issuer": "IASC / IASB",
+      "pub_date": "1998-06-01",
+      "effective_date": "1999-01-01",
+      "status": "outdated",
+      "version_level": "historical",
+      "version_note": "Superseded historical IAS standard; replaced in current IFRS by IFRS 5.",
+      "replaced_by_code": "IFRS 5",
+      "source_name": "IFRS Foundation",
+      "source_url": "https://www.ifrs.org/issued-standards/list-of-standards/",
+      "source_kind": "official",
+      "summary": "Historical IASC standard issued in June 1998 establishing presentation and disclosure principles for discontinuing operations; superseded in January 2005 by IFRS 5 Non-current Assets Held for Sale and Discontinued Operations.",
+      "cited_codes": [
+        "IFRS 5",
+        "ASC 205"
+      ],
+      "cas_links": [
+        [
+          "企业会计准则第42号——持有待售的非流动资产、处置组和终止经营",
+          "持有待售计量与终止经营损益单列"
+        ]
+      ],
+      "articles": [
+        {
+          "no": "Historical Scope",
+          "heading": "Original Purpose & Scope of IAS 35",
+          "text": "[历史定位]\n• IAS 35 于 1998 年 6 月发布，首次规范了企业剥离或关停主要业务线的“终止中经营（Discontinuing Operations）”列报与附注披露，但未对拟出售资产设定专门的持有待售计量模型。\n\n[现行替代追踪]\n• 2004 年 IASB 为与 US GAAP（原 SFAS 144 / 现 ASC 205-20 与 ASC 360-10）趋同，发布 IFRS 5《持有待售的非流动资产和终止经营》，引入“持有待售停止折旧、按账面价值与公允价值减出售费用孰低计量”及利润表终止经营单列要求，IAS 35 自 2005 年 1 月 1 日起废止。",
+          "seq": 0
+        }
+      ]
+    }
+  ]
+}
