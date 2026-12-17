@@ -48,22 +48,34 @@
           "seq": 0
         },
         {
-          "no": "AS 1000.01–.20",
-          "heading": "Investor Protection Obligation, Independence & 14-Day Documentation Cutoff",
-          "text": "• Fundamental Obligation (AS 1000.01): Protects investors through informative, accurate, and independent auditor's reports — transcending the auditor's relationship with management and the audit committee.\n• Independence & Due Care (AS 1000.04–.12): Independent in fact and appearance (SEC Rule 2-01 + PCAOB ethics rules); exercise professional skepticism and objectively evaluate both corroborating and contradictory evidence.\n• Modernized Engagement Mechanics: Clarifies engagement partner responsibility for review and accelerates the audit documentation assembly window under AS 1215 from 45 days to 14 days (for large firms).",
+          "no": "AS 1000.01–.06",
+          "heading": "Unified General Responsibilities & Public Investor Protection Mandate",
+          "text": "【合并与现代化升级】PCAOB 于2024年5月通过 AS 1000（SEC 2024年8月批准，取代原 AS 1001、1005、1010、1015 四个历史准则，自2024年12月15日及之后财年审计生效），系统重构了美股上市公司及经纪商审计师的基本责任。\n【投资者保护核心定位】AS 1000.01 明确重申审计师负有保护投资者的根本义务（Fundamental obligation to protect investors），须编制信息充分、准确且独立的审计报告；即便客户管理层支付审计费，审计师的首要受托责任对象仍是公众投资者。",
           "seq": 1
         },
         {
-          "no": "Cross-Framework Comparison",
-          "heading": "US vs. International (ISA/OECD/COSO) & China Context",
-          "text": "• Parallel to ISA 200 and China's CSA 1101, but explicitly frames investor protection as the auditor's overriding duty under the Sarbanes-Oxley Act and applies to integrated FS + ICFR audits.",
+          "no": "AS 1000.07–.15",
+          "heading": "Independence, Ethics, Professional Competence & Due Professional Care",
+          "text": "【独立性与职业道德】审计师在整个审计期间与业务期间须严格遵守 PCAOB 及 SEC 独立性规则（含实质独立与形式独立），并在发现独立性威胁时及时采取防范或退出措施。\n【胜任能力与应有职业关注】要求审计师具备与被审计单位行业、复杂度相匹配的会计与审计胜任能力；行使应有职业关注（Due Professional Care）时，须在整个审计过程中持续保持职业怀疑态度（Professional Skepticism），批判性评估审计证据，不轻信管理层陈述，特别警惕相互矛盾的证据。",
           "seq": 2
+        },
+        {
+          "no": "AS 1000.16–.20",
+          "heading": "Reasonable Assurance, Fair Presentation & Documentation Retention Acceleration",
+          "text": "【合理保证与公允列报】重申「合理保证（Reasonable Assurance）」虽非绝对保证但属高水平保证；明确审计师评价财务报表是否「公允列报（Present fairly）」不仅限于机械核对是否符合适用会计准则（US GAAP/IFRS），还须评估报表整体是否存在误导性（防止「技术合规但实质误导」）。\n【工作底稿归档期限大幅压缩】同步修订 AS 1215，将审计工作底稿最终归档期限（Documentation Completion Date）由原 45 天大幅缩短至报告发布日后 14 天（大型所自2024年12月15日后财年生效，小型所延后一年），显著收紧事后补录底稿的空间。",
+          "seq": 3
+        },
+        {
+          "no": "Cross-Framework Comparison",
+          "heading": "PCAOB AS 1000 vs. ISA 200 & CSA 1101",
+          "text": "【共同点】AS 1000、ISA 200 与我国 CSA 1101 均将获取合理保证、保持独立性与职业怀疑作为审计基石。\n【关键差异】第一，AS 1000 将「保护公众投资者」置于准则开篇首位，并明确公允列报评价超越机械准则合规；第二，PCAOB 将底稿归档期收紧至 14 天，远严于 ISA 230（建议不超过 60 天）与我国 CSA 1131（审计报告日后 60 天内）；第三，AS 1000 直接衔接 SEC 独立性规则（Reg S-X Rule 2-01），违规将面临 PCAOB 执法处罚与 SEC 吊销执业资格风险。",
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official Regulatory / Statutory Source",
           "text": "Official Source (PCAOB Auditing Standards): https://pcaobus.org/oversight/standards/auditing-standards\nStatus: in_force.",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -110,22 +122,34 @@
           "seq": 0
         },
         {
-          "no": "QC 1000",
-          "heading": "Risk-Based QC System, Annual Form QC & External Oversight (EQCF)",
-          "text": "• Eight Components: Governance & leadership, ethics & independence, acceptance & continuance, engagement performance, resources, information & communication, monitoring & remediation, and risk assessment.\n• External Quality Control Function (EQCF): Firms issuing audit reports for >100 issuers annually must establish an independent external oversight function to evaluate significant QC judgments.\n• Annual Evaluation & Certification: Registered firms must annually evaluate QC effectiveness as of September 30 and report to the PCAOB on Form QC.",
+          "no": "QC 1000.01–.20",
+          "heading": "Risk-Based Quality Control System & Dual-Tier Applicability",
+          "text": "【全面取代旧 QC 准则】PCAOB 于2024年5月通过 QC 1000（SEC 2024年9月批准，原定2025年12月15日生效，后经监管评估关注实施衔接），以风险导向的整合质量控制系统取代沿用数十年的原 AICPA 过渡性 QC 准则。\n【双层适用机制】所有在 PCAOB 注册的会计师事务所均须「设计（Design）」符合 QC 1000 的质量控制系统；但仅当事务所实际承接了适用 PCAOB 准则的上市公司或经纪商审计业务时，方须全面「实施与运行（Implement and Operate）」该体系并履行年度评估与报告义务。",
           "seq": 1
         },
         {
-          "no": "Cross-Framework Comparison",
-          "heading": "US vs. International (ISA/OECD/COSO) & China Context",
-          "text": "• Structurally aligned with IAASB ISQM 1 (8 risk-based components), but adds strict US regulatory features: mandatory Form QC filing with the PCAOB and the EQCF requirement for major firms.",
+          "no": "QC 1000.21–.65",
+          "heading": "Eight Integrated Components & External Quality Control Function (EQCF)",
+          "text": "【八大整合要素】QC 1000 包含两大流程要素（风险评估流程、监控与整改流程）与六大运营要素：（1）治理与领导层；（2）职业道德与独立性；（3）客户与业务接受及保持；（4）业务执行；（5）资源（含人力资源、技术与智力资源）；（6）信息与沟通。\n【独立外部质量控制监督职能（EQCF）】对于每年出具超过 100 份上市公司审计报告的大型事务所，QC 1000 强制要求设立独立外部质量控制监督职能（External Quality Control Function, EQCF），由独立于事务所且具胜任能力的外部人士对事务所质量控制体系的重大判断进行独立评价，此举在国际审计监管中属最严厉的治理要求。",
           "seq": 2
+        },
+        {
+          "no": "QC 1000.66–.85",
+          "heading": "Annual Evaluation, Form QC Reporting & Root Cause Remediation",
+          "text": "【年度评估与 Form QC 强制申报】运行 QC 1000 的事务所须截至每年9月30日对质量控制系统有效性进行年度评价，并于11月30日前通过非公开表格 Form QC 向 PCAOB 报送评价结论（由首席执行官与质量控制负责人双重签字认证）。\n【缺陷分级与根因整改】区分质量控制缺陷（QC Deficiencies）与重大质量控制缺陷（Major QC Deficiencies）；一旦发现未及时整改的重大缺陷，将直接导致体系整体无效结论并触发 PCAOB 专项检查与执业限制。",
+          "seq": 3
+        },
+        {
+          "no": "Cross-Framework Comparison",
+          "heading": "PCAOB QC 1000 vs. ISQM 1 & China QM 5101",
+          "text": "【结构同源】QC 1000、IAASB ISQM 1 与我国《会计师事务所质量管理准则第5101号》均采用风险导向的八要素架构与年度有效性评价机制。\n【PCAOB 从严强化项】第一，QC 1000 对超 100 家发行人客户的大型所强制引入独立外部监督职能（EQCF），ISQM 1 与我国 5101 号均无此要求；第二，QC 1000 强制向监管机构提交签字认证的 Form QC 年度报告，将内部质量评价转化为法定监管申报责任；第三，QC 1000 在自动化独立性监测系统（对大型所强制）及网络所资源依赖验证上的规定比 ISQM 1 更具刚性。",
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official Regulatory / Statutory Source",
           "text": "Official Source (PCAOB Quality Control Standards): https://pcaobus.org/oversight/standards/auditing-standards\nStatus: in_force.",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -422,22 +446,34 @@
           "seq": 0
         },
         {
-          "no": "AS 2110.04–.74",
-          "heading": "Understanding the Company, Walkthroughs & Significant Risks",
-          "text": "• Risk Assessment Procedures (AS 2110.05): Understanding industry/regulatory factors, company objectives/strategies, performance measures, and all 5 COSO components of internal control.\n• Walkthroughs (AS 2110.37): Performing walkthroughs of significant transaction flows to confirm understanding of likely sources of misstatement.\n• Presumed Fraud Risk (AS 2110.68): Presumption that improper revenue recognition is a fraud risk requiring special audit consideration.",
+          "no": "AS 2110.04–.40",
+          "heading": "Risk Assessment Procedures, Understanding the Company & Internal Control",
+          "text": "【风险评估程序】AS 2110 要求审计师执行以下程序以识别和评估重大错报风险：（1）了解被审计单位及其环境（行业、监管、经营模式、业绩指标与目标战略）；（2）了解财务报告内部控制（按 COSO 五要素：控制环境、风险评估、信息与沟通、控制活动、监督活动），并须执行穿行测试（Walkthroughs）以验证交易流程理解及控制设计有效性；（3）执行初步分析程序（重点识别异常或未预期的关系，尤其涉及收入科目）；（4）向管理层、审计委员会、内部审计及法务/合规人员询问舞弊与违规风险。",
           "seq": 1
         },
         {
-          "no": "Cross-Framework Comparison",
-          "heading": "US vs. International (ISA/OECD/COSO) & China Context",
-          "text": "• Parallel to ISA 315 (Revised 2019), integrated directly with AS 2201 ICFR audits for SEC accelerated/large accelerated filers.",
+          "no": "AS 2110.41–.58",
+          "heading": "Engagement Team Discussion, Significant Accounts & Relevant Assertions",
+          "text": "【项目组头脑风暴】项目合伙人及关键成员（含舞弊/IT 专家）须就财务报表因舞弊或错误导致重大错报的可能性开展讨论，强调「管理层凌驾于控制之上」与收入操纵风险，并摒弃「管理层一贯诚实」的先入为主假设。\n【重要账户与相关认定】要求从财务报表整体层次与认定层次（存在/发生、完整性、估价或分摊、权利和义务、列报与披露）识别重要账户与披露（Significant Accounts and Disclosures），并逐项确定每个重要账户的相关认定（Relevant Assertions），为整合审计中同时规划实质性程序与内控测试奠定基础。",
           "seq": 2
+        },
+        {
+          "no": "AS 2110.59–.74",
+          "heading": "Significant Risks, Fraud Risks & Ongoing Reassessment",
+          "text": "【特别风险（Significant Risks）判定】评估是否属于特别风险时，审计师须仅考虑固有风险（不考虑相关内部控制的抵销效果），综合考量是否涉及舞弊风险、近期重大经济/会计变化、交易复杂性、重大关联方交易、高度主观会计估计及异常重大交易。舞弊风险一律被视为特别风险。\n【收入确认舞弊推定】AS 2110.68 明确推定「收入确认存在舞弊风险（Presume that there is a fraud risk involving improper revenue recognition）」，除非审计师有充分理由并书面记录为何该推定在具体业务中不适用。\n【持续动态修正】风险评估贯穿审计全程，若后续实质性程序或控制测试发现未预期错报或控制偏差，须立即修正原风险评估并调整审计计划。",
+          "seq": 3
+        },
+        {
+          "no": "Cross-Framework Comparison",
+          "heading": "PCAOB AS 2110 vs. ISA 315 (Revised 2019) & CSA 1211",
+          "text": "【共同点】三者均以了解实体、内部控制五要素及区分报表层次与认定层次风险为核心，均推定收入确认存在舞弊风险。\n【关键差异】第一，ISA 315（2019修订）与我国新版 CSA 1211 明确引入「固有风险光谱（Spectrum of Inherent Risk）」与五项固有风险因素，要求将固有风险与控制风险严格分开评估；AS 2110 虽要求评估特别风险时排除控制影响，但未引入「固有风险光谱」术语，且更紧密嵌套于 AS 2201 内控整合审计；第二，AS 2110 对了解关键业绩指标（如高管薪酬挂钩指标）引发的舞弊压力有专门强制程序。",
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official Regulatory / Statutory Source",
           "text": "Official Source (PCAOB Auditing Standards): https://pcaobus.org/oversight/standards/auditing-standards\nStatus: in_force.",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -494,22 +530,40 @@
           "seq": 0
         },
         {
-          "no": "AS 2201.01–.99",
-          "heading": "Top-Down Approach, Entity-Level Controls, Walkthroughs & Material Weaknesses",
-          "text": "• Top-Down Approach (AS 2201.21–.41): Start at the financial statement level → evaluate Entity-Level Controls (ELCs) and period-end financial reporting process → identify significant accounts/disclosures and relevant assertions → select key controls to test (ITGCs + automated/manual controls).\n• Testing Operating Effectiveness (AS 2201.44–.61): Test design and operating effectiveness as of year-end; perform roll-forward procedures for interim testing.\n• Deficiency Evaluation (AS 2201.62–.70): Classify into Control Deficiency, Significant Deficiency (communicated to Audit Committee), or Material Weakness (reasonable possibility of material misstatement not prevented/detected timely → triggers ADVERSE ICFR opinion!).",
+          "no": "AS 2201.01–.20",
+          "heading": "Integrated Audit Objective & Top-Down Risk-Based Approach",
+          "text": "【SOX 404(b) 整合审计基石】AS 2201 规范美股上市公司财务报告内部控制审计（ICFR Audit），强制要求与财务报表审计整合执行（Integrated Audit），以同一套控制测试与风险评估同步支撑「财务报表审计意见」与「期末 ICFR 有效性审计意见」。\n【自上而下风险导向法（Top-Down Approach）】审计师须自财务报表整体层面出发：（1）先识别与测试企业层面控制（Entity-Level Controls, ELCs，含控制环境与期末财务报告流程）；（2）再识别重要账户、披露及相关认定；（3）追踪可能错报的来源，选择足以应对每项相关认定错报风险的关键控制（Key Controls）进行测试，避免陷入低风险细节控制测试。",
           "seq": 1
         },
         {
-          "no": "Cross-Framework Comparison",
-          "heading": "US vs. International (ISA/OECD/COSO) & China Context",
-          "text": "• Unique US Statutory Requirement: Under SOX 404(b), SEC accelerated/large accelerated filers require an independent auditor's opinion on ICFR under AS 2201 (no equivalent mandatory ICFR audit under IFRS/ISAs, though China implemented a parallel mandatory ICFR audit for A-share listed companies under《企业内部控制审计指引》).",
+          "no": "AS 2201.21–.61",
+          "heading": "Walkthroughs, Design & Operating Effectiveness, ITGCs & Using Work of Others",
+          "text": "【穿行测试与双效测试】对每类重要交易流程须了解交易从发起、授权、记录、处理到财务报告的全链条，穿行测试是验证控制设计有效性的最有力证据；测试运行有效性（Operating Effectiveness）须采用询问、观察、检查文件与重新执行（Reperformance）相结合的程序，严禁仅靠询问得出控制有效结论。\n【IT 一般控制（ITGCs）与关键报告（IPE）】高度依赖信息系统的控制（如自动应用控制、管理层复核控制所依赖的系统生成报告 IPE）必须验证底层 ITGCs（访问安全、程序变更、计算机运维）及 IPE 的完整性与准确性。\n【利用他人工作限制】AS 2201 允许在低风险领域利用内部审计或第三方人员工作，但随控制相关风险升高（尤其是控制环境与高风险舞弊控制），审计师必须亲自执行核心测试并保持独立主责。",
           "seq": 2
+        },
+        {
+          "no": "AS 2201.62–.70",
+          "heading": "Evaluating Control Deficiencies — Deficiency, Significant Deficiency & Material Weakness",
+          "text": "【内控缺陷三级阶梯】AS 2201 按「合理可能性（Reasonable Possibility，即高于极小可能 Remote）」及「潜在错报金额重要性」划分三类缺陷：\n（1）控制缺陷（Control Deficiency）：控制设计或运行未能使管理层或员工在正常履职中及时防止或发现错报；\n（2）重要缺陷（Significant Deficiency）：严重程度低于重大缺陷，但仍足以引起负责财务报告监督人员（审计委员会）关注；\n（3）重大缺陷（Material Weakness）：单个或多个缺陷组合，存在「合理可能性」导致年度或中期财务报表发生重大错报而未被及时防止或发现。\n【强制认定重大缺陷的四大强指标（AS 2201.69）】高级管理层任何程度的舞弊、因差错重述已发布财务报表（Big R）、审计师在当期发现管理层内控未能识别的重大错报、审计委员会对财务报告及内控的监督无效。",
+          "seq": 3
+        },
+        {
+          "no": "AS 2201.71–.99",
+          "heading": "Adverse Opinion on ICFR, Scope Limitations & Roll-Forward Procedures",
+          "text": "【一票否决与否定意见】只要截至资产负债表日存在「一项或多项」未整改完成的重大缺陷（Material Weakness），审计师必须对 ICFR 出具否定意见（Adverse Opinion），不得出具保留意见；管理层亦不得宣称 ICFR 有效。\n【期中测试与前推程序（Roll-Forward）】审计师可在期中测试控制运行有效性，但须评估剩余期间（截至基准日）发生重大变更的可能性，并执行针对性前推测试以获取截至资产负债表日控制持续有效的充分证据。\n【书面沟通】全部重大缺陷与重要缺陷须在审计报告出具前以书面形式向管理层与审计委员会沟通。",
+          "seq": 4
+        },
+        {
+          "no": "Cross-Framework Comparison",
+          "heading": "PCAOB AS 2201 vs. China ICFR Audit Guidelines & ISA 315",
+          "text": "【与我国内控审计指引对比】我国《企业内部控制审计指引》（财会〔2010〕11号）在整体架构上直接借鉴了 PCAOB AS 2201（原 AS 5）：均采用自上而下法、整合审计、三档缺陷定义及「存在重大缺陷必须出具否定意见」规则；但美股实务受 PCAOB 现场检查高压驱动，对管理层复核控制（MRC）的精准度（Precision）及 IPE 完整性验证的底稿颗粒度要求远高于 A 股常规实务。\n【与 ISA 体系对比】IAASB（ISA 体系）不存在强制性独立财务报告内部控制审计准则（欧洲及多数 IFRS 辖区不强制 SOX 404(b) 式内控鉴证意见），ISA 315/330 仅在评估财务报表重大错报风险及拟信赖控制时测试控制，且允许每三年轮换测试（Benchmarking/Rotation），而 AS 2201 要求每个年度对全部关键控制重新获取运行有效证据（禁止跨年轮换）。",
+          "seq": 5
         },
         {
           "no": "Official Access",
           "heading": "Official Regulatory / Statutory Source",
           "text": "Official Source (PCAOB Auditing Standards): https://pcaobus.org/oversight/standards/auditing-standards/details/AS2201\nStatus: in_force.",
-          "seq": 3
+          "seq": 6
         }
       ]
     },
@@ -557,22 +611,34 @@
           "seq": 0
         },
         {
-          "no": "AS 2301.05–.46",
-          "heading": "Tests of Controls, Dual-Purpose Tests & Substantive Responses",
-          "text": "• Significant & Fraud Risks (AS 2301.11–.15): Must perform substantive procedures specifically responsive to significant risks, including tests of details.\n• Reliance on Controls (AS 2301.16–.35): Must test operating effectiveness whenever relying on controls to reduce substantive testing (or when substantive procedures alone cannot provide sufficient evidence).\n• No Rotational Control Testing for ICFR: In an integrated audit (AS 2201), key controls MUST be tested EVERY YEAR (unlike ISA 330's 3-year rotation option for non-significant risks).",
+          "no": "AS 2301.05–.15",
+          "heading": "Overall Responses, Fraud Responses & Unpredictability",
+          "text": "【总体应对措施】针对财务报表层次重大错报风险，AS 2301 要求审计师调整总体应对策略：委派经验更丰富或具备特定专长（如估值、税务、法证）的人员、加强项目督导与复核力度、更谨慎评估管理层会计政策选择（尤其涉及主观计量或复杂交易）。\n【不可预见性（Unpredictability）】在设计审计程序的性质、时间安排与范围时，必须融入不可预见性元素（如对往年未抽样的小型分支机构实施突击盘点、变更抽样方法、调整测试时间点），以防范管理层预先规避审计。",
           "seq": 1
         },
         {
-          "no": "Cross-Framework Comparison",
-          "heading": "US vs. International (ISA/OECD/COSO) & China Context",
-          "text": "• Key Difference from ISA 330: ISA 330.14 permits relying on prior-year control testing once every 3 years for unchanged non-significant controls; in a SOX 404(b) integrated audit under AS 2201/AS 2301, key controls must be tested annually.",
+          "no": "AS 2301.16–.35",
+          "heading": "Tests of Controls — Timing, Extent & No Cross-Year Rotation in ICFR",
+          "text": "【控制测试要求】当审计师拟信赖控制以降低控制风险评估水平，或仅实施实质性程序无法获取充分适当审计证据（如高度自动化交易环境）时，须执行控制测试。\n【证据说服力与风险正相关】拟信赖程度越高或控制相关风险越高，所需审计证据的说服力越强（偏向检查与重新执行而非仅询问/观察），样本量亦应相应扩大。\n【严格限制跨年依赖】在纯财务报表审计中，AS 2301.32 仅在严格满足无变更且非特别风险等条件时允许部分参照以前年度审计证据，且仍须每年测试部分控制；在整合审计（AS 2201）下则严禁跨年轮换，每年须重新测试全部关键控制。",
           "seq": 2
+        },
+        {
+          "no": "AS 2301.36–.46",
+          "heading": "Substantive Procedures, Significant Risks & Dual-Purpose Testing",
+          "text": "【实质性程序底线】无论控制风险评估有多低，审计师均须针对每个重要账户和披露的每项相关认定执行实质性程序（细节测试或实质性分析程序）。\n【特别风险刚性要求（AS 2301.11）】针对识别出的特别风险（包括全部舞弊风险），审计师必须执行专门针对该风险的实质性程序，且必须包含「细节测试（Tests of Details）」，严禁仅依赖实质性分析程序或控制测试。\n【期中实质性程序前推】若在期中执行实质性程序，须针对剩余期间执行进一步实质性程序（或结合控制测试），且对舞弊风险较高的项目通常应在资产负债表日或接近资产负债表日执行测试。",
+          "seq": 3
+        },
+        {
+          "no": "Cross-Framework Comparison",
+          "heading": "PCAOB AS 2301 vs. ISA 330 & CSA 1231",
+          "text": "【高度趋同与核心差异】AS 2301、ISA 330 与我国 CSA 1231 在「总体应对 + 进一步审计程序（控制测试与实质性程序）」及「特别风险必须执行细节测试」上完全一致。\n【差异焦点】ISA 330.14 与 CSA 1231 允许对未发生变化的非特别风险控制每三年至少测试一次（三年轮换机制）；而 PCAOB 在整合审计下彻底禁止跨年轮换，即便在非整合审计下也对利用前期控制证据施加比 ISA 330 更严格的限制。",
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official Regulatory / Statutory Source",
           "text": "Official Source (PCAOB Auditing Standards): https://pcaobus.org/oversight/standards/auditing-standards\nStatus: in_force.",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -681,22 +747,34 @@
           "seq": 0
         },
         {
-          "no": "AS 2401.52–.67",
-          "heading": "Management Override of Controls, Journal Entry Testing & Estimates",
-          "text": "• Mandatory Procedures for Management Override (AS 2401.57–.67):\n  1. Examine journal entries and other adjustments for evidence of possible material misstatement due to fraud.\n  2. Review accounting estimates for management bias (including retrospective review of prior-year estimates).\n  3. Evaluate the business purpose (or lack thereof) for significant unusual transactions.\n• Unpredictability: Incorporate an element of unpredictability in selecting audit procedures.",
+          "no": "AS 2401.01–.51",
+          "heading": "Fraud Triangle, Professional Skepticism & Fraud Risk Identification",
+          "text": "【两类舞弊与舞弊三角】AS 2401 聚焦两类导致财务报表重大错报的蓄意行为：编制虚假财务报告（Fraudulent Financial Reporting）与侵占资产（Misappropriation of Assets），并围绕「动机/压力（Incentive/Pressure）、机会（Opportunity）、借口/合理化（Attitude/Rationalization）」三要素识别舞弊风险因素。\n【职业怀疑刚性标准】要求审计师在全流程保持批判性质疑心态，若发现文件疑似伪造、管理层答复前后矛盾或异常调整，须追加深入调查程序，不得轻易接受表面合理解释。",
           "seq": 1
         },
         {
-          "no": "Cross-Framework Comparison",
-          "heading": "US vs. International (ISA/OECD/COSO) & China Context",
-          "text": "• Closely aligned with ISA 240 (Revised) and China's CSA 1141 on the three mandatory management-override procedures.",
+          "no": "AS 2401.52–.67",
+          "heading": "Mandatory Procedures for Management Override of Controls",
+          "text": "【管理层凌驾于控制之上的三项必做程序】由于管理层处于独特地位，有能力操纵会计记录并绕过有效运行的内控，AS 2401.57–.67 强制要求在每项审计中无论前期风险评估如何，均必须执行三大刚性程序：\n（1）测试会计分录及其他调整（Journal Entries and Other Adjustments）：了解财务报告流程与分录控制，筛选并测试期末及全年非标准、异常账户组合、整数金额、高级管理层直接过账或非营业时间录入的分录；\n（2）复核会计估计是否存在偏向（Reviewing Accounting Estimates for Biases）：追溯复核上年度重大会计估计（如坏账、商誉减值、或有负债、收入估价）的后续结果，识别管理层系统性乐观或平滑利润偏向；\n（3）评价重大异常交易的商业理由（Evaluating Business Purpose for Significant Unusual Transactions）：针对超出正常经营过程或显得异常的重大交易，深入核查交易对手方（含未披露关联方）、商业逻辑合理性及会计处理实质。",
           "seq": 2
+        },
+        {
+          "no": "AS 2401.68–.83",
+          "heading": "Evaluating Audit Evidence, Communication & Withdrawal Considerations",
+          "text": "【审计结束阶段综合评估】在接近完成审计时，须通过分析程序评估整体财务报表趋势是否隐含此前未识别的舞弊风险；若发现任何舞弊或疑似舞弊，须重新评估原风险评估、内控可信赖度及管理层声明书的可靠性。\n【强制治理沟通与 SEC 报告义务】涉及高级管理层的任何舞弊（无论金额大小）以及导致重大错报的任何舞弊，必须直接向审计委员会报告；若审计师因管理层舞弊且治理层未采取适当补救措施而考虑解除业务约定，还须评估《1934年证券交易法》Section 10A 规定的向 SEC 强制报告义务。",
+          "seq": 3
+        },
+        {
+          "no": "Cross-Framework Comparison",
+          "heading": "PCAOB AS 2401 vs. ISA 240 & CSA 1141",
+          "text": "【核心框架一致】AS 2401、ISA 240 与我国 CSA 1141 均将收入确认推定为舞弊风险，并均强制要求针对「管理层凌驾于控制之上」执行会计分录测试、会计估计偏向追溯复核及重大异常交易商业理由评价三大必做程序。\n【监管与执业差异】美股审计中，AS 2401 直接与《证券交易法》Section 10A（违法行为强制上报 SEC 机制）及 AS 2201.69（高管任何舞弊即构成 ICFR 重大缺陷）刚性挂钩；此外，IAASB 已推进 ISA 240 全面修订以强化审计报告中舞弊相关沟通，而 PCAOB 仍主要依托执法检查与 AS 3101 关键审计事项机制施压。",
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official Regulatory / Statutory Source",
           "text": "Official Source (PCAOB Auditing Standards): https://pcaobus.org/oversight/standards/auditing-standards\nStatus: in_force.",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -810,22 +888,34 @@
           "seq": 0
         },
         {
-          "no": "AS 3101.11–.17",
-          "heading": "Opinion-First Format, Auditor Tenure & Critical Audit Matters (CAMs)",
-          "text": "• Critical Audit Matter — CAM (AS 3101.11): Any matter arising from the audit that was communicated (or required to be communicated) to the audit committee AND (1) relates to accounts or disclosures that are material to the financial statements AND (2) involved especially challenging, subjective, or complex auditor judgment.\n• Required CAM Elements: Identify the CAM, describe the principal considerations, describe how the CAM was addressed in the audit, and refer to the relevant financial statement accounts/disclosures.\n• Auditor Tenure: Must state the year the firm began serving consecutively as the company's auditor.",
+          "no": "AS 3101.01–.10",
+          "heading": "Unqualified Auditor's Report Structure & Mandatory Tenure Disclosure",
+          "text": "【审计报告版式重构】AS 3101（2017年发布，分阶段生效）将「审计意见（Opinion on the Financial Statements）」置于报告第一段，紧随「形成审计意见的基础（Basis for Opinion）」，大幅提升投资者阅读效率。\n【强制披露审计师任期（Tenure）】AS 3101.10(b) 强制要求在每份美股上市公司审计报告末尾明确披露「We have served as the Company's auditor since [Year]」，向市场透明展示事务所连续服务年限。\n【独立性明示声明】「形成审计意见的基础」段强制要求明确声明审计师是 PCAOB 注册事务所且依据美国联邦证券法及 SEC/PCAOB 规则独立于被审计单位。",
           "seq": 1
         },
         {
-          "no": "Cross-Framework Comparison",
-          "heading": "US vs. International (ISA/OECD/COSO) & China Context",
-          "text": "• CAMs (AS 3101) vs. KAMs (ISA 701): CAMs explicitly require materiality to the financial statements AND 'especially challenging, subjective, or complex auditor judgment', and apply to SEC issuers (excluding Emerging Growth Companies — EGCs); KAMs focus on matters of 'most significance in the audit' and apply to all listed entities under ISAs.",
+          "no": "AS 3101.11–.17",
+          "heading": "Critical Audit Matters (CAMs) — Definition, Determination & Four Disclosure Elements",
+          "text": "【CAM 定义与判定】关键审计事项（Critical Audit Matters, CAMs）是指满足以下三项条件的事项：（1）已向或须向审计委员会沟通的当期财务报表审计事项；（2）涉及对财务报表具有重大影响的账户或披露；（3）涉及特别具有挑战性、主观性或复杂性的审计师判断（Especially challenging, subjective, or complex auditor judgment）。\n【六大评估因素】判定是否属「特别具有挑战性/主观性/复杂性」时须考量：重大错报风险评估、管理层高度主观判断领域（含重大估计不确定性）、重大异常交易的性质与时间、应用专门技能或外部专家的程度、审计证据获取的复杂性及控制缺陷程度。\n【四项必披露要素（AS 3101.14）】对每项 CAM，审计报告必须列明：（1）识别该 CAM；（2）描述导致审计师将其判定为 CAM 的主要考量因素；（3）描述审计师在审计中如何应对该 CAM（核心审计程序与结果）；（4）援引财务报表中的相关账户或披露。若经审慎评估不存在 CAM，须在报告中明示声明。",
           "seq": 2
+        },
+        {
+          "no": "AS 3101.18–.20",
+          "heading": "Explanatory Paragraphs, Emphasis Paragraphs & EGC Exemption",
+          "text": "【强调事项与说明段】AS 3101 保留并规范强制说明段情形（如持续经营存在重大疑虑、会计政策重大变更、前期差错重述、对 ICFR 出具否定意见的交叉索引）及自愿性强调事项段（Emphasis of a Matter）。\n【豁免主体范围】新兴成长公司（Emerging Growth Companies, EGCs）、经纪商（Broker-Dealers）、多数投资公司（Investment Companies）及员工福利计划豁免披露 CAMs，但仍须遵守新版报告格式与任期披露要求。",
+          "seq": 3
+        },
+        {
+          "no": "Cross-Framework Comparison",
+          "heading": "PCAOB AS 3101 (CAM) vs. ISA 701 (KAM) & CSA 1504",
+          "text": "【CAM 与 KAM 核心差异】第一，判定标准不同：PCAOB CAM 强调「涉及对财务报表重大的账户/披露 + 特别具有挑战性、主观性或复杂性的审计师判断」双要件，而 ISA 701 与我国 CSA 1504 的关键审计事项（KAM）以「审计师认为对本期财务报表审计最为重要的事项」为原则导向，不一定局限于具体重大账户/披露；第二，审计师任期披露为 PCAOB AS 3101 强制独有（ISA 700/CSA 1501 不强制在报告中披露连续审计年限，欧盟法规另行要求）；第三，ISA 700 强制在报告中单列持续经营段并详细描述管理层与审计师各自责任，而 AS 3101 仅在存在持续经营重大疑虑时增加说明段。",
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official Regulatory / Statutory Source",
           "text": "Official Source (PCAOB Auditing Standards): https://pcaobus.org/oversight/standards/auditing-standards\nStatus: in_force.",
-          "seq": 3
+          "seq": 5
         }
       ]
     },

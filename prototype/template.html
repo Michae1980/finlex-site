@@ -9,6 +9,15 @@
   <link rel="manifest" href="./manifest.webmanifest" />
   <link rel="icon" type="image/svg+xml" href="./icon.svg" />
   <title>财税法规通</title>
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("finlex_theme_v1");
+        var dark = saved === "dark" || (!saved && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.dataset.theme = dark ? "dark" : "light";
+      } catch (e) {}
+    })();
+  </script>
   <link rel="stylesheet" href="./assets/app.css?v=__SHELL_VER__" />
 </head>
 <body>
@@ -89,6 +98,8 @@
           <button class="toggle-btn desktop-or-tablet-only active" id="drawerToggleBtn">◧ 收起原文</button>
           <button class="toggle-btn" id="localAddBtn" onclick="openLocalEditorModal(null)" title="新增仅保存在本机的自定义法规或内部制度">＋ 新增</button>
           <button class="toggle-btn" id="localWsBtn" onclick="openLocalWorkspaceModal()" title="管理本地修订、新增文档与 JSON 补丁包">📦 工作区<span class="local-badge-cnt" id="localWsCnt" style="display:none">0</span></button>
+          <button class="toggle-btn" id="glossaryToggleBtn" type="button" onclick="toggleGlossaryDrawer()" aria-expanded="false" aria-controls="glossaryDrawer" title="展开体系与高频缩写速查（CAS / IFRS / ASC / PCAOB / CECL 等）">📖 速查</button>
+          <button class="toggle-btn" id="themeToggleBtn" type="button" onclick="toggleColorTheme()" aria-label="切换浅色或深色主题" title="切换浅色 / 深色主题">🌙 深色</button>
           <button class="toggle-btn" id="complianceBtn" title="查看免责声明、合规边界与官方来源">⚖ 合规</button>
           <div class="select-field" title="切换桌面端、平板端或手机端界面">
             <label for="deviceModeSelect">界面</label>
@@ -103,6 +114,26 @@
         </div>
       </div>
 
+      <section class="glossary-drawer" id="glossaryDrawer" aria-label="体系与缩写速查" aria-hidden="true">
+        <div class="glossary-head">
+          <div class="glossary-title-group">
+            <span class="glossary-title">📖 财税审体系与高频缩写速查</span>
+            <span class="glossary-sub" id="glossaryCountLabel">共 24 项核心术语 · 点击「?」展开释义气泡</span>
+          </div>
+          <div class="glossary-controls">
+            <input class="glossary-search" id="glossarySearchInput" type="search" autocomplete="off" placeholder="筛选缩写、中英文名称或释义..." />
+            <div class="glossary-cats" id="glossaryCats" role="tablist" aria-label="按分类筛选术语">
+              <button class="glossary-cat-btn active" type="button" data-cat="all">全部</button>
+              <button class="glossary-cat-btn" type="button" data-cat="accounting">会计</button>
+              <button class="glossary-cat-btn" type="button" data-cat="audit">审计与合规</button>
+              <button class="glossary-cat-btn" type="button" data-cat="tax">国际与美税</button>
+              <button class="glossary-cat-btn" type="button" data-cat="concept">核心缩写</button>
+            </div>
+            <button class="toggle-btn" type="button" onclick="toggleGlossaryDrawer(false)" title="收起速查面板">收起 ×</button>
+          </div>
+        </div>
+        <div class="glossary-grid" id="glossaryGrid"></div>
+      </section>
       <div class="site-nav-dock" id="siteNavDock" aria-label="快速暂留与历史导航"></div>
       <div class="filterbar">
         <div class="filterbar-left">
@@ -5145,6 +5176,224 @@
     const totalArtFmt = (DATA.meta.article_count || 0).toLocaleString("en-US");
     searchInputEl.placeholder = `检索中国或国际准则（如 CAS14 总额法 / IFRS 15 / IAS 36），覆盖 ${totalArtFmt} 条正文...`;
     document.getElementById("ftBadge").title = `点击搜索框自动加载全库 ${totalArtFmt} 条条文正文索引`;
+    // ==================== P2: 双主题切换、体系与缩写速查、移动端滑动切面板 ====================
+    const THEME_STORAGE_KEY = "finlex_theme_v1";
+
+    function getCurrentTheme() {
+      return document.documentElement.dataset.theme === "dark" ? "dark" : "light";
+    }
+
+    function applyColorTheme(theme, persist) {
+      const t = theme === "dark" ? "dark" : "light";
+      document.documentElement.dataset.theme = t;
+      const btn = document.getElementById("themeToggleBtn");
+      if (btn) {
+        btn.textContent = t === "dark" ? "☀ 浅色" : "🌙 深色";
+        btn.classList.toggle("active", t === "dark");
+        btn.title = t === "dark" ? "切换到浅色主题" : "切换到深色主题";
+      }
+      const metaTheme = document.querySelector('meta[name="theme-color"]');
+      if (metaTheme) metaTheme.setAttribute("content", t === "dark" ? "#0b1220" : "#1e40af");
+      if (persist) {
+        try { localStorage.setItem(THEME_STORAGE_KEY, t); } catch (e) {}
+      }
+    }
+
+    function toggleColorTheme() {
+      applyColorTheme(getCurrentTheme() === "dark" ? "light" : "dark", true);
+    }
+
+    function initColorTheme() {
+      let saved = null;
+      try { saved = localStorage.getItem(THEME_STORAGE_KEY); } catch (e) {}
+      const prefersDark = !!(window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+      applyColorTheme(saved ? saved : (prefersDark ? "dark" : "light"), false);
+    }
+
+    const GLOSSARY_ITEMS = [
+      { abbr: "CAS", cat: "accounting", catLabel: "会计", zh: "中国企业会计准则", en: "Chinese Accounting Standards", issuer: "中华人民共和国财政部", desc: "由基本准则、42 项具体准则及应用指南、解释构成，与 IFRS 保持实质性持续趋同，但在资产减值转回、同一控制合并等方面保留本土规定。", query: "企业会计准则" },
+      { abbr: "IFRS", cat: "accounting", catLabel: "会计", zh: "国际财务报告准则", en: "International Financial Reporting Standards", issuer: "IASB（国际会计准则理事会）", desc: "全球超 140 个司法辖区采用的原则导向会计准则体系，涵盖 IFRS 1–19（含最新 IFRS 18 列报与披露）。", query: "IFRS" },
+      { abbr: "IAS", cat: "accounting", catLabel: "会计", zh: "国际会计准则", en: "International Accounting Standards", issuer: "原 IASC（现由 IASB 维护）", desc: "2001 年 IASB 成立前发布的国际会计准则编号系列（如 IAS 1/2/7/8/12/16/36/38），现行有效部分与 IFRS 同等权威。", query: "IAS" },
+      { abbr: "IFRIC", cat: "accounting", catLabel: "会计", zh: "国际财务报告解释委员会解释", en: "IFRS Interpretations Committee", issuer: "IFRS Foundation", desc: "针对 IFRS 实务分歧发布的权威解释公告（如 IFRIC 23 所得税不确定性），与 IFRS 准则具备同等强制力。", query: "IFRIC" },
+      { abbr: "SIC", cat: "accounting", catLabel: "会计", zh: "常设解释委员会解释", en: "Standing Interpretations Committee", issuer: "原 IASC", desc: "IFRIC 前身发布的历史解释公告，目前仍有 SIC-10/25/29/32 等少数条款现行有效。", query: "SIC" },
+      { abbr: "ASC", cat: "accounting", catLabel: "会计", zh: "美国会计准则汇编", en: "Accounting Standards Codification", issuer: "FASB（美国财务会计准则委员会）", desc: "US GAAP 的唯一权威来源，按 100–900 主题号编排（如 ASC 606 收入、ASC 842 租赁、ASC 326 信用损失）。", query: "ASC" },
+      { abbr: "ASU", cat: "accounting", catLabel: "会计", zh: "美国会计准则更新", en: "Accounting Standards Update", issuer: "FASB", desc: "用于修订 ASC 汇编的正式更新文件（如 ASU 2023-07 分部费用、ASU 2024-03 利润表费用分解 DISE），本身不独立成为权威层级。", query: "ASU" },
+      { abbr: "SAB", cat: "accounting", catLabel: "会计", zh: "美国证监会职员会计公告", en: "Staff Accounting Bulletin", issuer: "US SEC", desc: "SEC 会计师办公室针对上市公司财务报告实务发布的监管解释（如 SAB 99 重要性、SAB 108 差错重述评估）。", query: "SAB" },
+      { abbr: "PCAOB", cat: "audit", catLabel: "审计与合规", zh: "美国公众公司会计监督委员会", en: "Public Company Accounting Oversight Board", issuer: "依据 SOX 法案设立", desc: "负责监管美股上市公司及经纪商审计师，发布 AS 系列审计准则（如 AS 2201 内控审计、AS 3101 CAM）与 QC 1000 质量控制准则。", query: "PCAOB" },
+      { abbr: "ISA", cat: "audit", catLabel: "审计与合规", zh: "国际审计准则", en: "International Standards on Auditing", issuer: "IAASB", desc: "国际通用的财务报表审计准则体系（ISA 200–810），我国注册会计师审计准则（CSA）与其保持全面趋同。", query: "ISA" },
+      { abbr: "ISQM", cat: "audit", catLabel: "审计与合规", zh: "国际质量管理准则", en: "International Standards on Quality Management", issuer: "IAASB", desc: "含 ISQM 1（事务所层面八要素质量管理）与 ISQM 2（项目质量复核），对应我国质量管理准则第 5101/5102 号与美国 PCAOB QC 1000。", query: "ISQM" },
+      { abbr: "IESBA", cat: "audit", catLabel: "审计与合规", zh: "国际会计师职业道德准则理事会", en: "International Ethics Standards Board for Accountants", issuer: "IFAC 独立准则制定机构", desc: "发布《国际职业会计师道德守则》，规范诚信、独立性、PIE 公众利益实体界定及非鉴证服务限制。", query: "IESBA" },
+      { abbr: "ISSB", cat: "accounting", catLabel: "会计", zh: "国际可持续准则理事会", en: "International Sustainability Standards Board", issuer: "IFRS Foundation", desc: "发布 IFRS S1（可持续相关财务信息一般要求）与 IFRS S2（气候相关披露），构建全球可持续披露基准。", query: "ISSB" },
+      { abbr: "IRC", cat: "tax", catLabel: "国际与美税", zh: "美国国内税收法典", en: "Internal Revenue Code (Title 26 U.S.C.)", issuer: "美国国会 / IRS", desc: "美国联邦税法成文法典核心，涵盖企业所得税 §11、利息扣除限制 §163(j)、转让定价 §482 及跨境反避税条款。", query: "IRC" },
+      { abbr: "CAMT", cat: "tax", catLabel: "国际与美税", zh: "美国企业替代性最低税", en: "Corporate Alternative Minimum Tax", issuer: "IRC §55 (IRA 2022)", desc: "对三年平均调整后财务报表利润（AFSI）超 10 亿美元的大型企业征收 15% 最低税，直接挂钩会计报表利润。", query: "CAMT" },
+      { abbr: "GILTI", cat: "tax", catLabel: "国际与美税", zh: "全球无形资产低税所得", en: "Global Intangible Low-Taxed Income", issuer: "IRC §951A (TCJA)", desc: "针对美国股东控股境外受控外国企业（CFC）超过有形资产常规回报的超额利润按年合并征税的反避税机制。", query: "GILTI" },
+      { abbr: "BEAT", cat: "tax", catLabel: "国际与美税", zh: "税基侵蚀和反滥用税", en: "Base Erosion and Anti-Abuse Tax", issuer: "IRC §59A (TCJA)", desc: "针对年均收入超 5 亿美元且向境外关联方支付大额可扣除款项（特许权、服务费等）的美国企业征收的最低附加税。", query: "BEAT" },
+      { abbr: "GloBE", cat: "tax", catLabel: "国际与美税", zh: "全球反税基侵蚀规则（支柱二）", en: "Global Anti-Base Erosion Rules (Pillar Two)", issuer: "OECD / G20 包容性框架", desc: "对合并年收入 ≥7.5 亿欧元的跨国企业集团在各辖区实施 15% 全球最低有效税率，含 IIR、UTPR 与 QDMTT 机制。", query: "GloBE" },
+      { abbr: "ECL", cat: "concept", catLabel: "核心缩写", zh: "预期信用损失（三阶段模型）", en: "Expected Credit Losses", issuer: "IFRS 9 / CAS 22", desc: "金融资产减值前瞻模型：阶段一计提 12 个月 ECL，信用风险显著增加（阶段二）或已信用减值（阶段三）计提全生命周期 ECL。", query: "预期信用损失" },
+      { abbr: "CECL", cat: "concept", catLabel: "核心缩写", zh: "当前预期信用损失（全生命周期）", en: "Current Expected Credit Losses", issuer: "US GAAP ASC 326", desc: "US GAAP 金融资产减值模型：自初始确认首日即按整个存续期预期信用损失计提备抵，不设 IFRS 9 阶段一的 12 个月门槛。", query: "CECL" },
+      { abbr: "ROU", cat: "concept", catLabel: "核心缩写", zh: "使用权资产", en: "Right-of-Use Asset", issuer: "IFRS 16 / ASC 842 / CAS 21", desc: "承租人在租赁期开始日确认的代表其在租赁期内使用租赁资产权利的资产；US GAAP 区分经营/融资租赁双模型，IFRS/CAS 统一单模型。", query: "使用权资产" },
+      { abbr: "CGU", cat: "concept", catLabel: "核心缩写", zh: "现金产出单元 / 资产组", en: "Cash-Generating Unit", issuer: "IAS 36 / CAS 8", desc: "能够独立产生现金流入的最小资产组合，是商誉与长期资产减值测试的基本层级；US GAAP 商誉减值则采用更高层级的报告单元（Reporting Unit）。", query: "资产组" },
+      { abbr: "NCI", cat: "concept", catLabel: "核心缩写", zh: "非控制性权益 / 少数股东权益", en: "Non-Controlling Interest", issuer: "IFRS 3 / ASC 805 / CAS 33", desc: "子公司权益中不归属于母公司的份额。US GAAP 强制按公允价值计量（全商誉法），IFRS 3 允许逐项选择公允价值法或可辨认净资产份额法。", query: "少数股东权益" },
+      { abbr: "VIE", cat: "concept", catLabel: "核心缩写", zh: "可变利益实体", en: "Variable Interest Entity", issuer: "US GAAP ASC 810", desc: "US GAAP 合并报表特有的双轨模型之一：当实体股本不足或表决权与经济利益分离时，由具备主导权且承担重大损益的主要受益人（Primary Beneficiary）合并。", query: "ASC 810" }
+    ];
+
+    const glossaryState = { open: false, cat: "all", q: "", openAbbr: "" };
+
+    function renderGlossaryGrid() {
+      const grid = document.getElementById("glossaryGrid");
+      const countEl = document.getElementById("glossaryCountLabel");
+      if (!grid) return;
+      const q = (glossaryState.q || "").trim().toLowerCase();
+      const filtered = GLOSSARY_ITEMS.filter(item => {
+        if (glossaryState.cat !== "all" && item.cat !== glossaryState.cat) return false;
+        if (!q) return true;
+        return (
+          item.abbr.toLowerCase().includes(q) ||
+          item.zh.toLowerCase().includes(q) ||
+          item.en.toLowerCase().includes(q) ||
+          item.desc.toLowerCase().includes(q) ||
+          item.issuer.toLowerCase().includes(q)
+        );
+      });
+      if (countEl) {
+        countEl.textContent = `显示 ${filtered.length} / ${GLOSSARY_ITEMS.length} 项术语 · 点击「?」展开释义气泡`;
+      }
+      if (!filtered.length) {
+        grid.innerHTML = '<div style="padding:12px;color:var(--text-muted);font-size:12.5px;">未找到匹配的体系或缩写术语，请尝试其他关键词。</div>';
+        return;
+      }
+      grid.innerHTML = filtered.map(item => {
+        const isOpen = glossaryState.openAbbr === item.abbr;
+        return `
+          <div class="glossary-card${isOpen ? " pop-open" : ""}" data-abbr="${escapeHtml(item.abbr)}">
+            <div class="glossary-card-top">
+              <div style="display:flex;align-items:center;gap:6px;min-width:0;">
+                <span class="glossary-abbr">${escapeHtml(item.abbr)}</span>
+                <span class="glossary-tag">${escapeHtml(item.catLabel)}</span>
+              </div>
+              <div class="glossary-actions">
+                <button class="glossary-q-btn${isOpen ? " active" : ""}" type="button" onclick="toggleGlossaryPopover('${escapeHtml(item.abbr)}')" aria-expanded="${isOpen ? "true" : "false"}" title="查看 ${escapeHtml(item.abbr)} 详细释义">?</button>
+              </div>
+            </div>
+            <div class="glossary-zh">${escapeHtml(item.zh)}</div>
+            <div class="glossary-en">${escapeHtml(item.en)}</div>
+            <div class="glossary-pop" role="region" aria-label="${escapeHtml(item.abbr)} 释义">
+              <div>${escapeHtml(item.desc)}</div>
+              <div class="glossary-pop-foot">
+                <span>发布/归属：${escapeHtml(item.issuer)}</span>
+                <button class="glossary-jump-btn" type="button" onclick="jumpFromGlossary('${escapeHtml(item.query)}')">检索相关条文 →</button>
+              </div>
+            </div>
+          </div>`;
+      }).join("");
+    }
+
+    function toggleGlossaryDrawer(force) {
+      const next = typeof force === "boolean" ? force : !glossaryState.open;
+      glossaryState.open = next;
+      const drawer = document.getElementById("glossaryDrawer");
+      const btn = document.getElementById("glossaryToggleBtn");
+      if (drawer) {
+        drawer.classList.toggle("open", next);
+        drawer.setAttribute("aria-hidden", next ? "false" : "true");
+      }
+      if (btn) {
+        btn.classList.toggle("active", next);
+        btn.setAttribute("aria-expanded", next ? "true" : "false");
+      }
+      if (next) {
+        renderGlossaryGrid();
+        const inp = document.getElementById("glossarySearchInput");
+        if (inp) setTimeout(() => inp.focus(), 30);
+      }
+    }
+
+    function toggleGlossaryPopover(abbr) {
+      glossaryState.openAbbr = glossaryState.openAbbr === abbr ? "" : abbr;
+      renderGlossaryGrid();
+    }
+
+    function jumpFromGlossary(query) {
+      toggleGlossaryDrawer(false);
+      if (state.pageMode !== "workspace") {
+        state.pageMode = "workspace";
+        applyPageMode();
+      }
+      if (state.viewMode === "compare") {
+        state.viewMode = "list";
+      }
+      if (searchInputEl) {
+        searchInputEl.value = query;
+        state.query = query;
+      }
+      updateView(true);
+      if (getEffectiveDevice() === "mobile") setMobilePane("browse");
+    }
+
+    function initGlossaryDrawer() {
+      const inp = document.getElementById("glossarySearchInput");
+      if (inp) {
+        inp.addEventListener("input", () => {
+          glossaryState.q = inp.value || "";
+          renderGlossaryGrid();
+        });
+      }
+      const cats = document.getElementById("glossaryCats");
+      if (cats) {
+        cats.addEventListener("click", (e) => {
+          const btn = e.target.closest(".glossary-cat-btn");
+          if (!btn) return;
+          glossaryState.cat = btn.dataset.cat || "all";
+          cats.querySelectorAll(".glossary-cat-btn").forEach(b => b.classList.toggle("active", b === btn));
+          renderGlossaryGrid();
+        });
+      }
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && glossaryState.open) toggleGlossaryDrawer(false);
+      });
+    }
+
+    function initMobileSwipeNavigation() {
+      const ws = document.querySelector(".workspace");
+      if (!ws) return;
+      const panes = ["browse", "detail", "relations"];
+      const ignoreSel = "#siteNavDock, .table-scroll, .graph-scroll, .cmp-table-wrap, .ledger-wrap, .framework-tabs, .domain-pills, .glossary-drawer, input, select, textarea, button";
+      let startX = 0, startY = 0, startTime = 0, tracking = false;
+
+      ws.addEventListener("touchstart", (e) => {
+        if (getEffectiveDevice() !== "mobile" || state.pageMode !== "workspace") return;
+        if (!e.touches || e.touches.length !== 1) return;
+        if (e.target && e.target.closest && e.target.closest(ignoreSel)) return;
+        const t = e.touches[0];
+        startX = t.clientX;
+        startY = t.clientY;
+        startTime = Date.now();
+        tracking = true;
+      }, { passive: true });
+
+      ws.addEventListener("touchend", (e) => {
+        if (!tracking) return;
+        tracking = false;
+        if (getEffectiveDevice() !== "mobile" || state.pageMode !== "workspace") return;
+        if (!e.changedTouches || !e.changedTouches.length) return;
+        const t = e.changedTouches[0];
+        const dx = t.clientX - startX;
+        const dy = t.clientY - startY;
+        const dt = Date.now() - startTime;
+        if (dt > 650) return;
+        if (Math.abs(dx) < 64 || Math.abs(dx) <= Math.abs(dy) * 1.4) return;
+        const idx = panes.indexOf(state.mobilePane);
+        if (idx === -1) return;
+        const nextIdx = dx < 0 ? Math.min(panes.length - 1, idx + 1) : Math.max(0, idx - 1);
+        if (nextIdx !== idx) {
+          setMobilePane(panes[nextIdx]);
+        }
+      }, { passive: true });
+    }
+
+    initColorTheme();
+    initGlossaryDrawer();
+    initMobileSwipeNavigation();
     initPaneResizer();
     renderHomePage();
     bindHomeEvents();

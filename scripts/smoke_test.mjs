@@ -200,6 +200,28 @@ const csvRows = csvSample.trim().split(/\r?\n/);
 const totalDims = comparePayload.topics.reduce((acc, t) => acc + t.dimensions.length, 0);
 assert.equal(csvRows.length, totalDims + 1, "CSV 行数与差异维度总数不匹配");
 
+// 7. P2 回归验证：浅/深双主题、体系与缩写速查抽屉、移动端滑动切面板、US GAAP & PCAOB 扩容
+const htmlSrc = readUtf8("index.html");
+const cssSrc = readUtf8("assets/app.css");
+assert.ok(htmlSrc.includes('id="themeToggleBtn"') && htmlSrc.includes("finlex_theme_v1"), "缺少双主题切换按钮或持久化键");
+assert.ok(cssSrc.includes('[data-theme="dark"]') && cssSrc.includes("--accent:"), "app.css 缺少深色主题变量或 --accent 定义");
+assert.ok(htmlSrc.includes('id="glossaryToggleBtn"') && htmlSrc.includes('id="glossaryDrawer"') && htmlSrc.includes("toggleGlossaryPopover"), "缺少体系与缩写速查抽屉或 ? 气泡逻辑");
+assert.ok(htmlSrc.includes("initMobileSwipeNavigation"), "缺少移动端左右滑动手势切换函数");
+
+const p2DeepTargets = [
+  "CON 8", "ASC 205", "ASC 210", "ASC 220", "ASC 230", "ASC 250",
+  "ASC 260", "ASC 280", "ASC 320", "ASC 321", "ASC 323", "ASC 820",
+  "PCAOB AS 1000", "PCAOB QC 1000", "PCAOB AS 2110", "PCAOB AS 2201",
+  "PCAOB AS 2301", "PCAOB AS 2401", "PCAOB AS 3101",
+];
+let p2DeepVerified = 0;
+for (const code of p2DeepTargets) {
+  const match = docs.find((d) => d.doc_no === code || (d.title || "").startsWith(code + " ") || (d.short_title || "").startsWith(code));
+  assert.ok(match, `P2 扩容目标准则未在索引中找到: ${code}`);
+  assert.ok((match.article_count || 0) >= 5, `P2 扩容目标准则条文数不足 5: ${code} (${match.article_count})`);
+  p2DeepVerified += 1;
+}
+
 console.log(JSON.stringify({
   status: "PASS",
   documents: docs.length,
@@ -210,5 +232,6 @@ console.log(JSON.stringify({
   compare_dimensions: totalDims,
   supplements_items: supplementsPayload.items.length,
   csv_has_utf8_bom: true,
+  p2_deep_standards_verified: p2DeepVerified,
   probe_hits: probeStats,
 }, null, 2));

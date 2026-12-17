@@ -45,22 +45,34 @@
           "seq": 0
         },
         {
-          "no": "CON 8 Ch. 1–8",
-          "heading": "Conceptual Foundation & 2024 Measurement Chapter",
-          "text": "• Fundamental Qualitative Characteristics (Ch. 3): Relevance (predictive/confirmatory value, materiality) and Faithful Representation (complete, neutral, free from error).\n• Elements of Financial Statements (Ch. 4): Asset = present right of an entity to an economic benefit; Liability = present obligation to transfer an economic benefit.\n• Measurement (Ch. 6, issued June 2024): Establishes entry price system vs. exit price system as the two overarching measurement frameworks.\n• Non-authoritative status: Concepts Statements do not override authoritative ASC guidance (ASC 105-10-05-3).",
+          "no": "CON 8 Ch. 1 & Ch. 3",
+          "heading": "Objective of General Purpose Financial Reporting & Qualitative Characteristics",
+          "text": "【核心要点】CON 8 第1章确立通用财务报告的核心目标：向现有与潜在投资者、贷款人及其他债权人提供关于报告主体的有用财务信息，以辅助其作出资源配置决策（买入、卖出或持有权益/债务工具及提供信贷）。\n【第3章质量特征】基本质量特征（Fundamental Qualitative Characteristics）为相关性（Relevance，含预测价值、证实价值与重要性 Materiality）与如实反映（Faithful Representation，完整、中立、无差错）；增强质量特征（Enhancing Qualitative Characteristics）为可比性、可验证性、及时性与可理解性；成本约束（Cost Constraint）贯穿准则制定全过程。\n【实务提示】FASB 明确指出重要性是主体特定维度（Entity-specific aspect of relevance），并强调概念框架不直接构成 US GAAP 权威层级（ASC 105-10-05-3），不得凌驾于具体 ASC 主题之上。",
           "seq": 1
         },
         {
-          "no": "US GAAP vs. IFRS / CAS",
-          "heading": "Key Cross-Framework Differences",
-          "text": "• Largely converged with the IASB Conceptual Framework (2018), though FASB retains its own chapters on Measurement (2024) and Notes (Ch. 8) and places Concepts Statements strictly outside the authoritative GAAP hierarchy.",
+          "no": "CON 8 Ch. 4",
+          "heading": "Elements of Financial Statements (2021 Revision)",
+          "text": "【十大会计要素】2021年12月修订后的第4章界定了财务报表的 10 项要素：资产（Assets）、负债（Liabilities）、权益/净资产（Equity/Net Assets）、所有者投入（Investments by Owners）、向所有者分配（Distributions to Owners）、综合收益（Comprehensive Income）、收入（Revenues）、费用（Expenses）、利得（Gains）和损失（Losses）。\n【定义升级】资产修订为「主体因过去交易或事项而控制的现时权利（Present right of an entity to an economic benefit）」，删除了旧 CON 6 中「很可能（Probable）」与「未来经济利益」的模糊表述；负债修订为「主体转移经济利益的现时义务（Present obligation）」，并明确现时义务须具有极少或无裁量空间避免转移。\n【收入与利得区分】收入与费用源于主体持续的主要或核心经营活动（Ongoing major or central operations），利得与损失源于边缘性或偶发性交易（Peripheral or incidental transactions）。",
           "seq": 2
+        },
+        {
+          "no": "CON 8 Ch. 5 & Ch. 6",
+          "heading": "Recognition, Derecognition & Measurement (2023–2024 Revisions)",
+          "text": "【第5章确认与终止确认】2023年8月发布，确立三项确认标准：符合要素定义（Definitions）、可计量性（Measurability，具有相关且可合理可靠计量的属性）以及符合第3章质量特征与成本效益约束；终止确认在不再满足资产或负债定义时发生。\n【第6章计量（2024年7月发布）】确立两大计量体系：入账价格体系（Entry Price System，以取得资产/承担负债时的历史成本或现行重置成本为基础）与脱手价格体系（Exit Price System，以有序交易中出售资产或转移负债的公允价值为基础）。FASB 在准则制定时依据资产/负债与现金流的关联方式在两套体系间权衡。\n【第7章列报与第8章附注】第7章（2021年）规范报表汇总、小计与分类原则；第8章（2018年）界定附注披露边界，排除对未来不确定事件的过度预测性披露。",
+          "seq": 3
+        },
+        {
+          "no": "US GAAP vs. IFRS / CAS",
+          "heading": "Cross-Framework Comparison (CON 8 vs. IASB Conceptual Framework & CAS Basic Standard)",
+          "text": "【与 IASB 概念框架对比】两者第1章（目标）与第3章（质量特征）源于2010年联合项目，高度一致；但在要素数量（CON 8 为10要素，IASB 为5要素：资产、负债、权益、收益、费用）及计量章节框架（CON 8 Ch.6 区分入账价/脱手价体系，IASB 2018 区分历史成本与现值基础）上存在表述路径差异。\n【与我国 CAS 基本准则对比】我国《企业会计准则——基本准则》属于部门规章，具有直接法律约束力，且采用六要素体系（资产、负债、所有者权益、收入、费用、利润）及五种计量属性（历史成本、重置成本、可变现净值、现值、公允价值）；而 FASB CON 8 仅为准则制定概念指南，非权威会计准则（Nonauthoritative）。",
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official FASB Codification & Reference Entry",
           "text": "Official Portal (FASB Accounting Standards Codification®): https://asc.fasb.org/\nStatus: in_force (FASB ASC free Basic View available at https://asc.fasb.org/).",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -182,22 +194,34 @@
           "seq": 0
         },
         {
-          "no": "ASC 205-20 / 205-40",
-          "heading": "Discontinued Operations, Liquidation Basis & Going Concern",
-          "text": "• Discontinued Operations (ASC 205-20): Requires disposal of a component/group of components to represent a 'strategic shift' having a major effect on operations and financial results.\n• Liquidation Basis (ASC 205-30): Mandatory when liquidation is 'imminent', measuring assets at expected cash collection amounts and accruing liquidation costs.\n• Going Concern (ASC 205-40): Management must evaluate whether substantial doubt exists within ONE YEAR after the date the financial statements are issued (or available to be issued).",
+          "no": "ASC 205-10",
+          "heading": "Overall Presentation & Comparative Financial Statements",
+          "text": "【核心列报原则】ASC 205-10 规范通用财务报表的总体列报要求，鼓励列报比较财务报表以增强可比性；SEC 注册人受 Reg S-X 约束，通常须列报两年期资产负债表及三年期利润表、综合收益表、股东权益变动表与现金流量表。\n【一致性与重分类】比较期间的列报分类须保持一致；如发生重分类（Reclassifications），应在附注中披露重分类的性质与金额，但不必改变上期净利润或股东权益总额。",
           "seq": 1
         },
         {
-          "no": "US GAAP vs. IFRS / CAS",
-          "heading": "Key Cross-Framework Differences",
-          "text": "• Going Concern look-forward window: ASC 205-40 measures 12 months from the financial statement ISSUANCE date, whereas IAS 1.26 measures at least 12 months from the REPORTING (balance sheet) date.\n• Discontinued Operations: ASC 205-20 requires a 'strategic shift', a narrower bar than IFRS 5.32 ('separate major line of business or geographical area').",
+          "no": "ASC 205-20",
+          "heading": "Discontinued Operations — Strategic Shift Threshold",
+          "text": "【战略性转移门槛】ASC 205-20-45-1B 规定，仅当拟处置或已处置的主体组成部分（Component of an entity）或其组合代表「对主体经营及财务业绩具有重大影响的战略性转移（Strategic shift that has or will have a major effect on an entity's operations and financial results）」时，方可列报为终止经营（Discontinued Operations），例如退出重大地理区域、重大业务条线或重大权益法投资。\n【列报与计量】符合终止经营条件的，利润表中将终止经营税后损益与处置利得/损失合并单列于持续经营税后净利润之后；比较期间同步重述。持有待售资产组按账面价值与公允价值减处置费用孰低计量（ASC 360-10）。\n【附注披露】须披露终止经营的主要收入、费用、税前利润、所得税费用及经营/投资活动现金流净额，并在处置后继续涉入时披露持续现金流影响。",
           "seq": 2
+        },
+        {
+          "no": "ASC 205-30 & 205-40",
+          "heading": "Liquidation Basis of Accounting & Going Concern Evaluation",
+          "text": "【清算基础会计（ASC 205-30）】当清算迫在眉睫（Liquidation is imminent，即清算计划已获有权机构批准且受阻可能性极小，或由外部强制启动）时，主体须切换至清算基础：资产按预期可收回现金金额计量，负债按预期清偿金额计量，并预提清算期间预计发生的处置成本与收入，编制净资产清算表与净资产变动表。\n【持续经营评估（ASC 205-40）】管理层须在每个年度与中期报告期，评估自「财务报表批准报出日（Date the financial statements are issued or available to be issued）」起一年内，是否存在引发对持续经营能力产生重大疑虑（Substantial doubt）的状况或事项。\n【两步法与披露】第一步：不考虑管理层缓解计划，评估是否存在重大疑虑（标准为 Probable 无法履行到期义务）；第二步：若存在，评估管理层计划能否有效缓解（Probable 实施且 Probable 缓解）。无论是否缓解，只要第一步触发重大疑虑，均须在附注中披露主要状况、管理层评估及缓解计划；若未能缓解，须明确声明存在持续经营重大疑虑。",
+          "seq": 3
+        },
+        {
+          "no": "US GAAP vs. IFRS / CAS",
+          "heading": "Cross-Framework Comparison (ASC 205 vs. IAS 1 / IFRS 5 / CAS 30 & CAS 42)",
+          "text": "【持续经营评估起点差异】ASC 205-40 以「财务报表批准报出日」起 12 个月为评估窗口，且明确以 Probable（通常指 75%–80% 以上）作为触发门槛；而 IAS 1.26 与 CAS 30 均以「资产负债表日（报告期末）」起至少 12 个月为窗口。\n【终止经营门槛差异】ASC 205-20 引入「战略性转移（Strategic shift）」定性加定量门槛，实务中比 IFRS 5 与 CAS 42 的「独立主要业务或单独主要经营地区」更强调对整体财务业绩的重大影响；同时 US GAAP 独有 ASC 205-30 清算基础专章，IFRS 与 CAS 仅作原则性披露要求。",
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official FASB Codification & Reference Entry",
           "text": "Official Portal (FASB Accounting Standards Codification®): https://asc.fasb.org/\nStatus: in_force (FASB ASC free Basic View available at https://asc.fasb.org/).",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -249,22 +273,28 @@
           "seq": 0
         },
         {
-          "no": "ASC 210-10 / 210-20",
-          "heading": "Current/Noncurrent Classification & Right of Setoff",
-          "text": "• General Offsetting (ASC 210-20-45-1): Permitted only when four conditions are met (determinable amounts, right to set off, intent to set off, enforceable at law).\n• Derivative / Repo Exception (ASC 210-20-45-11): Permits net presentation of derivatives and cash collateral executed under an enforceable master netting arrangement even WITHOUT intent to settle net.\n• Debt Classification: Refinancing completed AFTER the balance sheet date but BEFORE issuance can support noncurrent classification under ASC 470-10 (contrast with IAS 1).",
+          "no": "ASC 210-10",
+          "heading": "Balance Sheet Classification — Current Assets & Current Liabilities",
+          "text": "【流动性划分】ASC 210-10 确立以「一年或一个正常营业周期（孰长）」作为流动资产与流动负债的划分基准。若主体营业周期短于一年，则以一年为界；特定行业（如房地产、酒类、造船）营业周期超过一年时按营业周期划分。\n【流动负债与再融资（ASC 470-10 衔接）】在资产负债表日后至报表报出日前已签订不可撤销的长期再融资协议（或实际完成长期再融资），US GAAP 允许将原定一年内到期的短期债务重分类为非流动负债（前提是意图且有能力长期再融资）；违约债务若在报表报出日前取得债权人超过一年的豁免（Waiver），亦可在 US GAAP 下保留为非流动负债。\n【列报顺序】US GAAP 资产负债表通常按流动性由高到低排列（现金及现金等价物居首），与公用事业等少数行业按非流动资产居首的惯例并存。",
           "seq": 1
         },
         {
-          "no": "US GAAP vs. IFRS / CAS",
-          "heading": "Key Cross-Framework Differences",
-          "text": "• Offsetting Derivatives: US GAAP allows net balance sheet presentation under master netting agreements (ASC 210-20), whereas IAS 32.42 strictly requires BOTH a legally enforceable right AND intent to settle net/simultaneously — making US bank balance sheets appear smaller than IFRS peers.",
+          "no": "ASC 210-20",
+          "heading": "Offsetting (Netting) — Right of Setoff & Master Netting Arrangements",
+          "text": "【一般抵销四条件（ASC 210-20-45-1）】金融资产与金融负债仅在同时满足四项条件时方可净额列示：（1）双方互相欠付可确定金额；（2）报告方有权以应付金额抵销应收金额；（3）报告方意图进行抵销（Intends to set off）；（4）抵销权在法律上具有可执行性（Enforceable at law）。\n【总互抵协议例外（ASC 210-20-45-11 & 45-17）】对于受总互抵协议（Master Netting Arrangement，如 ISDA 协议）约束的衍生工具公允价值头寸（及对应现金抵押品应收/应付款），以及符合条件的回购/逆回购协议（ASC 210-20-45-11），即便主体无「同时结算」意图，US GAAP 仍允许以净额列示，这是投行与商业银行在 US GAAP 下资产负债表显著「瘦身」的关键规则。\n【总额/净额桥接披露】ASC 210-20-50 要求披露已抵销与未抵销但受总互抵协议覆盖的衍生品、回购及证券借贷的总额、抵销额、资产负债表净额及抵押品调整后净敞口。",
           "seq": 2
+        },
+        {
+          "no": "US GAAP vs. IFRS / CAS",
+          "heading": "Cross-Framework Comparison (ASC 210 vs. IAS 1 / IAS 32 / CAS 30 & CAS 37)",
+          "text": "【抵销规则重大差异】IAS 32.42 与 CAS 37 要求同时满足「现时具有法定抵销权」且「计划以净额结算或同时变现资产并清偿负债」，不允许仅凭 ISDA 总互抵协议（违约时才可执行）净额列示衍生工具。因此大型金融机构的衍生品资产/负债总额在 IFRS 下往往远高于 US GAAP。\n【资产负债表日后再融资与违约豁免】IAS 1（含 2020/2022 修订）与 CAS 30 严格要求再融资权利或违约豁免必须在「报告期末（资产负债表日）」即已存在；而 US GAAP（ASC 470-10）允许考虑资产负债表日后至报表报出日前取得的长期再融资协议或豁免，形成显著的流动比率差异。",
+          "seq": 3
         },
         {
           "no": "Official Access",
           "heading": "Official FASB Codification & Reference Entry",
           "text": "Official Portal (FASB Accounting Standards Codification®): https://asc.fasb.org/\nStatus: in_force (FASB ASC free Basic View available at https://asc.fasb.org/).",
-          "seq": 3
+          "seq": 4
         }
       ]
     },
@@ -315,22 +345,34 @@
           "seq": 0
         },
         {
-          "no": "ASC 220-10 / 220-40",
-          "heading": "OCI Presentation & ASU 2024-03 Expense Disaggregation (DISE)",
-          "text": "• Single or Two-Statement Approach (ASC 220-10-45): Present comprehensive income in one continuous statement or two consecutive statements.\n• Recycling: Virtually all US GAAP OCI items (AFS debt unrealized gains/losses, cash flow hedges, pension adjustments, CTA) recycle to net income (unlike IFRS equity FVOCI).\n• Disaggregation of Income Statement Expenses — DISE (ASC 220-40, ASU 2024-03, effective fiscal years beginning after Dec 15, 2026): Public business entities must disclose tabular breakdowns in footnotes for purchases of inventory, employee compensation, depreciation, intangible amortization, and DD&A embedded in each income statement expense line.",
+          "no": "ASC 220-10",
+          "heading": "Comprehensive Income & Reclassification Adjustments",
+          "text": "【单表或双表列报】ASC 220-10 要求主体在同等显著位置列报净利润与其他综合收益（OCI），可采用「单表法（单一连续综合收益表）」或「双表法（独立利润表紧接独立综合收益表）」，禁止仅在股东权益变动表中列报综合收益。\n【OCI 核心构成】US GAAP 下的 OCI 主要包括：（1）可供出售（AFS）债务证券未实现利得/损失；（2）现金流量套期及境外经营净投资套期有效部分；（3）外币财务报表折算差额；（4）设定受益养老金计划未确认的精算损益与前期服务成本；（5）公允价值选择权下自身信用风险变动（ASC 825-10）。\n【重分类调整】ASC 220-10-45-17B 要求在报表正文或附注中逐项披露从累计其他综合收益（AOCI）重分类转入利润表各行项目的金额及对应利润表科目。",
           "seq": 1
         },
         {
-          "no": "US GAAP vs. IFRS / CAS",
-          "heading": "Key Cross-Framework Differences",
-          "text": "• Structure vs. IFRS 18: IFRS 18 mandates three standardized face-of-P&L categories (Operating, Investing, Financing) plus MPM disclosures; US GAAP (ASU 2024-03) leaves the face of the income statement flexible (SEC Reg S-X drives public company lines) and requires granular expense disaggregation in the footnotes.",
+          "no": "ASC 220-20 & 220-30",
+          "heading": "Unusual or Infrequently Occurring Items & Business Interruption Insurance",
+          "text": "【非正常或偶发项目（ASC 220-20）】ASU 2015-01 取消了「非常项目（Extraordinary Items）」税后单独列报概念。现行规则要求将性质不寻常（Unusual nature）或发生频率偶发（Infrequency of occurrence）的重大交易或事项，作为持续经营损益的组成部分单独列示或附注披露，不得扣除所得税净额列示。\n【营业中断保险（ASC 220-30）】规范主体因自然灾害或意外停产而获赔营业中断保险收益的列报选择与附注披露，要求说明保险赔付的性质、确认金额及计入利润表的具体行项目。",
           "seq": 2
+        },
+        {
+          "no": "ASC 220-40 (ASU 2024-03)",
+          "heading": "Disaggregation of Income Statement Expenses (DISE)",
+          "text": "【DISE 重大新规】FASB 于2024年11月发布 ASU 2024-03（新增 ASC 220-40），要求公众企业（PBEs）自2026年12月15日之后开始的年度报告期（及2027年12月15日之后开始的中期）在附注中对利润表相关费用行项目（如营业成本、研发费用、销售与管理费用）进行定量分解。\n【五项必披露自然性质费用】须在表格中逐项披露包含在各相关费用科目中的：（1）存货采购（Purchases of inventory）；（2）员工薪酬（Employee compensation）；（3）折旧（Depreciation）；（4）无形资产摊销（Intangible asset amortization）；（5）油气/矿产耗竭与类似费用（DD&A），并辅以定性说明剩余费用构成及销售费用（Selling expenses）的定义与总额。",
+          "seq": 3
+        },
+        {
+          "no": "US GAAP vs. IFRS / CAS",
+          "heading": "Cross-Framework Comparison (ASC 220 vs. IFRS 18 / IAS 1 / CAS 30)",
+          "text": "【利润表结构与费用分解】IFRS 18（2027年生效）强制利润表划分为经营、投资、筹资三大类并新增「经营利润」法定小计，同时要求对按功能分类的费用披露五项自然性质费用；US GAAP（ASC 220-40）未在利润表正文强制统一小计结构，而是通过附注表格分解费用，并要求将存货采购纳入分解。\n【OCI 重分类规则差异】US GAAP 下几乎全部 OCI 项目（包括设定受益养老金精算损益的摊销）最终均会重分类计入损益（除公允价值选择权下自身信用风险等极少数项目）；而 IFRS 与 CAS 明确区分「以后会计期间不能重分类进损益的 OCI」（如重新计量设定受益计划变动额、FVOCI 权益工具公允价值变动）与「将重分类进损益的 OCI」。",
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official FASB Codification & Reference Entry",
           "text": "Official Portal (FASB Accounting Standards Codification®): https://asc.fasb.org/\nStatus: in_force (FASB ASC free Basic View available at https://asc.fasb.org/).",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -377,22 +419,28 @@
           "seq": 0
         },
         {
-          "no": "ASC 230-10",
-          "heading": "Cash Flow Classification & Restricted Cash Rules",
-          "text": "• Strict Classification (ASC 230-10-45): Interest paid, interest received, and dividends received are ALWAYS Operating; dividends paid are ALWAYS Financing.\n• Restricted Cash (ASU 2016-18): Beginning and ending cash totals on the Statement of Cash Flows MUST include restricted cash and restricted cash equivalents, with a reconciliation to the balance sheet.\n• Bank Overdrafts: Classified as Financing activities (not negative cash equivalents).",
+          "no": "ASC 230-10-45",
+          "heading": "Three-Category Classification & Direct vs. Indirect Method",
+          "text": "【三类现金流划分】ASC 230 要求将现金、现金等价物及受限现金（Restricted Cash，ASU 2016-18 纳入期初期末总余额调节）的变动划分为经营活动（Operating）、投资活动（Investing）与筹资活动（Financing）。\n【经营活动列报法】FASB 鼓励采用直接法（Direct Method），但若采用直接法仍须在附注提供净利润调节至经营活动现金流量的间接法调节表；因此实务中绝大多数美股上市公司直接采用间接法（Indirect Method）。\n【特殊项目归类（ASU 2016-15）】明确 8 类易争议现金流归类：提前偿债成本归筹资；零息债券本金偿付按利息/本金拆分归经营/筹资；企业合并或有对价在合并日后短期内支付归投资、其余按公允价值以内归筹资/超额归经营；权益法被投资方分红可选择累积盈利法或分配性质法。",
           "seq": 1
         },
         {
-          "no": "US GAAP vs. IFRS / CAS",
-          "heading": "Key Cross-Framework Differences",
-          "text": "• Interest & Dividends: US GAAP fixes interest paid/received and dividends received in Operating; IFRS 18 (effective 2027) classifies interest/dividends paid in Financing and interest/dividends received in Investing (for non-financial entities).\n• Bank Overdrafts: IAS 7.8 allows repayable-on-demand overdrafts to be included in cash & cash equivalents; ASC 230 treats them as Financing.",
+          "no": "ASC 230-10-45 (Interest, Dividends & Leases)",
+          "heading": "Strict Classification Rules for Interest, Dividends, Taxes & Noncash Activities",
+          "text": "【利息与股利的刚性归类】US GAAP 对利息与股利采用严格单一归类，无会计政策选择权：（1）支付的利息（Interest paid）归入经营活动；（2）收到的利息（Interest received）归入经营活动；（3）收到的股利（Dividends received）归入经营活动；（4）向股东支付的股利（Dividends paid）归入筹资活动。\n【所得税与租赁】所得税现金支出一般全部归入经营活动；经营租赁支付额归经营活动，融资租赁本金偿还归筹资活动、利息部分归经营活动。\n【补充披露】间接法下须补充披露当期实际支付的利息与所得税总额；所有重大非现金投资与筹资活动（如发行股票收购资产、债务转股、新增使用权资产）须在表外补充披露。",
           "seq": 2
+        },
+        {
+          "no": "US GAAP vs. IFRS / CAS",
+          "heading": "Cross-Framework Comparison (ASC 230 vs. IAS 7 / IFRS 18 / CAS 31)",
+          "text": "【利息与股利分类核心差异】US GAAP 将已付利息、已收利息及已收股利刚性划入经营活动；IAS 7（IFRS 18 修订前）允许主体选择将已付利息归经营或筹资、已收利息/股利归经营或投资；IFRS 18（2027生效）统一为一般企业将已付利息/股利归筹资、已收利息/股利归投资；我国 CAS 31 则将已付利息与股利归筹资、已收利息/股利归投资。\n【银行透支与受限现金】IAS 7 允许随时偿还的银行透支作为现金及现金等价物负项；ASC 230 将银行透支视为筹资活动负债；同时 ASC 230 要求将受限现金与现金及现金等价物合并列示于现金流量表期初期末余额（并提供与资产负债表桥接表），而 IAS 7 与 CAS 31 将使用受限资金排除在现金及现金等价物之外。",
+          "seq": 3
         },
         {
           "no": "Official Access",
           "heading": "Official FASB Codification & Reference Entry",
           "text": "Official Portal (FASB Accounting Standards Codification®): https://asc.fasb.org/\nStatus: in_force (FASB ASC free Basic View available at https://asc.fasb.org/).",
-          "seq": 3
+          "seq": 4
         }
       ]
     },
@@ -439,22 +487,34 @@
           "seq": 0
         },
         {
-          "no": "ASC 250-10",
-          "heading": "Preferability, Estimates, Big R vs. Little r Restatements",
-          "text": "• Voluntary Accounting Principle Change (ASC 250-10-45-2): Allowed only if management justifies the new principle as 'preferable' (SEC registrants require a preferability letter from the independent auditor); applied retrospectively.\n• Change in Accounting Estimate (ASC 250-10-45-17): Applied prospectively; changes in depreciation/amortization method are accounted for as a change in estimate effected by a change in principle.\n• Error Corrections (ASC 250-10-45-22): Material prior-period errors require 'Big R' restatement (reissuance); immaterial prior errors that would be material if corrected in the current period require 'little r' revision of comparatives (SAB 108 dual rollover/iron-curtain assessment).",
+          "no": "ASC 250-10-45 (Accounting Principle)",
+          "heading": "Change in Accounting Principle & Preferability Assessment",
+          "text": "【变更前提】仅当新准则强制要求，或主体能论证新会计政策「更优（Preferable）」时，方可自愿变更会计政策（SEC 注册人须获取注册会计师出具的 Preferability Letter）。\n【追溯调整法（Retrospective Application）】除新准则另有过渡条款或追溯调整不可行（Impracticable）外，会计政策变更应追溯调整所有列报前期，并将最早列报期初之前的累积影响数调整该期留存收益（或其他权益科目）期初余额。\n【直接影响与间接影响】追溯调整仅包括变更的直接影响（Direct effects，含对应所得税影响）；因利润变动触发的奖金、特许权使用费等非酌情间接影响（Indirect effects）仅在实际发生当期确认。",
           "seq": 1
         },
         {
-          "no": "US GAAP vs. IFRS / CAS",
-          "heading": "Key Cross-Framework Differences",
-          "text": "• Substantially converged with IAS 8, except US GAAP requires an explicit auditor preferability letter for SEC registrants making voluntary policy changes and has formalized 'Big R' vs. 'little r' SEC restatement practice.",
+          "no": "ASC 250-10-45 (Estimate & Reporting Entity)",
+          "heading": "Change in Accounting Estimate vs. Change in Reporting Entity",
+          "text": "【会计估计变更】采用未来适用法（Prospective Application），仅影响变更当期（如坏账率、折旧年限、预计残值变动影响当期及未来期间），不调整前期报表。若会计政策变更与估计变更无法区分（如折旧方法由直线法改为加速折旧法），ASC 250 规定按「受政策变更影响的估计变更」采用未来适用法，但须满足 Preferability 论证。\n【报告主体变更】如首次编制合并财务报表、更换构成合并报表的子公司群体（不含一般企业合并收购）时，须对所有列报前期进行追溯调整，并披露对净利润、综合收益及每股收益的影响。",
           "seq": 2
+        },
+        {
+          "no": "ASC 250-10-45 (Error Corrections)",
+          "heading": "Correction of an Error & Big R vs. Little r Restatements",
+          "text": "【前期差错更正（Restatement）】因计算错误、误用会计准则、忽视报表日已存在事实或舞弊导致的差错，须对前期财务报表进行重述（调整受影响前期各科目及最早列报期初留存收益），并明确标注「Restated」。\n【SAB 99 / SAB 108 实务区分】美股实务依据 SEC SAB 99（定性与定量重要性）及 SAB 108（结合 Iron Curtain 资产负债表法与 Rollover 利润表法的双重评估）区分：（1）重大差错「Big R Restatement」——前期报表不再可依赖（需提交 Form 8-K Item 4.02 公告并重编前期报告）；（2）非重大前期差错但若在当期一次性修正会对当期造成重大扭曲的「Little r Revision」——在后续报告的比较列中直接修正并披露，无需发布不可依赖公告。",
+          "seq": 3
+        },
+        {
+          "no": "US GAAP vs. IFRS / CAS",
+          "heading": "Cross-Framework Comparison (ASC 250 vs. IAS 8 / CAS 28)",
+          "text": "【整体趋同】ASC 250、IAS 8 与 CAS 28 在政策变更追溯调整、估计变更未来适用及差错追溯重述的核心原则上高度一致。\n【关键细节差异】第一，折旧方法变更在 US GAAP 下需论证 Preferability（且 SEC 要求审计师出具 Preferability Letter），IAS 8/CAS 28 将其直接归类为估计变更；第二，US GAAP 独设「报告主体变更」专节并要求追溯调整；第三，对已发布未生效新准则的披露，SEC（SAB Topic 11.M）要求详尽评估影响，与 IAS 8.30 类似但美股监管问询更严格。",
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official FASB Codification & Reference Entry",
           "text": "Official Portal (FASB Accounting Standards Codification®): https://asc.fasb.org/\nStatus: in_force (FASB ASC free Basic View available at https://asc.fasb.org/).",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -501,22 +561,28 @@
           "seq": 0
         },
         {
-          "no": "ASC 260-10",
-          "heading": "Basic/Diluted EPS, Two-Class & If-Converted Methods",
-          "text": "• Treasury Stock Method (ASC 260-10-45-23): Applied to options and warrants; assumed proceeds include unrecognized compensation cost for share-based awards.\n• Convertible Instruments (ASU 2020-06): Eliminates the treasury stock method for convertible debt settled in cash/shares, requiring the 'if-converted' method (with interest add-back and full share dilution unless principal must be settled in cash).\n• Two-Class Method (ASC 260-10-45-60): Mandatory when participating securities (e.g., unvested RSAs with nonforfeitable dividends) exist.",
+          "no": "ASC 260-10-45 (Basic EPS)",
+          "heading": "Basic Earnings Per Share & Two-Class Method for Participating Securities",
+          "text": "【基本每股收益公式】Basic EPS =（归属于普通股股东的持续经营净利润 − 当期宣告或累积优先股股利）÷ 当期发行在外普通股加权平均股数。公开发行主体须在利润表正文列报持续经营与净利润两口径的 Basic 与 Diluted EPS（如存在终止经营，亦须披露终止经营 EPS）。\n【两类股法（Two-Class Method）】当主体发行了参与分配证券（Participating Securities，如享有不可没收股利权的未归属限制性股票、可转换优先股）或多类不同分红权普通股时，ASC 260-10-45-60A 强制要求采用两类股法，将未分配利润按合同分红比例在普通股与参与证券间分摊后再计算 Basic EPS。",
           "seq": 1
         },
         {
-          "no": "US GAAP vs. IFRS / CAS",
-          "heading": "Key Cross-Framework Differences",
-          "text": "• Year-to-date Diluted EPS: ASC 260 averages incremental shares from each interim period, whereas IAS 33 computes YTD diluted EPS independently on a cumulative YTD basis (can yield different results when stock prices fluctuate).",
+          "no": "ASC 260-10-45 (Diluted EPS)",
+          "heading": "Diluted EPS — Treasury Stock, If-Converted & Contingent Shares",
+          "text": "【库存股法（Treasury Stock Method）】适用于股票期权、认股权证及未归属 RSU：假定行权所得现金（含未确认股份支付薪酬费用，ASU 2016-09 已移除超额税收优惠项）按当期普通股平均市价回购股份，仅将净增股数计入分母。\n【假定转换法（If-Converted Method，ASU 2020-06 强化）】适用于可转债与可转换优先股：ASU 2020-06 取消了现金结算工具的库存股法选择，强制统一采用假定转换法（分子加回税后利息或优先股股利，分母加上全部可转换股数）；但对本金必须以现金结算、仅超额价值以股票结算的混合工具，仅将净股份差额计入分母。\n【反稀释排序（Antidilution Sequencing）】以持续经营利润作为控制数（Control Number）；若持续经营亏损，所有潜在普通股均为反稀释，稀释 EPS 等于基本 EPS。盈利时按增量每股收益（Incremental EPS）由低到高逐一纳入测试。",
           "seq": 2
+        },
+        {
+          "no": "US GAAP vs. IFRS / CAS",
+          "heading": "Cross-Framework Comparison (ASC 260 vs. IAS 33 / CAS 34)",
+          "text": "【库存股法回购基数】ASC 260 在计算期权/RSU 假定行权所得时包含尚未确认的未来服务期股份支付费用；IAS 33 亦包含未来服务公允价值，两者实务结果接近，但在多期滚动计算（年度稀释 EPS 在 US GAAP 下一般为各季度净增股数的简单平均，而 IAS 33 按全年整体平均市价计算）上存在差异。\n【可由发行方选择现金或股份结算的合同】ASC 260-10-45-45（经 ASU 2020-06 修订）一律推定以股份结算（Presume share settlement），不得以历史现金结算惯例推翻；IAS 33.58 与 CAS 34 在此类合同下同样偏向谨慎推定，但在混合结算及两类股法细节上 ASC 260 规定远比 IAS 33/CAS 34 详尽。",
+          "seq": 3
         },
         {
           "no": "Official Access",
           "heading": "Official FASB Codification & Reference Entry",
           "text": "Official Portal (FASB Accounting Standards Codification®): https://asc.fasb.org/\nStatus: in_force (FASB ASC free Basic View available at https://asc.fasb.org/).",
-          "seq": 3
+          "seq": 4
         }
       ]
     },
@@ -687,22 +753,28 @@
           "seq": 0
         },
         {
-          "no": "ASC 280-10",
-          "heading": "CODM Approach & ASU 2023-07 Significant Segment Expenses",
-          "text": "• Identification & Aggregation (ASC 280-10-50-1 to 50-12): Operating segments identified via CODM review; quantitative 10% revenue/profit/asset thresholds and 75% consolidated external revenue coverage test.\n• Significant Segment Expenses (ASU 2023-07, effective FY2024+): Must disclose significant segment expense categories regularly provided to the CODM and included in segment profit/loss, plus the title/position of the CODM and single-reportable-segment entity disclosures.\n• Multiple Profit Measures: ASU 2023-07 permits disclosing additional CODM profit measures alongside the measure most consistent with GAAP.",
+          "no": "ASC 280-10-50 (CODM & Aggregation)",
+          "heading": "Management Approach, Operating Segments & Quantitative Thresholds",
+          "text": "【管理层视角与 CODM】ASC 280 要求公众企业基于「首席经营决策者（Chief Operating Decision Maker, CODM）」内部审阅经营成果并配置资源的方式识别经营分部（Operating Segments），满足三条件：从事可产生收入和费用的业务活动、经营成果定期由 CODM 审阅、可获得独立财务信息。\n【合并标准与 10%/75% 门槛】具有相似经济特征（如长期平均毛利率趋同）且在产品性质、生产流程、客户类型、分销渠道及监管环境五方面均相似的经营分部可合并（Aggregation）。符合以下任一 10% 门槛的须单独列报为报告分部：（1）收入占全部分部总收入 ≥10%；（2）利润或亏损绝对值占盈利分部利润总和与亏损分部亏损总和孰高值 ≥10%；（3）资产占全部分部总资产 ≥10%。全部报告分部的外部收入合计须达到合并总收入的 75% 以上。",
           "seq": 1
         },
         {
-          "no": "US GAAP vs. IFRS / CAS",
-          "heading": "Key Cross-Framework Differences",
-          "text": "• Converged with IFRS 8 on the CODM management approach, though ASU 2023-07's mandatory significant segment expense table goes beyond current IFRS 8 requirements; matrix organizations use products/services under ASC 280-10-50-9.",
+          "no": "ASC 280-10-50 (ASU 2023-07)",
+          "heading": "Enhanced Segment Disclosures — Significant Segment Expenses & Single-Segment Entities",
+          "text": "【ASU 2023-07 重大更新（2024年报生效）】FASB 大幅扩容分部披露，核心新增四项硬性要求：\n（1）重大分部费用（Significant Segment Expenses）：按报告分部披露定期提供给 CODM 且包含在分部利润计量中的重大费用类别及金额；\n（2）其他分部项目（Other Segment Items）：披露各分部收入减重大分部费用后与分部利润之间的差额总额及定性构成；\n（3）CODM 身份与多指标披露：披露 CODM 的职务与姓名/头衔，解释其如何运用分部利润指标配置资源；若 CODM 同时使用多项利润指标，允许额外披露（至少一项须最接近 GAAP 口径）；\n（4）单一报告分部主体（Single Reportable Segment Entities）：明确要求仅有一个报告分部的上市公司也须适用 ASC 280 全套披露要求（包括重大费用与 CODM 信息）。",
           "seq": 2
+        },
+        {
+          "no": "US GAAP vs. IFRS / CAS",
+          "heading": "Cross-Framework Comparison (ASC 280 vs. IFRS 8 / CAS 35)",
+          "text": "【整体趋同与新规领先】ASC 280 与 IFRS 8、CAS 35 同源采用管理层视角（CODM），10%/75% 定量门槛与实体层面的产品/地区/单一占比 ≥10% 大客户披露高度一致。\n【核心差异】第一，ASU 2023-07 生效后，US GAAP 强制要求披露「定期向 CODM 报告的重大分部费用」及单一分部主体全套披露，披露颗粒度显著高于现行 IFRS 8（IASB 2024年7月仅通过 IFRIC 议程决定作出原则性阐释）与 CAS 35；第二，在矩阵式组织结构下，ASC 280 要求按产品与服务维度确定分部，而 IFRS 8 允许管理层根据核心原则判断最适维度；第三，IFRS 8 要求在定期向 CODM 报告时披露分部负债，ASC 280 未强制要求披露分部负债。",
+          "seq": 3
         },
         {
           "no": "Official Access",
           "heading": "Official FASB Codification & Reference Entry",
           "text": "Official Portal (FASB Accounting Standards Codification®): https://asc.fasb.org/\nStatus: in_force (FASB ASC free Basic View available at https://asc.fasb.org/).",
-          "seq": 3
+          "seq": 4
         }
       ]
     },
@@ -812,22 +884,28 @@
           "seq": 0
         },
         {
-          "no": "ASC 320-10",
-          "heading": "HTM, Trading & Available-for-Sale (AFS) Debt Classification",
-          "text": "• Held-to-Maturity — HTM (ASC 320-10-25-1): Amortized cost; requires positive intent and ability to hold to maturity (selling HTM triggers strict 'tainting' rules).\n• Trading: Measured at fair value through net income (FVTPL).\n• Available-for-Sale — AFS: Measured at fair value with unrealized gains/losses in OCI (recycled to net income upon sale); credit losses recorded via allowance under ASC 326-30 (capped at fair value floor).",
+          "no": "ASC 320-10-25",
+          "heading": "Three-Bucket Classification of Debt Securities (HTM / Trading / AFS)",
+          "text": "【三分类体系】ASC 320 适用于所有债务证券（Debt Securities，含国债、企业债、MBS/ABS、可赎回优先股等），按持有意图与能力划分为三类：\n（1）持有至到期（Held-to-Maturity, HTM）：主体具有「积极意图且有能力（Positive intent and ability）」持有至到期，按摊余成本计量；若在到期前非因特定豁免情形（如发行方信用显著恶化）出售或重分类，将触发严厉的「污染规则（Tainting Rule）」，导致全部 HTM 组合失去摊余成本计量资格；\n（2）交易性证券（Trading）：以短期出售获利为目的，按公允价值计量且变动计入当期损益（FVTPL）；\n（3）可供出售（Available-for-Sale, AFS）：未划入 HTM 或 Trading 的剩余类别，按公允价值计量，未实现利得/损失计入 OCI（AOCI），出售时重分类转入损益。",
           "seq": 1
         },
         {
-          "no": "US GAAP vs. IFRS / CAS",
-          "heading": "Key Cross-Framework Differences",
-          "text": "• Classification Driver: US GAAP classifies debt securities by management intent (HTM/Trading/AFS) without an SPPI cash-flow test; IFRS 9 classifies financial assets by BOTH Business Model AND SPPI contractual cash flow characteristics.",
+          "no": "ASC 320-10-35 & ASC 326-30",
+          "heading": "Impairment of Debt Securities — AFS Credit Loss Allowance vs. HTM CECL",
+          "text": "【AFS 债务证券减值（ASC 326-30）】ASU 2016-13 废除了旧 OTTI（非暂时性减值）直接冲减成本的做法。当 AFS 证券公允价值低于摊余成本时：（1）若主体意图出售或极可能被迫在成本收回前出售，直接将账面价值减记至公允价值并全额计入损益；（2）否则，评估是否存在信用损失，仅将信用损失部分通过「信用损失备抵（Allowance for Credit Losses）」计入损益（且减值上限不超过公允价值与摊余成本之差），非信用因素变动仍留在 OCI；信用状况好转时允许通过备抵转回损益。\n【HTM 债务证券减值（ASC 326-20）】适用预期信用损失全生命周期模型（CECL），自初始确认起即按整个存续期预期信用损失计提备抵，无需等待信用显著恶化。",
           "seq": 2
+        },
+        {
+          "no": "US GAAP vs. IFRS / CAS",
+          "heading": "Cross-Framework Comparison (ASC 320 vs. IFRS 9 / CAS 22)",
+          "text": "【分类基础差异】ASC 320 以「法律形式（证券）+ 管理层持有意图与能力」划分为 HTM/AFS/Trading，无 SPPI（本金加利息现金流特征）测试；IFRS 9 与 CAS 22 统一适用于所有债务工具（含贷款与债券），以「业务模式 + SPPI 合同现金流特征」双测试划分为 AC、FVOCI 与 FVTPL。\n【减值模型差异】HTM 债券在 US GAAP（ASC 326-20）下首日即计提全生命周期 CECL，而 IFRS 9/CAS 22 仅在信用风险显著增加（阶段二/三）时计提全生命周期 ECL，阶段一仅计提 12 个月 ECL；AFS 债券在 US GAAP 下信用减值受限于公允价值下限且仅在公允价值低于摊余成本时触发，而 IFRS 9/CAS 22 对 FVOCI 债务工具采用与摊余成本一致的三阶段 ECL 模型。",
+          "seq": 3
         },
         {
           "no": "Official Access",
           "heading": "Official FASB Codification & Reference Entry",
           "text": "Official Portal (FASB Accounting Standards Codification®): https://asc.fasb.org/\nStatus: in_force (FASB ASC free Basic View available at https://asc.fasb.org/).",
-          "seq": 3
+          "seq": 4
         }
       ]
     },
@@ -875,22 +953,28 @@
           "seq": 0
         },
         {
-          "no": "ASC 321-10",
-          "heading": "Mandatory FVTPL & Measurement Alternative for Private Equity",
-          "text": "• Default Rule (ASC 321-10-35-1): All equity securities (outside equity method/consolidation) are measured at fair value with changes recognized in NET INCOME — NO FVOCI election exists under US GAAP.\n• Measurement Alternative (ASC 321-10-35-2): For equity securities without a readily determinable fair value, entities may elect cost minus impairment, plus or minus observable price changes in orderly transactions for identical/similar investments of the same issuer.",
+          "no": "ASC 321-10-35",
+          "heading": "Mandatory FVTPL for Equity Securities & Measurement Alternative",
+          "text": "【强制 FVTPL 原则】ASU 2016-01 新增 ASC 321，取消了原 ASC 320 下权益证券的「可供出售（AFS）」分类：除按权益法（ASC 323）或合并（ASC 810）核算的股权投资外，所有具有易于确定公允价值（Readily Determinable Fair Value）的权益证券，均强制按公允价值计量且变动直接计入当期净利润（FVTPL）。\n【无公开报价股权的计量替代法（Measurement Alternative）】对于不具备易于确定公允价值的非上市股权投资（如一级市场 VC/PE 少数股权），ASC 321-10-35-2 允许主体逐项选择「成本减减值，并按同一发行人相同或类似证券在有序交易中的可观察价格变动（Observable Price Changes）向上或向下调整」；若存在减值迹象，须进行定性评估并将账面价值超过公允价值部分计入损益（不得转回）。",
           "seq": 1
         },
         {
-          "no": "US GAAP vs. IFRS / CAS",
-          "heading": "Key Cross-Framework Differences",
-          "text": "• Major Divergence from IFRS 9 / CAS 22: IFRS 9.5.7.5 allows an irrevocable FVOCI election for strategic non-trading equity investments (never recycled to P&L); US GAAP (ASC 321) PROHIBITS FVOCI for equity securities — all fair value swings hit Net Income.",
+          "no": "ASC 321-10-35-3 & NAV Practical Expedient",
+          "heading": "Observable Price Changes, NAV Practical Expedient & Crypto Exclusion",
+          "text": "【可观察价格变动识别】触发计量替代法重估的典型事件包括被投资方新一轮融资（如 A 轮至 B 轮优先股发行），主体须区分不同轮次股权在清算优先权、反稀释条款上的权利差异，对可观察交易价格作出必要调整后计入当期损益。\n【NAV 实务权宜法】符合 ASC 820 投资公司定义的基金份额投资，可采用每份净资产价值（NAV per share）作为公允价值计量基础，不适用计量替代法。\n【披露要求】采用计量替代法的权益证券须披露期末账面总额、当期及累计减值额、当期及累计向上/向下价格调整额，帮助投资者区分经营利润与一级市场估值波动。",
           "seq": 2
+        },
+        {
+          "no": "US GAAP vs. IFRS / CAS",
+          "heading": "Cross-Framework Comparison (ASC 321 vs. IFRS 9 / CAS 22)",
+          "text": "【核心重大差异：FVOCI 选择权】IFRS 9.5.7.5 与 CAS 22 允许主体在初始确认时，将非交易性权益工具不可撤销地指定为「以公允价值计量且其变动计入其他综合收益（FVOCI）」，其公允价值波动不进入利润表（处置时转入留存收益，不进损益）；而 US GAAP（ASC 321）彻底取消了权益证券的 FVOCI 选项，导致持有大量股票组合的美股公司（如伯克希尔·哈撒韦、科技巨头战略投资部）净利润受股市波动剧烈影响。\n【非上市股权计量】IFRS 9/CAS 22 要求全部非上市股权按公允价值计量（仅在极有限情形下以成本作为公允价值最佳估计）；US GAAP 则提供结构化的「计量替代法（成本±可观察价格变动−减值）」，在实务中显著降低了每期估值成本。",
+          "seq": 3
         },
         {
           "no": "Official Access",
           "heading": "Official FASB Codification & Reference Entry",
           "text": "Official Portal (FASB Accounting Standards Codification®): https://asc.fasb.org/\nStatus: in_force (FASB ASC free Basic View available at https://asc.fasb.org/).",
-          "seq": 3
+          "seq": 4
         }
       ]
     },
@@ -946,22 +1030,34 @@
           "seq": 0
         },
         {
-          "no": "ASC 323-10",
-          "heading": "Significant Influence, Equity Method & Impairment",
-          "text": "• Significant Influence Thresholds (ASC 323-10-15): Generally 20%–50% voting stock for corporations; much lower threshold (>3%–5%) for limited partnerships/LLCs maintaining specific ownership accounts.\n• Fair Value Option (ASC 825-10): Any investor may elect FVTPL for an equity method investment at inception (unlike IAS 28, which restricts FVTPL to venture capital/mutual funds).\n• Impairment (ASC 323-10-35-32): Written down to fair value only when a decline in value is 'other than temporary' (OTTI); impairment reversals are PROHIBITED.",
+          "no": "ASC 323-10-15",
+          "heading": "Significant Influence Threshold & Partnerships / LLCs Exception",
+          "text": "【重大影响推定】ASC 323 规定，当投资方对被投资方（公司制实体）具有重大影响（Significant Influence）时，应采用权益法（Equity Method）核算。持有 20%–50% 有表决权股份推定具有重大影响；低于 20% 推定不具重大影响，但若存在董事会席位、参与政策制定、重大关联交易、管理层互派或技术依赖等事实，均可推翻推定。\n【合伙企业与特定 LLC 的低门槛（ASC 323-30）】对于有限合伙企业（Limited Partnerships）及维持独立资本账户的有限责任公司（LLCs），SEC 实务（EITF D-46）将适用权益法的门槛大幅降至 3%–5% 以上（超过「几乎无影响力 More than minor」即须用权益法），这是美股基金与合资架构极易踩坑的特殊规则。",
           "seq": 1
         },
         {
-          "no": "US GAAP vs. IFRS / CAS",
-          "heading": "Key Cross-Framework Differences",
-          "text": "• Uniform Accounting Policies: IAS 28.35 requires aligning the investee's accounting policies to the investor's; ASC 323 does NOT require conforming accounting policies if the investee follows a valid GAAP alternative.\n• Impairment Reversal: Prohibited under ASC 323; permitted under IAS 36.",
+          "no": "ASC 323-10-35",
+          "heading": "Equity Method Mechanics, Basis Differences & OTTI Impairment",
+          "text": "【后续计量与基差摊销】初始按成本计量；后续按持股比例确认被投资方净利润/亏损（计入投资收益），收到现金股利冲减投资账面价值。初始投资成本与享有被投资方可辨认净资产公允价值份额之间的差额，形成「权益法商誉（不摊销，随整体投资测试减值）」及可辨认资产公允价值增值/减值「基差（Basis Differences）」，基差须按对应资产剩余年限在投资收益中逐期摊销。\n【内部交易抵销与超额亏损】顺流（Downstream）与逆流（Upstream）未实现内部损益均按持股比例抵销。确认亏损一般以投资账面价值（含实质构成净投资的优先股与长期垫款）减记至零为限，除非投资方承担担保或追加出资义务。\n【减值测试】权益法投资不适用 ASC 326 CECL，而适用「非暂时性减值（Other-Than-Temporary Impairment, OTTI）」模型：当公允价值低于账面价值且判断为非暂时性时，减记至公允价值计入损益，且后续严禁转回。",
           "seq": 2
+        },
+        {
+          "no": "ASC 323-10-35 & ASC 323-740",
+          "heading": "Accounting Policy Lag, Dilution Gains & Proportional Amortization (Tax Credits)",
+          "text": "【三个月时间滞后允许】若无法及时获取被投资方报表，ASC 323 允许投资方采用不超过 3 个月的一致报告期滞后（Lag），并披露滞后期间重大事项。\n【股权稀释与分步转换】被投资方增发导致持股比例下降但仍具重大影响时，视为部分处置，将份额变动利得/损失计入损益；若丧失重大影响转为 ASC 321 投资，以公允价值重新计量剩余股权并确认损益。\n【比例摊销法（ASC 323-740，ASU 2023-02 扩容）】对于主要通过联邦/州税收抵免（如低收入住房 LIHTC、新能源 ITC/PTC）获取回报的股权投资，满足五条件可选择比例摊销法，将投资成本摊销与税收抵免一并在所得税费用行项目净额列报。",
+          "seq": 3
+        },
+        {
+          "no": "US GAAP vs. IFRS / CAS",
+          "heading": "Cross-Framework Comparison (ASC 323 vs. IAS 28 / IFRS 11 / CAS 2 & CAS 40)",
+          "text": "【核心差异一：会计政策统一性】IAS 28.35 与 CAS 2 强制要求将联营/合营企业会计政策调整至与投资方一致；ASC 323 不强制统一会计政策（只要被投资方采用符合 US GAAP 的合理政策即可）。\n【核心差异二：减值转回与潜在表决权】IAS 28（衔接 IAS 36）允许权益法投资减值在可收回金额回升时转回；ASC 323 与 CAS 2（CAS 8）均禁止转回。此外，IAS 28 评估重大影响时须考虑当前可执行潜在表决权（如期权、可转债），而 ASC 323 仅考虑现有发行在外的表决权股份。\n【核心差异三：合伙企业低门槛】US GAAP 对有限合伙/特定 LLC 的 3%–5% 权益法低门槛在 IFRS 与 CAS 中均不存在。",
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official FASB Codification & Reference Entry",
           "text": "Official Portal (FASB Accounting Standards Codification®): https://asc.fasb.org/\nStatus: in_force (FASB ASC free Basic View available at https://asc.fasb.org/).",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
@@ -2525,22 +2621,34 @@
           "seq": 0
         },
         {
-          "no": "ASC 820-10",
-          "heading": "Exit Price, 3-Level Hierarchy & NAV Practical Expedient",
-          "text": "• Definition (ASC 820-10-35-2): Exit price in the principal (or most advantageous) market; nonperformance risk incorporated for liabilities.\n• Fair Value Hierarchy (ASC 820-10-35-37): Level 1 (quoted prices in active markets), Level 2 (observable inputs), Level 3 (unobservable inputs — requires quantitative range/weighted-average disclosures and rollforward).\n• NAV Practical Expedient (ASC 820-10-35-59): Permits measuring qualifying investment fund interests at Net Asset Value (NAV) without leveling them in the hierarchy.\n• Contractual Sale Restrictions (ASU 2022-03): Entity-specific contractual restrictions on selling an equity security are NOT considered in measuring its fair value.",
+          "no": "ASC 820-10-35 (Core Framework)",
+          "heading": "Exit Price Definition, Principal Market & Highest and Best Use",
+          "text": "【脱手价格定义】ASC 820 将公允价值定义为：在计量日市场参与者之间的有序交易（Orderly Transaction）中，出售一项资产所能收到或转移一项负债所需支付的价格（Exit Price），强调以市场参与者视角而非主体特定意图计量。\n【主要市场与最有利市场】公允价值计量假定交易发生于主要市场（Principal Market，即交易量与活跃度最大的市场）；仅在不存在主要市场时，才采用最有利市场（Most Advantageous Market，扣除交易费用与运输费用后净值最优）。注意：交易费用（Transaction Costs）用于识别最有利市场，但不纳入公允价值本身；运输费用（Transport Costs）在位置为资产特征时须调整。\n【非金融资产最佳用途】非金融资产（如不动产、设备、无形资产）须按市场参与者可实现价值最大化的「最佳用途（Highest and Best Use）」估值，同时满足物理可能、法律允许、财务可行三条件。",
           "seq": 1
         },
         {
-          "no": "US GAAP vs. IFRS / CAS",
-          "heading": "Key Cross-Framework Differences",
-          "text": "• Substantially converged with IFRS 13, except US GAAP includes the explicit NAV practical expedient (ASC 820-10-35-59) and allows Day-1 gains/losses when fair value is supported by observable/unobservable exit-price evidence (IFRS 9.B5.1.2A strictly defers Day-1 gains unless based solely on observable market data).",
+          "no": "ASC 820-10-35 (Valuation & Hierarchy)",
+          "heading": "Three Valuation Techniques & Fair Value Hierarchy (Levels 1, 2, 3)",
+          "text": "【三大估值技术】市场法（Market Approach，利用可比交易价格或估值倍数）、收益法（Income Approach，如现金流折现 DCF、期权定价模型）与成本法（Cost Approach，现行重置成本），要求最大化使用相关可观察输入值、最小化使用不可观察输入值。\n【三层公允价值层级】按对整体计量具有重大影响的最低层级输入值确定：\n• 第一层级（Level 1）：计量日活跃市场中相同资产或负债未经调整的公开报价（严禁施加大宗交易折价 Blockage Factor）；\n• 第二层级（Level 2）：除 Level 1 报价外直接或间接可观察的输入值（如类似资产活跃市场报价、可观察收益率曲线、隐含波动率、信用利差）；\n• 第三层级（Level 3）：不可观察输入值（如内部现金流预测、流动性折价 DLOM、非公开交易倍数）。",
           "seq": 2
+        },
+        {
+          "no": "ASC 820-10-35 & 50",
+          "heading": "Portfolio Exception, NAV Practical Expedient & ASU 2022-03",
+          "text": "【金融资产/负债组合例外（Portfolio Exception）】对于按市场风险或对手方信用风险净敞口管理的金融资产与负债组合，满足条件可按净敞口（而非逐笔）计量公允价值。\n【NAV 实务权宜法】符合投资公司定义的私募/对冲基金投资可按每份 NAV 计量，且按 ASU 2015-07 不再归入三层层级表（单独列示调节）。\n【合同限售股新规（ASU 2022-03）】明确规定合同约定的出售限制（Contractual Sale Restriction，如 IPO 锁定期协议）属于持有方特征而非权益证券本身特征，计量公允价值时不得计提限售折价（仅证券本身法律/监管不可转让特征除外）。\n【Level 3 详尽披露】ASC 820-10-50 要求披露持续性 Level 3 资产/负债期初期末调节表（Rollforward）、转入/转出明细、不可观察输入值的定量区间与加权平均值及敏感性定性说明。",
+          "seq": 3
+        },
+        {
+          "no": "US GAAP vs. IFRS / CAS",
+          "heading": "Cross-Framework Comparison (ASC 820 vs. IFRS 13 / CAS 39)",
+          "text": "【高度趋同】ASC 820 与 IFRS 13 为 FASB/IASB 联合趋同成果，我国 CAS 39 亦与 IFRS 13 实质等效，三者在脱手价格定义、主要市场、最佳用途及三层层级结构上基本一致。\n【关键实务差异】第一，首日利得/损失（Day 1 Gain/Loss）：ASC 820 在估值完全基于可观察或不可观察模型得出且有充分证据时允许确认首日损益（门槛略宽于 IFRS 9/13），而 IFRS 13/IFRS 9 严格限制仅当公允价值基于活跃市场报价或全部采用可观察数据的估值技术时方可确认首日损益；第二，NAV 实务权宜法与 ASU 2022-03 合同限售股禁止折价规则为 US GAAP 特有明文规定；第三，IFRS 13 要求对 Level 3 金融工具披露定量敏感性分析，ASC 820 仅要求定性描述敏感性方向。",
+          "seq": 4
         },
         {
           "no": "Official Access",
           "heading": "Official FASB Codification & Reference Entry",
           "text": "Official Portal (FASB Accounting Standards Codification®): https://asc.fasb.org/\nStatus: in_force (FASB ASC free Basic View available at https://asc.fasb.org/).",
-          "seq": 3
+          "seq": 5
         }
       ]
     },
