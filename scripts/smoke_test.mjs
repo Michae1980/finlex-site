@@ -32,6 +32,8 @@ assert.ok(!/<style[\s>]/.test(html), "index.html 不应包含内联 <style>");
 assert.ok(!html.includes("__SHELL_VER__"), "index.html 存在未替换的 __SHELL_VER__");
 assert.ok(!sw.includes("__SHELL_VER__"), "sw.js 存在未替换的 __SHELL_VER__");
 assert.ok(sw.includes("./assets/app.css?v="), "sw.js 未预缓存带版本号的 assets/app.css");
+assert.ok(sw.includes("./assets/compare.js?v="), "sw.js 未预缓存带版本号的 assets/compare.js");
+assert.ok(html.includes('id="compareModeBtn"') && html.includes('id="compareScroll"'), "index.html 缺少三体系差异对照台入口与容器");
 assert.ok(html.includes('id="siteNavDock"'), "index.html 缺少 #siteNavDock");
 assert.ok(html.includes('id="readerStickyBar"'), "index.html 缺少 #readerStickyBar");
 assert.ok(html.includes('id="ico-pin"'), "index.html 缺少单色 SVG Sprite (#ico-pin)");
@@ -169,11 +171,44 @@ for (const q of probeQueries) {
   probeStats[q] = hits.length;
 }
 
+// 5. 验证 P1 三体系差异对照台、配套解读层与 Markdown / UTF-8 BOM CSV 导出
+let comparePayload = null;
+let supplementsPayload = null;
+sandbox.window.__finlexCompareDataLoaded = (p) => { comparePayload = p; };
+sandbox.window.__finlexSupplementsLoaded = (p) => { supplementsPayload = p; };
+vm.runInContext(readUtf8("data/standards_compare.js"), sandbox);
+vm.runInContext(readUtf8("data/supplements.js"), sandbox);
+vm.runInContext(readUtf8("assets/compare.js"), sandbox);
+
+assert.ok(comparePayload && comparePayload.topics.length >= 8, "standards_compare.js 专题数不足 8");
+assert.ok(supplementsPayload && supplementsPayload.items.length >= 40, "supplements.js 配套解读条目偏少");
+assert.ok(sandbox.window.FinlexCompareWorkbench, "FinlexCompareWorkbench 未正确导出");
+
+const docByIdObj = Object.fromEntries(docs.map((d) => [d.id, d]));
+const supByDoc = {};
+for (const item of supplementsPayload.items) {
+  for (const did of item.bound_doc_ids) {
+    if (!supByDoc[did]) supByDoc[did] = [];
+    supByDoc[did].push(item);
+  }
+}
+const mdSample = sandbox.window.FinlexCompareWorkbench.buildMarkdownMemo(comparePayload.topics[0], docByIdObj, supByDoc);
+assert.ok(mdSample.includes(comparePayload.topics[0].title) && mdSample.includes("规范依据索引"), "Markdown 对比备忘录内容不完整");
+const csvSample = sandbox.window.FinlexCompareWorkbench.buildCsvTable(comparePayload.topics, false);
+assert.ok(csvSample.startsWith("\uFEFF"), "导出的 CSV 缺少 UTF-8 BOM");
+const csvRows = csvSample.trim().split(/\r?\n/);
+const totalDims = comparePayload.topics.reduce((acc, t) => acc + t.dimensions.length, 0);
+assert.equal(csvRows.length, totalDims + 1, "CSV 行数与差异维度总数不匹配");
+
 console.log(JSON.stringify({
   status: "PASS",
   documents: docs.length,
   doc_links: links.length,
   attached_pairs_edges: attachedPairsEdges,
   idx_buckets_loaded: Object.keys(idxBuckets).length,
+  compare_topics: comparePayload.topics.length,
+  compare_dimensions: totalDims,
+  supplements_items: supplementsPayload.items.length,
+  csv_has_utf8_bom: true,
   probe_hits: probeStats,
 }, null, 2));

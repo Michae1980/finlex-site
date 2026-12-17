@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FinLex Three-Framework Standards Comparison Contract (v1)",
+  "description": "Schema for data/standards_compare.json: CAS vs IFRS vs US GAAP / Intl Tax structured comparison matrix with verbatim quote verification.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "updated_at", "topics"],
+  "properties": {
+    "schema_version": { "const": "standards-compare.v1" },
+    "updated_at": { "type": "string", "minLength": 8 },
+    "topics": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["topic_id", "title", "domain", "badge", "summary", "core_docs", "dimensions"],
+        "properties": {
+          "topic_id": { "type": "string", "minLength": 2 },
+          "title": { "type": "string", "minLength": 2 },
+          "domain": { "enum": ["accounting", "audit", "tax", "general"] },
+          "badge": { "type": "string", "minLength": 2 },
+          "summary": { "type": "string", "minLength": 10 },
+          "core_docs": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["CN", "INTL", "US"],
+            "properties": {
+              "CN": { "type": "integer", "minimum": 1 },
+              "INTL": { "type": "integer", "minimum": 1 },
+              "US": { "type": "integer", "minimum": 1 }
+            }
+          },
+          "dimensions": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "dim_id",
+                "dimension",
+                "aspect",
+                "divergence_level",
+                "practical_impact",
+                "cn_ref",
+                "intl_ref",
+                "us_ref"
+              ],
+              "properties": {
+                "dim_id": { "type": "string", "minLength": 2 },
+                "dimension": { "enum": ["确认", "计量", "列报", "披露", "过渡期", "税制规则"] },
+                "aspect": { "type": "string", "minLength": 2 },
+                "divergence_level": { "enum": ["实质差异", "表述差异", "趋同"] },
+                "practical_impact": { "type": "string", "minLength": 10 },
+                "cn_ref": { "$ref": "#/$defs/ref_item" },
+                "intl_ref": { "$ref": "#/$defs/ref_item" },
+                "us_ref": { "$ref": "#/$defs/ref_item" }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "ref_item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["doc_id", "article_seq", "label", "summary", "quote"],
+      "properties": {
+        "doc_id": { "type": "integer", "minimum": 1 },
+        "article_seq": { "type": "integer", "minimum": 0 },
+        "label": { "type": "string", "minLength": 2 },
+        "summary": { "type": "string", "minLength": 5 },
+        "quote": { "type": "string", "minLength": 6 }
+      }
+    }
+  }
+}

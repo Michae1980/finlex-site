@@ -145,6 +145,7 @@
               <button class="mode-switch-btn active" id="listModeBtn">📋 卡片列表</button>
               <button class="mode-switch-btn" id="tableModeBtn">📑 台账表格</button>
               <button class="mode-switch-btn" id="graphModeBtn">🕸 聚焦图谱</button>
+              <button class="mode-switch-btn" id="compareModeBtn">⚖ 差异对照</button>
             </div>
             <span class="view-badge" id="viewBadge">按问题域权威序排列</span>
             <button class="toggle-btn" id="focusOnlyBtn" style="display:none">🌐 回到全局泳道</button>
@@ -206,6 +207,8 @@
             </table>
           </div>
         </div>
+
+        <div class="compare-scroll" id="compareScroll"></div>
 
         <div class="graph-scroll" id="graphScroll">
           <div class="graph-zoom-wrap" id="zoomWrap">
@@ -677,6 +680,135 @@
         }
       };
       document.body.appendChild(s);
+    }
+
+    // P1: 懒加载三体系准则差异对照库（standards_compare.js）、配套解读层（supplements.js）与对照台模块（assets/compare.js）
+    let compareDataCache = null;
+    let compareDataLoading = false;
+    let compareScriptLoading = false;
+    let supplementsDataCache = null;
+    let supplementsLoading = false;
+    let supplementsByDocId = {};
+    const compareWaiters = [];
+    const supplementsWaiters = [];
+
+    window.__finlexCompareDataLoaded = function(payload) {
+      compareDataLoading = false;
+      compareDataCache = payload;
+      while (compareWaiters.length) {
+        const fn = compareWaiters.shift();
+        try { fn(); } catch (_) {}
+      }
+    };
+
+    window.__finlexSupplementsLoaded = function(payload) {
+      supplementsLoading = false;
+      supplementsDataCache = payload;
+      const map = {};
+      ((payload && payload.items) || []).forEach(item => {
+        (item.bound_doc_ids || []).forEach(did => {
+          if (!map[did]) map[did] = [];
+          map[did].push(item);
+        });
+      });
+      supplementsByDocId = map;
+      while (supplementsWaiters.length) {
+        const fn = supplementsWaiters.shift();
+        try { fn(); } catch (_) {}
+      }
+      if (state && state.activeTab === "detail" && state.selectedDocId && map[state.selectedDocId]) {
+        const stripEl = document.getElementById("docSupplementsSlot");
+        if (stripEl) stripEl.innerHTML = renderSupplementsStrip(state.selectedDocId);
+      }
+    };
+
+    function ensureSupplementsLoaded(cb) {
+      if (supplementsDataCache) { if (cb) cb(); return; }
+      if (cb) supplementsWaiters.push(cb);
+      if (supplementsLoading) return;
+      const f = DATA.meta && DATA.meta.supplements_file;
+      if (!f) { supplementsDataCache = { items: [] }; return; }
+      supplementsLoading = true;
+      const s = document.createElement("script");
+      const v = DATA.meta && DATA.meta.supplements_v ? `?v=${DATA.meta.supplements_v}` : "";
+      s.src = `./data/${f}${v}`;
+      s.onerror = () => { supplementsLoading = false; };
+      document.body.appendChild(s);
+    }
+
+    function ensureCompareWorkbenchLoaded(cb) {
+      const checkReady = () => {
+        if (compareDataCache && window.FinlexCompareWorkbench && supplementsDataCache) {
+          if (cb) cb();
+        }
+      };
+      ensureSupplementsLoaded(checkReady);
+      if (!compareDataCache) {
+        compareWaiters.push(checkReady);
+        if (!compareDataLoading) {
+          const cf = DATA.meta && DATA.meta.compare_file;
+          if (cf) {
+            compareDataLoading = true;
+            const s = document.createElement("script");
+            const v = DATA.meta && DATA.meta.compare_v ? `?v=${DATA.meta.compare_v}` : "";
+            s.src = `./data/${cf}${v}`;
+            s.onerror = () => { compareDataLoading = false; };
+            document.body.appendChild(s);
+          }
+        }
+      }
+      if (!window.FinlexCompareWorkbench && !compareScriptLoading) {
+        compareScriptLoading = true;
+        const s2 = document.createElement("script");
+        s2.src = `./assets/compare.js?v=__SHELL_VER__`;
+        s2.onload = () => { compareScriptLoading = false; checkReady(); };
+        s2.onerror = () => { compareScriptLoading = false; };
+        document.body.appendChild(s2);
+      } else {
+        checkReady();
+      }
+    }
+
+    function renderSupplementsStrip(docId) {
+      const items = supplementsByDocId[docId] || [];
+      if (!items.length) return "";
+      const kindMap = { esma_case: "ESMA 案例", mof_qa: "财政部问答", audit_qa: "审计问答", big4_guide: "四大实务指南", ifric_agenda: "IFRIC 议程决议" };
+      const pills = items.slice(0, 8).map(item => {
+        const lbl = kindMap[item.kind] || item.kind;
+        const shortT = item.title.length > 28 ? item.title.slice(0, 28) + "…" : item.title;
+        return `<button type="button" class="sup-pill" onclick="jumpToDoc(${item.source_doc_id})" title="${escapeHTML(item.title)}"><span>${escapeHTML(lbl)}</span>· ${escapeHTML(shortT)}</button>`;
+      }).join("");
+      return `<div class="supplements-strip"><div class="supplements-strip-head">配套实务解读与执法案例（${items.length}）</div><div class="supplements-pills">${pills}</div></div>`;
+    }
+
+    function renderCompareView() {
+      const container = document.getElementById("compareScroll");
+      if (!container) return;
+      if (!compareDataCache || !window.FinlexCompareWorkbench) {
+        container.innerHTML = `<div class="empty-state" style="min-height:240px;">正在懒加载三体系差异对照台与配套解读层...</div>`;
+        ensureCompareWorkbenchLoaded(() => {
+          if (state.viewMode === "compare") renderCompareView();
+        });
+        return;
+      }
+      const topics = compareDataCache.topics || [];
+      if (topics.length) window.FinlexCompareWorkbench.ensureDefaultExpanded(topics[0]);
+      window.FinlexCompareWorkbench.render(container, {
+        compareData: compareDataCache,
+        docById,
+        supplementsByDocId,
+        jumpToDoc: (did) => {
+          state.viewMode = "list";
+          jumpToDoc(did);
+        },
+        jumpToDocArticle: (did, seq) => {
+          state.viewMode = "list";
+          jumpToDocArticle(did, seq);
+        },
+        onTopicChange: () => {
+          if (typeof syncStateToURL === "function") syncStateToURL();
+        }
+      });
     }
 
     const officialArticlesBackup = {};
@@ -1892,6 +2024,8 @@
       document.getElementById("listModeBtn").classList.toggle("active", state.viewMode === "list");
       document.getElementById("tableModeBtn").classList.toggle("active", state.viewMode === "table");
       document.getElementById("graphModeBtn").classList.toggle("active", isGraph);
+      const cmpBtnEl = document.getElementById("compareModeBtn");
+      if (cmpBtnEl) cmpBtnEl.classList.toggle("active", state.viewMode === "compare");
 
       const sortSel = document.getElementById("sortSelect");
       if (sortSel) {
@@ -1945,6 +2079,9 @@
         document.getElementById("viewBadge").textContent = `台账：高密度 ${matched.length} 行`;
         document.getElementById("layoutHint").textContent = "点击任意行在右侧展开原文条文与五组关联网络";
         renderTableView(matched);
+      } else if (state.viewMode === "compare") {
+        document.getElementById("viewBadge").textContent = `三体系差异对照台（8 大专题）`;
+        renderCompareView();
       } else {
         computeGraphLayout(graphPool, coreIds);
         if (autoFit) fitViewToCanvas();
@@ -2577,6 +2714,7 @@
             ${d.summary ? `<div style="margin-top:9px; padding-top:8px; border-top:1px dashed var(--border); font-size:12.5px; color:var(--ink-secondary);"><strong>摘要：</strong>${escapeHTML(d.summary)}</div>` : ""}
           </div>
           ${overviewStripHTML}
+          <div id="docSupplementsSlot">${renderSupplementsStrip(d.id)}</div>
 
           <div class="reader-sticky-bar" id="readerStickyBar">
             <div class="section-label">
@@ -2605,6 +2743,7 @@
         `;
 
         syncReaderStickyHeight();
+        if (!supplementsDataCache) ensureSupplementsLoaded();
         document.getElementById("inDocSearchInput").oninput = (e) => {
           state.inDocQuery = e.target.value;
           state.articleRenderLimit = 80;
@@ -3726,6 +3865,7 @@
     document.getElementById("listModeBtn").onclick = () => { state.viewMode = "list"; state.readerExpanded = false; applySplitRatio(); updateView(false); const ls = document.getElementById("listScroll"); if (ls) ls.scrollTop = 0; };
     document.getElementById("tableModeBtn").onclick = () => { state.viewMode = "table"; state.readerExpanded = false; applySplitRatio(); updateView(false); const ts = document.getElementById("tableScroll"); if (ts) ts.scrollTop = 0; };
     document.getElementById("graphModeBtn").onclick = () => { state.viewMode = "graph"; state.readerExpanded = false; applySplitRatio(); updateView(true); };
+    document.getElementById("compareModeBtn").onclick = () => { state.viewMode = "compare"; state.readerExpanded = false; applySplitRatio(); updateView(false); };
     document.getElementById("focusOnlyBtn").onclick = () => { state.focusOnly = !state.focusOnly; updateView(true); };
     document.getElementById("connectedOnlyBtn").onclick = () => { state.connectedOnly = !state.connectedOnly; updateView(true); };
     document.getElementById("layoutModeSelect").onchange = (e) => { state.layoutMode = e.target.value; state.focusOnly = false; updateView(true); };

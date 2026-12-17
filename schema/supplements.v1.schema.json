@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FinLex Supplements & Practical Guidance Contract (v1)",
+  "description": "Schema for data/supplements.json unifying ESMA enforcement cases, MOF Q&A, and Big4/SEC practical guides with 100% doc_id binding.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "updated_at", "items"],
+  "properties": {
+    "schema_version": { "const": "supplements.v1" },
+    "updated_at": { "type": "string", "minLength": 8 },
+    "items": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "source_doc_id",
+          "kind",
+          "framework",
+          "domain",
+          "title",
+          "issuer",
+          "summary",
+          "bound_doc_ids"
+        ],
+        "properties": {
+          "id": { "type": "string", "minLength": 2 },
+          "source_doc_id": { "type": "integer", "minimum": 1 },
+          "kind": { "enum": ["esma_case", "mof_qa", "audit_qa", "big4_guide", "ifric_agenda"] },
+          "framework": { "enum": ["CN", "INTL", "US"] },
+          "domain": { "enum": ["accounting", "audit", "tax", "general"] },
+          "title": { "type": "string", "minLength": 2 },
+          "issuer": { "type": "string", "minLength": 1 },
+          "summary": { "type": "string" },
+          "bound_doc_ids": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "integer", "minimum": 1 }
+          }
+        }
+      }
+    }
+  }
+}

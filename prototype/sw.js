@@ -1,8 +1,9 @@
-const CACHE_NAME = "finlex-pwa-7e7fd812";
+const CACHE_NAME = "finlex-pwa-480aa47f";
 const PRECACHE_URLS = [
   "./",
   "./index.html",
-  "./assets/app.css?v=7e7fd812",
+  "./assets/app.css?v=480aa47f",
+  "./assets/compare.js?v=480aa47f",
   "./manifest.webmanifest",
   "./icon.svg",
   "./data/index.js"

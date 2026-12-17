@@ -26,6 +26,7 @@ PWA_SRC_DIR = PROTOTYPE_DIR / "pwa"
 SITE_DIR = PROJECT_ROOT / "site"
 TEMPLATE_PATH = PROTOTYPE_DIR / "template.html"
 APP_CSS_PATH = PROTOTYPE_DIR / "app.css"
+COMPARE_JS_PATH = PROTOTYPE_DIR / "compare.js"
 
 
 def _png_chunk(tag: bytes, data: bytes) -> bytes:
@@ -107,17 +108,21 @@ def main() -> int:
     ensure_pwa_icons()
     html_raw = TEMPLATE_PATH.read_text(encoding="utf-8")
     css_raw = APP_CSS_PATH.read_text(encoding="utf-8") if APP_CSS_PATH.exists() else ""
-    shell_ver = hashlib.sha1((html_raw + "\n" + css_raw).encode("utf-8")).hexdigest()[:8]
+    cmp_raw = COMPARE_JS_PATH.read_text(encoding="utf-8") if COMPARE_JS_PATH.exists() else ""
+    shell_ver = hashlib.sha1((html_raw + "\n" + css_raw + "\n" + cmp_raw).encode("utf-8")).hexdigest()[:8]
     html_text = html_raw.replace("__SHELL_VER__", shell_ver)
 
     pwa_files = ["manifest.webmanifest", "sw.js", "icon.svg", "icon-192.png", "icon-512.png"]
 
     def sync_shell_and_pwa(target_dir: Path) -> None:
         (target_dir / "index.html").write_text(html_text, encoding="utf-8")
-        if css_raw:
+        if css_raw or cmp_raw:
             assets_dir = target_dir / "assets"
             assets_dir.mkdir(parents=True, exist_ok=True)
-            (assets_dir / "app.css").write_text(css_raw, encoding="utf-8")
+            if css_raw:
+                (assets_dir / "app.css").write_text(css_raw, encoding="utf-8")
+            if cmp_raw:
+                (assets_dir / "compare.js").write_text(cmp_raw, encoding="utf-8")
         for fname in pwa_files:
             src = PWA_SRC_DIR / fname
             if not src.exists():

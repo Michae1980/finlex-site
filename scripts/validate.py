@@ -36,8 +36,11 @@ REQUIRED_FILES = [
     "icon-192.png",
     "icon-512.png",
     "assets/app.css",
+    "assets/compare.js",
     "data/index.js",
     "data/link_pairs.js",
+    "data/standards_compare.js",
+    "data/supplements.js",
 ]
 
 MAX_INDEX_HTML_KB = 400.0
@@ -48,6 +51,10 @@ PUA_RE = re.compile(r"[\ue000-\uf8ff\U00100000-\U0010ffff]")
 INTL_DATA_DIR = PROJECT_ROOT / "intl_data"
 INTL_SCHEMA_PATH = PROJECT_ROOT / "schema" / "intl-data.v1.schema.json"
 CN_SCHEMA_PATH = PROJECT_ROOT / "schema" / "cn-finlex.v1.schema.json"
+COMPARE_SCHEMA_PATH = PROJECT_ROOT / "schema" / "standards-compare.v1.schema.json"
+SUPPLEMENTS_SCHEMA_PATH = PROJECT_ROOT / "schema" / "supplements.v1.schema.json"
+COMPARE_DATA_PATH = PROJECT_ROOT / "data" / "standards_compare.json"
+SUPPLEMENTS_DATA_PATH = PROJECT_ROOT / "data" / "supplements.json"
 
 VALID_INTL_FRAMEWORKS = {"INTL", "US"}
 VALID_DOMAINS = {"accounting", "audit", "tax", "general"}
@@ -283,11 +290,12 @@ def check_node_syntax(errors: list[str]) -> bool:
         errors.append("未找到 node 可执行文件，无法完成 JS 语法门禁校验")
         return False
 
-    # 校验 sw.js
-    res_sw = subprocess.run([node_bin, "--check", str(SITE_DIR / "sw.js")], capture_output=True, text=True)
-    if res_sw.returncode != 0:
-        errors.append(f"sw.js 语法错误：{res_sw.stderr.strip()[:200]}")
-        return False
+    # 校验 sw.js 与 assets/compare.js
+    for js_rel in ("sw.js", "assets/compare.js"):
+        res_js = subprocess.run([node_bin, "--check", str(SITE_DIR / js_rel)], capture_output=True, text=True)
+        if res_js.returncode != 0:
+            errors.append(f"{js_rel} 语法错误：{res_js.stderr.strip()[:200]}")
+            return False
 
     # 提取并校验 index.html 中全部无 src 的内联 <script> 块
     html = (SITE_DIR / "index.html").read_text(encoding="utf-8")
@@ -307,6 +315,116 @@ def check_node_syntax(errors: list[str]) -> bool:
         finally:
             tmp_path.unlink(missing_ok=True)
     return True
+
+
+
+
+def validate_p1_compare_and_supplements(
+    doc_ids: set[int],
+    articles_by_doc_seq: dict[int, dict[int, dict]],
+    errors: list[str],
+) -> dict[str, object]:
+    """校验 P1 三体系差异对照库（100% 原文子串核验）与配套解读层（100% doc_id 绑定核验）。"""
+    stats: dict[str, object] = {
+        "compare_topics": 0,
+        "compare_dimensions": 0,
+        "compare_quotes_verified": 0,
+        "supplements_items": 0,
+        "supplements_bound_rate": 0.0,
+    }
+    for sp in (COMPARE_SCHEMA_PATH, SUPPLEMENTS_SCHEMA_PATH):
+        if not sp.exists():
+            errors.append(f"缺少 P1 Schema 文件：{sp.relative_to(PROJECT_ROOT)}")
+        else:
+            try:
+                json.loads(sp.read_text(encoding="utf-8"))
+            except Exception as exc:
+                errors.append(f"{sp.relative_to(PROJECT_ROOT)} JSON 解析失败：{exc}")
+
+    # 1. 差异对照库校验与 100% 原文子串核验
+    if not COMPARE_DATA_PATH.exists():
+        errors.append("缺少 data/standards_compare.json")
+    else:
+        cmp_obj = json.loads(COMPARE_DATA_PATH.read_text(encoding="utf-8"))
+        topics = cmp_obj.get("topics") or []
+        stats["compare_topics"] = len(topics)
+        dim_cnt = 0
+        quote_ok = 0
+        valid_levels = {"实质差异", "表述差异", "趋同"}
+        for t in topics:
+            tid = t.get("topic_id", "<unknown>")
+            for fw_k in ("CN", "INTL", "US"):
+                cdid = (t.get("core_docs") or {}).get(fw_k)
+                if cdid not in doc_ids:
+                    errors.append(f"standards_compare[{tid}] core_docs.{fw_k}={cdid} 不存在")
+            for dim in t.get("dimensions") or []:
+                dim_cnt += 1
+                did_lbl = dim.get("dim_id", "<dim>")
+                if dim.get("divergence_level") not in valid_levels:
+                    errors.append(f"standards_compare[{tid}.{did_lbl}] divergence_level 非法：{dim.get('divergence_level')}")
+                for rk in ("cn_ref", "intl_ref", "us_ref"):
+                    r = dim.get(rk) or {}
+                    rdid = r.get("doc_id")
+                    rseq = r.get("article_seq")
+                    quote = (r.get("quote") or "").strip()
+                    if rdid not in doc_ids:
+                        errors.append(f"standards_compare[{tid}.{did_lbl}.{rk}] doc_id={rdid} 不存在")
+                        continue
+                    art = (articles_by_doc_seq.get(rdid) or {}).get(rseq)
+                    if not art:
+                        errors.append(f"standards_compare[{tid}.{did_lbl}.{rk}] doc_id={rdid} 缺少 seq={rseq}")
+                        continue
+                    hay = f"{art.get('heading') or ''} {art.get('text') or ''}"
+                    if not quote or quote not in hay:
+                        errors.append(f"standards_compare[{tid}.{did_lbl}.{rk}] 引文非原文真实子串：{quote[:40]}")
+                    else:
+                        quote_ok += 1
+        stats["compare_dimensions"] = dim_cnt
+        stats["compare_quotes_verified"] = quote_ok
+
+    # 校验编译后的 site/data/standards_compare.js
+    try:
+        parse_js_json(
+            SITE_DIR / "data" / "standards_compare.js",
+            "window.__finlexCompareDataLoaded&&window.__finlexCompareDataLoaded(",
+            ");",
+        )
+    except Exception as exc:
+        errors.append(f"site/data/standards_compare.js 解析失败：{exc}")
+
+    # 2. 配套解读层校验与 100% 绑定率核验
+    if not SUPPLEMENTS_DATA_PATH.exists():
+        errors.append("缺少 data/supplements.json")
+    else:
+        sup_obj = json.loads(SUPPLEMENTS_DATA_PATH.read_text(encoding="utf-8"))
+        items = sup_obj.get("items") or []
+        stats["supplements_items"] = len(items)
+        bound_ok = 0
+        for item in items:
+            sid = item.get("id", "<sup?>")
+            src_did = item.get("source_doc_id")
+            if src_did not in doc_ids:
+                errors.append(f"supplements[{sid}] source_doc_id={src_did} 不存在")
+            bids = item.get("bound_doc_ids") or []
+            if not bids:
+                errors.append(f"supplements[{sid}] bound_doc_ids 为空")
+            elif all(b in doc_ids for b in bids):
+                bound_ok += 1
+            else:
+                bad = [b for b in bids if b not in doc_ids]
+                errors.append(f"supplements[{sid}] 存在无效 bound_doc_ids：{bad}")
+        stats["supplements_bound_rate"] = round(bound_ok * 100.0 / len(items), 1) if items else 0.0
+
+    try:
+        parse_js_json(
+            SITE_DIR / "data" / "supplements.js",
+            "window.__finlexSupplementsLoaded&&window.__finlexSupplementsLoaded(",
+            ");",
+        )
+    except Exception as exc:
+        errors.append(f"site/data/supplements.js 解析失败：{exc}")
+
+    return stats
 
 
 def parse_js_json(path: Path, prefix: str, suffix: str) -> object:
@@ -409,6 +527,7 @@ def main() -> int:
     empty_articles = 0
     pua_hits = 0
     total_articles_verified = 0
+    articles_by_doc_seq: dict[int, dict[int, dict]] = {}
     for d in docs:
         shard = SITE_DIR / "data" / "docs" / f"doc_{d['id']}.js"
         if not shard.exists():
@@ -420,6 +539,7 @@ def main() -> int:
                 dj = json.loads(m_doc.group(1))
                 arts = dj.get("articles") or []
                 total_articles_verified += len(arts)
+                articles_by_doc_seq[d["id"]] = {int(a.get("seq", 0)): a for a in arts}
                 for art in arts:
                     txt = (art.get("text") or "").strip()
                     if not txt:
@@ -516,6 +636,9 @@ def main() -> int:
                 errors.append(f"VLQ 解码异常：{sh['file']} term={term} ({exc})")
                 break
 
+    # P1 三体系差异对照库与配套解读层校验
+    p1_stats = validate_p1_compare_and_supplements(doc_ids, articles_by_doc_seq, errors)
+
     # Node.js 语法校验
     node_syntax_checked = check_node_syntax(errors)
 
@@ -524,10 +647,13 @@ def main() -> int:
     scan_targets = [
         SITE_DIR / "index.html",
         SITE_DIR / "assets" / "app.css",
+        SITE_DIR / "assets" / "compare.js",
         SITE_DIR / "manifest.webmanifest",
         SITE_DIR / "sw.js",
         SITE_DIR / "data" / "index.js",
         SITE_DIR / "data" / "link_pairs.js",
+        SITE_DIR / "data" / "standards_compare.js",
+        SITE_DIR / "data" / "supplements.js",
         *idx_scan_paths,
         *sorted((SITE_DIR / "data" / "docs").glob("doc_*.js")),
     ]
@@ -561,6 +687,11 @@ def main() -> int:
         "empty_articles": empty_articles,
         "pua_hits": pua_hits,
         "unresolved_news": len(unresolved_news),
+        "compare_topics": p1_stats["compare_topics"],
+        "compare_dimensions": p1_stats["compare_dimensions"],
+        "compare_quotes_verified": p1_stats["compare_quotes_verified"],
+        "supplements_items": p1_stats["supplements_items"],
+        "supplements_bound_rate": p1_stats["supplements_bound_rate"],
         "node_syntax_checked": node_syntax_checked,
         "privacy_leaks": privacy_leaks,
         "errors": len(errors),

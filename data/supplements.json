@@ -1,0 +1,838 @@
+{
+  "schema_version": "supplements.v1",
+  "updated_at": "2026-12-17",
+  "items": [
+    {
+      "id": "sup_129",
+      "source_doc_id": 129,
+      "kind": "audit_qa",
+      "framework": "CN",
+      "domain": "audit",
+      "title": "中国注册会计师审计准则问题解答第10号——集团财务报表审计",
+      "issuer": "中国注册会计师协会",
+      "summary": "中国注册会计师审计准则问题解答第10号——集团财务报表审计（参考资料）。与会计/审计实务相关的规范或执业要求。",
+      "bound_doc_ids": [
+        187,
+        191
+      ]
+    },
+    {
+      "id": "sup_130",
+      "source_doc_id": 130,
+      "kind": "audit_qa",
+      "framework": "CN",
+      "domain": "audit",
+      "title": "中国注册会计师审计准则问题解答第11号——会计估计",
+      "issuer": "中国注册会计师协会",
+      "summary": "中国注册会计师审计准则问题解答第11号——会计估计（参考资料）。与会计/审计实务相关的规范或执业要求。",
+      "bound_doc_ids": [
+        22,
+        28,
+        39,
+        181,
+        189
+      ]
+    },
+    {
+      "id": "sup_131",
+      "source_doc_id": 131,
+      "kind": "audit_qa",
+      "framework": "CN",
+      "domain": "audit",
+      "title": "中国注册会计师审计准则问题解答第12号——货币资金审计",
+      "issuer": "中国注册会计师协会",
+      "summary": "中国注册会计师审计准则问题解答第12号——货币资金审计（参考资料）。与会计/审计实务相关的规范或执业要求。",
+      "bound_doc_ids": [
+        137,
+        142,
+        176,
+        178
+      ]
+    },
+    {
+      "id": "sup_132",
+      "source_doc_id": 132,
+      "kind": "audit_qa",
+      "framework": "CN",
+      "domain": "audit",
+      "title": "中国注册会计师审计准则问题解答第13号——持续经营",
+      "issuer": "中国注册会计师协会",
+      "summary": "中国注册会计师审计准则问题解答第13号——持续经营（参考资料）。与会计/审计实务相关的规范或执业要求。",
+      "bound_doc_ids": [
+        183
+      ]
+    },
+    {
+      "id": "sup_133",
+      "source_doc_id": 133,
+      "kind": "audit_qa",
+      "framework": "CN",
+      "domain": "audit",
+      "title": "中国注册会计师审计准则问题解答第14号——关键审计事项",
+      "issuer": "中国注册会计师协会",
+      "summary": "中国注册会计师审计准则问题解答第14号——关键审计事项（参考资料）。与会计/审计实务相关的规范或执业要求。",
+      "bound_doc_ids": [
+        193
+      ]
+    },
+    {
+      "id": "sup_134",
+      "source_doc_id": 134,
+      "kind": "audit_qa",
+      "framework": "CN",
+      "domain": "audit",
+      "title": "中国注册会计师审计准则问题解答第15号——其他信息",
+      "issuer": "中国注册会计师协会",
+      "summary": "中国注册会计师审计准则问题解答第15号——其他信息（参考资料）。与会计/审计实务相关的规范或执业要求。",
+      "bound_doc_ids": [
+        195
+      ]
+    },
+    {
+      "id": "sup_135",
+      "source_doc_id": 135,
+      "kind": "audit_qa",
+      "framework": "CN",
+      "domain": "audit",
+      "title": "中国注册会计师审计准则问题解答第16号——审计报告中的非无保留意见",
+      "issuer": "中国注册会计师协会",
+      "summary": "中国注册会计师审计准则问题解答第16号——审计报告中的非无保留意见（参考资料）。与会计/审计实务相关的规范或执业要求。",
+      "bound_doc_ids": [
+        127,
+        146,
+        172,
+        175,
+        183,
+        191
+      ]
+    },
+    {
+      "id": "sup_136",
+      "source_doc_id": 136,
+      "kind": "audit_qa",
+      "framework": "CN",
+      "domain": "audit",
+      "title": "中国注册会计师审计准则问题解答第17号——商誉减值的审计",
+      "issuer": "中国注册会计师协会",
+      "summary": "中国注册会计师审计准则问题解答第17号——商誉减值的审计（参考资料）。与会计/审计实务相关的规范或执业要求。",
+      "bound_doc_ids": [
+        9,
+        139,
+        181,
+        193,
+        195
+      ]
+    },
+    {
+      "id": "sup_137",
+      "source_doc_id": 137,
+      "kind": "audit_qa",
+      "framework": "CN",
+      "domain": "audit",
+      "title": "中国注册会计师审计准则问题解答第18号——识别和应对第三方配合实施财务舞弊",
+      "issuer": "中国注册会计师协会",
+      "summary": "中国注册会计师审计准则问题解答第18号——识别和应对第三方配合实施财务舞弊（参考资料）。与会计/审计实务相关的规范或执业要求。",
+      "bound_doc_ids": [
+        131,
+        138,
+        139,
+        142,
+        165,
+        173,
+        176
+      ]
+    },
+    {
+      "id": "sup_138",
+      "source_doc_id": 138,
+      "kind": "audit_qa",
+      "framework": "CN",
+      "domain": "audit",
+      "title": "中国注册会计师审计准则问题解答第19号——运用信息技术识别与应对舞弊风险",
+      "issuer": "中国注册会计师协会",
+      "summary": "中国注册会计师审计准则问题解答第19号——运用信息技术识别与应对舞弊风险（参考资料）。与会计/审计实务相关的规范或执业要求。",
+      "bound_doc_ids": [
+        137,
+        145,
+        164,
+        165,
+        171,
+        176,
+        189
+      ]
+    },
+    {
+      "id": "sup_139",
+      "source_doc_id": 139,
+      "kind": "audit_qa",
+      "framework": "CN",
+      "domain": "audit",
+      "title": "中国注册会计师审计准则问题解答第1号——职业怀疑",
+      "issuer": "中国注册会计师协会",
+      "summary": "中国注册会计师审计准则问题解答第1号——职业怀疑（参考资料）。与会计/审计实务相关的规范或执业要求。",
+      "bound_doc_ids": [
+        136,
+        137,
+        144,
+        161,
+        164,
+        165
+      ]
+    },
+    {
+      "id": "sup_140",
+      "source_doc_id": 140,
+      "kind": "audit_qa",
+      "framework": "CN",
+      "domain": "audit",
+      "title": "中国注册会计师审计准则问题解答第2号——函证",
+      "issuer": "中国注册会计师协会",
+      "summary": "中国注册会计师审计准则问题解答第2号——函证（参考资料）。与会计/审计实务相关的规范或执业要求。",
+      "bound_doc_ids": [
+        164,
+        165,
+        173,
+        176,
+        178,
+        180,
+        191
+      ]
+    },
+    {
+      "id": "sup_141",
+      "source_doc_id": 141,
+      "kind": "audit_qa",
+      "framework": "CN",
+      "domain": "audit",
+      "title": "中国注册会计师审计准则问题解答第3号——存货监盘",
+      "issuer": "中国注册会计师协会",
+      "summary": "中国注册会计师审计准则问题解答第3号——存货监盘（参考资料）。与会计/审计实务相关的规范或执业要求。",
+      "bound_doc_ids": [
+        2,
+        161,
+        165,
+        177,
+        187,
+        189,
+        191
+      ]
+    },
+    {
+      "id": "sup_142",
+      "source_doc_id": 142,
+      "kind": "audit_qa",
+      "framework": "CN",
+      "domain": "audit",
+      "title": "中国注册会计师审计准则问题解答第4号——收入确认",
+      "issuer": "中国注册会计师协会",
+      "summary": "中国注册会计师审计准则问题解答第4号——收入确认（参考资料）。与会计/审计实务相关的规范或执业要求。",
+      "bound_doc_ids": [
+        15,
+        131,
+        137,
+        164,
+        165,
+        171,
+        173,
+        181
+      ]
+    },
+    {
+      "id": "sup_143",
+      "source_doc_id": 143,
+      "kind": "audit_qa",
+      "framework": "CN",
+      "domain": "audit",
+      "title": "中国注册会计师审计准则问题解答第5号——重大非常规交易",
+      "issuer": "中国注册会计师协会",
+      "summary": "中国注册会计师审计准则问题解答第5号——重大非常规交易（参考资料）。与会计/审计实务相关的规范或执业要求。",
+      "bound_doc_ids": [
+        165,
+        167,
+        171,
+        173,
+        182,
+        195
+      ]
+    },
+    {
+      "id": "sup_144",
+      "source_doc_id": 144,
+      "kind": "audit_qa",
+      "framework": "CN",
+      "domain": "audit",
+      "title": "中国注册会计师审计准则问题解答第6号——关联方",
+      "issuer": "中国注册会计师协会",
+      "summary": "中国注册会计师审计准则问题解答第6号——关联方（参考资料）。与会计/审计实务相关的规范或执业要求。",
+      "bound_doc_ids": [
+        33,
+        36,
+        139,
+        165,
+        166,
+        167,
+        182,
+        191
+      ]
+    },
+    {
+      "id": "sup_145",
+      "source_doc_id": 145,
+      "kind": "audit_qa",
+      "framework": "CN",
+      "domain": "audit",
+      "title": "中国注册会计师审计准则问题解答第7号——会计分录测试",
+      "issuer": "中国注册会计师协会",
+      "summary": "中国注册会计师审计准则问题解答第7号——会计分录测试（参考资料）。与会计/审计实务相关的规范或执业要求。",
+      "bound_doc_ids": [
+        138,
+        165,
+        173
+      ]
+    },
+    {
+      "id": "sup_146",
+      "source_doc_id": 146,
+      "kind": "audit_qa",
+      "framework": "CN",
+      "domain": "audit",
+      "title": "中国注册会计师审计准则问题解答第8号——重要性及评价错报",
+      "issuer": "中国注册会计师协会",
+      "summary": "中国注册会计师审计准则问题解答第8号——重要性及评价错报（参考资料）。与会计/审计实务相关的规范或执业要求。",
+      "bound_doc_ids": [
+        135,
+        172,
+        175
+      ]
+    },
+    {
+      "id": "sup_147",
+      "source_doc_id": 147,
+      "kind": "audit_qa",
+      "framework": "CN",
+      "domain": "audit",
+      "title": "中国注册会计师审计准则问题解答第9号——项目质量控制复核",
+      "issuer": "中国注册会计师协会",
+      "summary": "中国注册会计师审计准则问题解答第9号——项目质量控制复核（参考资料）。与会计/审计实务相关的规范或执业要求。",
+      "bound_doc_ids": [
+        163
+      ]
+    },
+    {
+      "id": "sup_211",
+      "source_doc_id": 211,
+      "kind": "mof_qa",
+      "framework": "CN",
+      "domain": "accounting",
+      "title": "企业会计准则实施问答——存货准则",
+      "issuer": "财政部会计司",
+      "summary": "财政部会计司官方发布的存货准则实施问答汇编（共收录 1 题，最新更新至 2023-01-03），用于补充现行企业会计准则实务操作口径。",
+      "bound_doc_ids": [
+        2
+      ]
+    },
+    {
+      "id": "sup_212",
+      "source_doc_id": 212,
+      "kind": "mof_qa",
+      "framework": "CN",
+      "domain": "accounting",
+      "title": "企业会计准则实施问答——长期股权投资准则",
+      "issuer": "财政部会计司",
+      "summary": "财政部会计司官方发布的长期股权投资准则实施问答汇编（共收录 4 题，最新更新至 2026-06-18），用于补充现行企业会计准则实务操作口径。",
+      "bound_doc_ids": [
+        3,
+        33,
+        60
+      ]
+    },
+    {
+      "id": "sup_213",
+      "source_doc_id": 213,
+      "kind": "mof_qa",
+      "framework": "CN",
+      "domain": "accounting",
+      "title": "企业会计准则实施问答——固定资产准则",
+      "issuer": "财政部会计司",
+      "summary": "财政部会计司官方发布的固定资产准则实施问答汇编（共收录 2 题，最新更新至 2025-04-17），用于补充现行企业会计准则实务操作口径。",
+      "bound_doc_ids": [
+        2,
+        5
+      ]
+    },
+    {
+      "id": "sup_214",
+      "source_doc_id": 214,
+      "kind": "mof_qa",
+      "framework": "CN",
+      "domain": "accounting",
+      "title": "企业会计准则实施问答——资产减值准则",
+      "issuer": "财政部会计司",
+      "summary": "财政部会计司官方发布的资产减值准则实施问答汇编（共收录 2 题，最新更新至 2023-07-10），用于补充现行企业会计准则实务操作口径。",
+      "bound_doc_ids": [
+        9,
+        35,
+        56
+      ]
+    },
+    {
+      "id": "sup_215",
+      "source_doc_id": 215,
+      "kind": "mof_qa",
+      "framework": "CN",
+      "domain": "accounting",
+      "title": "企业会计准则实施问答——股份支付准则",
+      "issuer": "财政部会计司",
+      "summary": "财政部会计司官方发布的股份支付准则实施问答汇编（共收录 2 题，最新更新至 2023-07-17），用于补充现行企业会计准则实务操作口径。",
+      "bound_doc_ids": [
+        12,
+        56,
+        57
+      ]
+    },
+    {
+      "id": "sup_216",
+      "source_doc_id": 216,
+      "kind": "mof_qa",
+      "framework": "CN",
+      "domain": "accounting",
+      "title": "企业会计准则实施问答——债务重组准则",
+      "issuer": "财政部会计司",
+      "summary": "财政部会计司官方发布的债务重组准则实施问答汇编（共收录 4 题，最新更新至 2021-04-25），用于补充现行企业会计准则实务操作口径。",
+      "bound_doc_ids": [
+        13,
+        15,
+        22,
+        37
+      ]
+    },
+    {
+      "id": "sup_217",
+      "source_doc_id": 217,
+      "kind": "mof_qa",
+      "framework": "CN",
+      "domain": "accounting",
+      "title": "企业会计准则实施问答——收入准则",
+      "issuer": "财政部会计司",
+      "summary": "财政部会计司官方发布的收入准则实施问答汇编（共收录 5 题，最新更新至 2021-11-02），用于补充现行企业会计准则实务操作口径。",
+      "bound_doc_ids": [
+        15,
+        22
+      ]
+    },
+    {
+      "id": "sup_218",
+      "source_doc_id": 218,
+      "kind": "mof_qa",
+      "framework": "CN",
+      "domain": "accounting",
+      "title": "PPP会计处理实施问答",
+      "issuer": "财政部会计司",
+      "summary": "财政部会计司官方发布的PPP会计处理实施问答汇编（共收录 11 题，最新更新至 2021-08-10），用于补充现行企业会计准则实务操作口径。",
+      "bound_doc_ids": [
+        9,
+        15,
+        17,
+        21,
+        30,
+        31,
+        33,
+        47
+      ]
+    },
+    {
+      "id": "sup_219",
+      "source_doc_id": 219,
+      "kind": "mof_qa",
+      "framework": "CN",
+      "domain": "accounting",
+      "title": "企业会计准则实施问答——政府补助准则",
+      "issuer": "财政部会计司",
+      "summary": "财政部会计司官方发布的政府补助准则实施问答汇编（共收录 2 题，最新更新至 2026-06-18），用于补充现行企业会计准则实务操作口径。",
+      "bound_doc_ids": [
+        16
+      ]
+    },
+    {
+      "id": "sup_220",
+      "source_doc_id": 220,
+      "kind": "mof_qa",
+      "framework": "CN",
+      "domain": "accounting",
+      "title": "企业会计准则实施问答——借款费用准则",
+      "issuer": "财政部会计司",
+      "summary": "财政部会计司官方发布的借款费用准则实施问答汇编（共收录 3 题，最新更新至 2026-06-18），用于补充现行企业会计准则实务操作口径。",
+      "bound_doc_ids": [
+        7,
+        17
+      ]
+    },
+    {
+      "id": "sup_221",
+      "source_doc_id": 221,
+      "kind": "mof_qa",
+      "framework": "CN",
+      "domain": "accounting",
+      "title": "企业会计准则实施问答——外币折算准则",
+      "issuer": "财政部会计司",
+      "summary": "财政部会计司官方发布的外币折算准则实施问答汇编（共收录 2 题，最新更新至 2026-07-23），用于补充现行企业会计准则实务操作口径。",
+      "bound_doc_ids": [
+        19,
+        54
+      ]
+    },
+    {
+      "id": "sup_222",
+      "source_doc_id": 222,
+      "kind": "mof_qa",
+      "framework": "CN",
+      "domain": "accounting",
+      "title": "企业会计准则实施问答——企业合并准则",
+      "issuer": "财政部会计司",
+      "summary": "财政部会计司官方发布的企业合并准则实施问答汇编（共收录 2 题，最新更新至 2026-06-18），用于补充现行企业会计准则实务操作口径。",
+      "bound_doc_ids": [
+        20,
+        33,
+        52
+      ]
+    },
+    {
+      "id": "sup_223",
+      "source_doc_id": 223,
+      "kind": "mof_qa",
+      "framework": "CN",
+      "domain": "accounting",
+      "title": "企业会计准则实施问答——租赁准则",
+      "issuer": "财政部会计司",
+      "summary": "财政部会计司官方发布的租赁准则实施问答汇编（共收录 9 题，最新更新至 2022-05-27），用于补充现行企业会计准则实务操作口径。",
+      "bound_doc_ids": [
+        2,
+        14,
+        21,
+        22,
+        23
+      ]
+    },
+    {
+      "id": "sup_224",
+      "source_doc_id": 224,
+      "kind": "mof_qa",
+      "framework": "CN",
+      "domain": "accounting",
+      "title": "企业会计准则实施问答——金融工具准则",
+      "issuer": "财政部会计司",
+      "summary": "财政部会计司官方发布的金融工具准则实施问答汇编（共收录 32 题，最新更新至 2026-07-23），用于补充现行企业会计准则实务操作口径。",
+      "bound_doc_ids": [
+        15,
+        21,
+        22,
+        23,
+        24,
+        25,
+        28,
+        33,
+        37,
+        52,
+        54,
+        57
+      ]
+    },
+    {
+      "id": "sup_225",
+      "source_doc_id": 225,
+      "kind": "mof_qa",
+      "framework": "CN",
+      "domain": "accounting",
+      "title": "新保险合同准则（财会〔2020〕20号）实施问答",
+      "issuer": "财政部会计司",
+      "summary": "财政部会计司官方发布的新保险合同准则(财会[2020]20号)实施问答汇编（共收录 9 题，最新更新至 2026-04-30），用于补充现行企业会计准则实务操作口径。",
+      "bound_doc_ids": [
+        22,
+        25,
+        27
+      ]
+    },
+    {
+      "id": "sup_226",
+      "source_doc_id": 226,
+      "kind": "mof_qa",
+      "framework": "CN",
+      "domain": "accounting",
+      "title": "企业会计准则实施问答——会计政策、会计估计变更和差错更正准则",
+      "issuer": "财政部会计司",
+      "summary": "财政部会计司官方发布的会计政策、会计估计变更和差错更正准则实施问答汇编（共收录 1 题，最新更新至 2025-04-17），用于补充现行企业会计准则实务操作口径。",
+      "bound_doc_ids": [
+        27
+      ]
+    },
+    {
+      "id": "sup_227",
+      "source_doc_id": 227,
+      "kind": "mof_qa",
+      "framework": "CN",
+      "domain": "accounting",
+      "title": "企业会计准则实施问答——财务报表列报准则",
+      "issuer": "财政部会计司",
+      "summary": "财政部会计司官方发布的财务报表列报准则实施问答汇编（共收录 1 题，最新更新至 2025-04-17），用于补充现行企业会计准则实务操作口径。",
+      "bound_doc_ids": [
+        30
+      ]
+    },
+    {
+      "id": "sup_228",
+      "source_doc_id": 228,
+      "kind": "mof_qa",
+      "framework": "CN",
+      "domain": "accounting",
+      "title": "企业会计准则实施问答——现金流量表准则",
+      "issuer": "财政部会计司",
+      "summary": "财政部会计司官方发布的现金流量表准则实施问答汇编（共收录 1 题，最新更新至 2022-06-21），用于补充现行企业会计准则实务操作口径。",
+      "bound_doc_ids": [
+        31
+      ]
+    },
+    {
+      "id": "sup_229",
+      "source_doc_id": 229,
+      "kind": "mof_qa",
+      "framework": "CN",
+      "domain": "accounting",
+      "title": "企业会计准则实施问答——合并财务报表准则",
+      "issuer": "财政部会计司",
+      "summary": "财政部会计司官方发布的合并财务报表准则实施问答汇编（共收录 2 题，最新更新至 2026-06-18），用于补充现行企业会计准则实务操作口径。",
+      "bound_doc_ids": [
+        33
+      ]
+    },
+    {
+      "id": "sup_230",
+      "source_doc_id": 230,
+      "kind": "mof_qa",
+      "framework": "CN",
+      "domain": "accounting",
+      "title": "企业会计准则实施问答——首次执行准则",
+      "issuer": "财政部会计司",
+      "summary": "财政部会计司官方发布的首次执行准则实施问答汇编（共收录 1 题，最新更新至 2021-11-02），用于补充现行企业会计准则实务操作口径。",
+      "bound_doc_ids": [
+        38
+      ]
+    },
+    {
+      "id": "sup_231",
+      "source_doc_id": 231,
+      "kind": "mof_qa",
+      "framework": "CN",
+      "domain": "accounting",
+      "title": "企业会计准则实施问答——其他相关",
+      "issuer": "财政部会计司",
+      "summary": "财政部会计司官方发布的其他相关实施问答汇编（共收录 4 题，最新更新至 2026-06-18），用于补充现行企业会计准则实务操作口径。",
+      "bound_doc_ids": [
+        1
+      ]
+    },
+    {
+      "id": "sup_232",
+      "source_doc_id": 232,
+      "kind": "mof_qa",
+      "framework": "CN",
+      "domain": "accounting",
+      "title": "小企业会计准则实施问答",
+      "issuer": "财政部会计司",
+      "summary": "财政部会计司官方发布的小企业会计准则实施问答汇编（共收录 2 题，最新更新至 2022-06-21），用于补充现行企业会计准则实务操作口径。",
+      "bound_doc_ids": [
+        72,
+        73
+      ]
+    },
+    {
+      "id": "sup_10001",
+      "source_doc_id": 10001,
+      "kind": "esma_case",
+      "framework": "INTL",
+      "domain": "accounting",
+      "title": "ESMA 2026 European Common Enforcement Priorities — Geopolitical Risks, Restructuring & Debt Restructuring",
+      "issuer": "ESMA (FRWG / EECS)",
+      "summary": "ESMA's October 2026 enforcement priorities for annual financial reports highlight geopolitical risks and uncertainties, restructuring provisions (IAS 37), debt restructuring/modifications (IFRS 9), and connected sustaina",
+      "bound_doc_ids": [
+        10074,
+        10108,
+        10109,
+        10154,
+        10155
+      ]
+    },
+    {
+      "id": "sup_10002",
+      "source_doc_id": 10002,
+      "kind": "esma_case",
+      "framework": "INTL",
+      "domain": "accounting",
+      "title": "ESMA EECS Enforcement Decisions — IFRS 9 Expected Credit Loss (Multi-Scenario Macroeconomic Inputs)",
+      "issuer": "ESMA (FRWG / EECS)",
+      "summary": "National enforcer disagreed with an issuer that omitted forward-looking macroeconomic scenarios from its ECL model, requiring collection of current and projected macroeconomic data across multiple scenarios under IFRS 9.",
+      "bound_doc_ids": [
+        10072,
+        10074
+      ]
+    },
+    {
+      "id": "sup_10003",
+      "source_doc_id": 10003,
+      "kind": "esma_case",
+      "framework": "INTL",
+      "domain": "accounting",
+      "title": "ESMA EECS Enforcement Decisions — Fair Value Classes & Rental Yield Ranges for Investment Property",
+      "issuer": "ESMA (FRWG / EECS)",
+      "summary": "Enforcer challenged an issuer's overly broad aggregation of investment property classes under IFRS 13 where disclosed rental yield ranges spanned 200–550 bps across separate geography and use dimensions.",
+      "bound_doc_ids": [
+        10078,
+        10112
+      ]
+    },
+    {
+      "id": "sup_10004",
+      "source_doc_id": 10004,
+      "kind": "esma_case",
+      "framework": "INTL",
+      "domain": "accounting",
+      "title": "ESMA EECS Enforcement Decisions — Significant Influence Assessment with 10% Voting Rights (IAS 28)",
+      "issuer": "ESMA (FRWG / EECS)",
+      "summary": "Enforcer disagreed with an issuer claiming significant influence over an investee where it held only 10% of voting rights and lacked a contractual right to appoint a board representative at the reporting date.",
+      "bound_doc_ids": [
+        10077,
+        10103
+      ]
+    },
+    {
+      "id": "sup_10005",
+      "source_doc_id": 10005,
+      "kind": "esma_case",
+      "framework": "INTL",
+      "domain": "accounting",
+      "title": "ESMA EECS Enforcement Decisions — Scope of Related Party Transfers & Disclosures (IAS 24)",
+      "issuer": "ESMA (FRWG / EECS)",
+      "summary": "Enforcer rejected an issuer's view that cash payments to an affiliated entity did not constitute related party transactions, clarifying that IAS 24.9 covers ANY transfer of resources regardless of service provision.",
+      "bound_doc_ids": [
+        10100
+      ]
+    },
+    {
+      "id": "sup_10006",
+      "source_doc_id": 10006,
+      "kind": "esma_case",
+      "framework": "INTL",
+      "domain": "accounting",
+      "title": "ESMA EECS Enforcement Decisions — Interim Impairment Triggers, CGU Allocation & Sensitivity Disclosures",
+      "issuer": "ESMA (FRWG / EECS)",
+      "summary": "Compiles recurring ESMA EECS enforcement decisions on interim impairment testing (IAS 34 / IAS 36), goodwill allocation to CGUs, and mandatory sensitivity disclosures when headroom is limited (IAS 36.134(f)).",
+      "bound_doc_ids": [
+        10107,
+        10108
+      ]
+    },
+    {
+      "id": "sup_10007",
+      "source_doc_id": 10007,
+      "kind": "esma_case",
+      "framework": "INTL",
+      "domain": "accounting",
+      "title": "ESMA EECS Enforcement Decisions — Revenue Recognition (Principal vs. Agent, Over-Time & Bundled Contracts)",
+      "issuer": "ESMA (FRWG / EECS)",
+      "summary": "Synthesises published ESMA EECS enforcement decisions on IFRS 15 covering gross vs. net principal/agent control assessment (IFRS 15.B34–B38), enforceability of right to payment for over-time revenue (IFRS 15.35(c)), and ",
+      "bound_doc_ids": [
+        10080
+      ]
+    },
+    {
+      "id": "sup_10008",
+      "source_doc_id": 10008,
+      "kind": "esma_case",
+      "framework": "INTL",
+      "domain": "accounting",
+      "title": "ESMA EECS Enforcement Decisions — Lease Term, Extension Options & Discount Rate Judgements (IFRS 16)",
+      "issuer": "ESMA (FRWG / EECS)",
+      "summary": "Synthesises published ESMA EECS enforcement decisions on IFRS 16 focusing on enforceable lease period, broader economics of renewal/termination options (IFRS 16.B34–B40), and incremental borrowing rate (IBR) methodology.",
+      "bound_doc_ids": [
+        10081
+      ]
+    },
+    {
+      "id": "sup_10146",
+      "source_doc_id": 10146,
+      "kind": "big4_guide",
+      "framework": "INTL",
+      "domain": "accounting",
+      "title": "Deloitte IAS Plus & PwC Viewpoint — Public IFRS Newsletters and Practical Guides",
+      "issuer": "Deloitte / PwC",
+      "summary": "Public English reference hubs from Deloitte IAS Plus (IFRS in Focus newsletters, model financial statements and IASB meeting summaries) and PwC Viewpoint free tier (In briefs, In depths and illustrative accounts).",
+      "bound_doc_ids": [
+        10064,
+        10074,
+        10080,
+        10081,
+        10083
+      ]
+    },
+    {
+      "id": "sup_10147",
+      "source_doc_id": 10147,
+      "kind": "big4_guide",
+      "framework": "INTL",
+      "domain": "accounting",
+      "title": "EY — Applying IFRS Technical Resources (IFRS 18 & IFRS 20 Deep-Dive Guides)",
+      "issuer": "EY Global IFRS",
+      "summary": "Public English technical guides by EY Global covering the latest major IFRS Accounting Standards, including IFRS 18 Presentation and Disclosure (updated April 2026) and IFRS 20 Regulatory Assets and Regulatory Liabilitie",
+      "bound_doc_ids": [
+        10079,
+        10083,
+        10085,
+        10086
+      ]
+    },
+    {
+      "id": "sup_10148",
+      "source_doc_id": 10148,
+      "kind": "big4_guide",
+      "framework": "INTL",
+      "domain": "accounting",
+      "title": "KPMG — Insights into IFRS: An Overview (2026 Edition) & IFRS Accounting Toolkit",
+      "issuer": "KPMG IFRG Limited",
+      "summary": "Public companion guide by KPMG (September 2026 edition) providing a topic-by-topic overview of key requirements across IFRS Accounting Standards for 31 December 2026 year-ends, plus free standard handbooks.",
+      "bound_doc_ids": [
+        10064,
+        10074,
+        10075,
+        10078,
+        10080,
+        10081,
+        10083,
+        10084
+      ]
+    },
+    {
+      "id": "sup_10234",
+      "source_doc_id": 10234,
+      "kind": "big4_guide",
+      "framework": "US",
+      "domain": "accounting",
+      "title": "Deloitte Roadmap — Comparing IFRS Accounting Standards and US GAAP (Bridging the Differences)",
+      "issuer": "Deloitte",
+      "summary": "Public practical comparison guide from Deloitte summarizing the most significant recognition, measurement, presentation, and disclosure differences between US GAAP (FASB ASC) and IFRS Accounting Standards.",
+      "bound_doc_ids": [
+        10074,
+        10080,
+        10081,
+        10108,
+        10202,
+        10205,
+        10206,
+        10214,
+        10218,
+        10219,
+        10220,
+        10221,
+        10227
+      ]
+    }
+  ]
+}

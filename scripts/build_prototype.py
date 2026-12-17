@@ -167,6 +167,37 @@ def write_link_pairs(doc_links: list[dict], out_data_dir: Path) -> tuple[str, st
     return fname, content_ver(content), round(len(content.encode("utf-8")) / 1024, 1)
 
 
+def write_p1_datasets(out_data_dir: Path) -> dict:
+    """将仓库根 data/standards_compare.json 与 data/supplements.json 编译为离线懒加载 JS。"""
+    src_dir = PROJECT_ROOT / "data"
+    out_meta: dict = {}
+    cmp_src = src_dir / "standards_compare.json"
+    if cmp_src.exists():
+        cmp_obj = json.loads(cmp_src.read_text(encoding="utf-8"))
+        cmp_js = (
+            "window.__finlexCompareDataLoaded&&window.__finlexCompareDataLoaded("
+            + json.dumps(cmp_obj, ensure_ascii=False, separators=(",", ":"))
+            + ");\n"
+        )
+        (out_data_dir / "standards_compare.js").write_text(cmp_js, encoding="utf-8")
+        out_meta["compare_file"] = "standards_compare.js"
+        out_meta["compare_v"] = content_ver(cmp_js)
+        out_meta["compare_topics"] = len(cmp_obj.get("topics") or [])
+    sup_src = src_dir / "supplements.json"
+    if sup_src.exists():
+        sup_obj = json.loads(sup_src.read_text(encoding="utf-8"))
+        sup_js = (
+            "window.__finlexSupplementsLoaded&&window.__finlexSupplementsLoaded("
+            + json.dumps(sup_obj, ensure_ascii=False, separators=(",", ":"))
+            + ");\n"
+        )
+        (out_data_dir / "supplements.js").write_text(sup_js, encoding="utf-8")
+        out_meta["supplements_file"] = "supplements.js"
+        out_meta["supplements_v"] = content_ver(sup_js)
+        out_meta["supplements_count"] = len(sup_obj.get("items") or [])
+    return out_meta
+
+
 DOC_COLUMNS = [
     "id",
     "framework",
@@ -1346,6 +1377,7 @@ def build_from_db(db_path: Path, *, include_private: bool = False, out_root: Pat
     out_data_dir.mkdir(parents=True, exist_ok=True)
     idx_shards_meta, idx_doc_ids = build_vlq_idx_shards(documents, articles_by_doc, out_data_dir)
     link_pairs_file, link_pairs_v, link_pairs_kb = write_link_pairs(doc_links, out_data_dir)
+    p1_meta = write_p1_datasets(out_data_dir)
 
     home_news_items: list[dict] = []
     home_news_path = INTL_DATA_DIR / "home_news.json"
@@ -1367,6 +1399,7 @@ def build_from_db(db_path: Path, *, include_private: bool = False, out_root: Pat
             "link_pairs_v": link_pairs_v,
             "documents_format": "columnar_v1",
             "doc_links_format": "packed_v1",
+            **p1_meta,
         },
         "taxonomy": {
             "frameworks": FRAMEWORK_META,
