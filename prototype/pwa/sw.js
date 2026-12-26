@@ -4,6 +4,9 @@ const PRECACHE_URLS = [
   "./index.html",
   "./assets/app.css?v=__SHELL_VER__",
   "./assets/compare.js?v=__SHELL_VER__",
+  "./assets/bg-light.webp",
+  "./assets/bg-dark.webp",
+  "./assets/brand-mark.png",
   "./manifest.webmanifest",
   "./icon.svg",
   "./data/index.js"

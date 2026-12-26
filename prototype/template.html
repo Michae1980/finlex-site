@@ -7,7 +7,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-title" content="财税法规通" />
   <link rel="manifest" href="./manifest.webmanifest" />
-  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="icon" type="image/png" href="./assets/brand-mark.png" />
   <title>财税法规通</title>
   <script>
     (function () {
@@ -51,7 +51,7 @@
               <option value="INTL">国际</option>
               <option value="US">美国</option>
             </select>
-            <button class="home-search-btn" id="homeSearchBtn" type="button" title="进入工作台检索">🔍</button>
+            <button class="home-search-btn" id="homeSearchBtn" type="button" title="进入工作台检索"><svg class="ico"><use href="#ico-search"/></svg></button>
           </div>
           <div class="search-suggest-pop" id="homeSuggestPop" role="listbox" aria-label="主页模糊检索建议"></div>
         </div>
@@ -60,8 +60,8 @@
 
         <div class="home-enter-row">
           <button type="button" class="home-enter-btn primary" onclick="enterWorkspace({clearQuery:true})">进入完整工作台 →</button>
-          <button type="button" class="home-enter-btn" onclick="enterWorkspace({viewMode:'graph',clearQuery:true})">🕸 关联图谱视图</button>
-          <button type="button" class="home-enter-btn" id="homeLocalWsBtn" onclick="openLocalWorkspaceModal()">📦 个人工作区 <span class="local-badge-cnt" id="homeLocalWsCnt" style="display:none">0</span></button>
+          <button type="button" class="home-enter-btn" onclick="enterWorkspace({viewMode:'graph',clearQuery:true})">关联图谱视图</button>
+          <button type="button" class="home-enter-btn" id="homeLocalWsBtn" onclick="openLocalWorkspaceModal()">个人工作区 <span class="local-badge-cnt" id="homeLocalWsCnt" style="display:none">0</span></button>
         </div>
 
         <div class="home-brief" id="homeBrief" aria-label="数据库收录说明"></div>
@@ -77,7 +77,7 @@
     <header class="topbar">
       <div class="topbar-main">
         <div class="brand brand-clickable" onclick="openHomePage()" title="返回资料库主页">
-          <div class="brand-badge">法</div>
+          <img src="./assets/brand-mark.png" alt="财税法规通" class="brand-mark" width="32" height="32" />
           <div>
             <div class="brand-title">财税法规通</div>
             <div class="brand-sub" id="statsSubtitle">正在加载结构化法规索引...</div>
@@ -85,7 +85,7 @@
         </div>
 
         <div class="hero-search" id="heroSearchWrap" role="search">
-          <span class="hero-search-icon" aria-hidden="true">🔍</span>
+          <span class="hero-search-icon" aria-hidden="true"><svg class="ico"><use href="#ico-search"/></svg></span>
           <input class="hero-search-input" id="searchInput" type="search" autocomplete="off" placeholder="全库检索法规标题、文号或条文正文..." />
           <button class="search-clear-btn" id="searchClearBtn" type="button" title="清空搜索" style="display:none">×</button>
           <span class="ft-badge" id="ftBadge" title="点击搜索框自动加载全库条文正文索引">正文按需索引</span>
@@ -93,14 +93,14 @@
         </div>
 
         <div class="device-controls">
-          <button class="toggle-btn" id="backHomeBtn" onclick="openHomePage()" title="返回资料库概览主页">🏠 主页</button>
+          <button class="toggle-btn" id="backHomeBtn" onclick="openHomePage()" title="返回资料库概览主页">主页</button>
           <button class="toggle-btn mobile-or-tablet-only" id="filterToggleBtn">筛选</button>
           <button class="toggle-btn desktop-or-tablet-only active" id="drawerToggleBtn">◧ 收起原文</button>
           <button class="toggle-btn" id="localAddBtn" onclick="openLocalEditorModal(null)" title="新增仅保存在本机的自定义法规或内部制度">＋ 新增</button>
-          <button class="toggle-btn" id="localWsBtn" onclick="openLocalWorkspaceModal()" title="管理本地修订、新增文档与 JSON 补丁包">📦 工作区<span class="local-badge-cnt" id="localWsCnt" style="display:none">0</span></button>
-          <button class="toggle-btn" id="glossaryToggleBtn" type="button" onclick="toggleGlossaryDrawer()" aria-expanded="false" aria-controls="glossaryDrawer" title="展开体系与高频缩写速查（CAS / IFRS / ASC / PCAOB / CECL 等）">📖 速查</button>
-          <button class="toggle-btn" id="themeToggleBtn" type="button" onclick="toggleColorTheme()" aria-label="切换浅色或深色主题" title="切换浅色 / 深色主题">🌙 深色</button>
-          <button class="toggle-btn" id="complianceBtn" title="查看免责声明、合规边界与官方来源">⚖ 合规</button>
+          <button class="toggle-btn" id="localWsBtn" onclick="openLocalWorkspaceModal()" title="管理本地修订、新增文档与 JSON 补丁包">工作区<span class="local-badge-cnt" id="localWsCnt" style="display:none">0</span></button>
+          <button class="toggle-btn" id="glossaryToggleBtn" type="button" onclick="toggleGlossaryDrawer()" aria-expanded="false" aria-controls="glossaryDrawer" title="展开体系与高频缩写速查（CAS / IFRS / ASC / PCAOB / CECL 等）">速查</button>
+          <button class="toggle-btn" id="themeToggleBtn" type="button" onclick="toggleColorTheme()" aria-label="切换浅色或深色主题" title="切换浅色 / 深色主题">深色</button>
+          <button class="toggle-btn" id="complianceBtn" title="查看免责声明、合规边界与官方来源">合规</button>
           <div class="select-field" title="切换桌面端、平板端或手机端界面">
             <label for="deviceModeSelect">界面</label>
             <select id="deviceModeSelect">
@@ -117,7 +117,7 @@
       <section class="glossary-drawer" id="glossaryDrawer" aria-label="体系与缩写速查" aria-hidden="true">
         <div class="glossary-head">
           <div class="glossary-title-group">
-            <span class="glossary-title">📖 财税审体系与高频缩写速查</span>
+            <span class="glossary-title">财税审体系与高频缩写速查</span>
             <span class="glossary-sub" id="glossaryCountLabel">共 24 项核心术语 · 点击「?」展开释义气泡</span>
           </div>
           <div class="glossary-controls">
@@ -173,14 +173,14 @@
         <div class="canvas-subbar">
           <div class="view-controls">
             <div class="mode-switch" role="tablist" aria-label="主工作区视图切换">
-              <button class="mode-switch-btn active" id="listModeBtn">📋 卡片列表</button>
-              <button class="mode-switch-btn" id="tableModeBtn">📑 台账表格</button>
-              <button class="mode-switch-btn" id="graphModeBtn">🕸 聚焦图谱</button>
-              <button class="mode-switch-btn" id="compareModeBtn">⚖ 差异对照</button>
+              <button class="mode-switch-btn active" id="listModeBtn">卡片列表</button>
+              <button class="mode-switch-btn" id="tableModeBtn">台账表格</button>
+              <button class="mode-switch-btn" id="graphModeBtn">聚焦图谱</button>
+              <button class="mode-switch-btn" id="compareModeBtn">差异对照</button>
             </div>
             <span class="view-badge" id="viewBadge">按问题域权威序排列</span>
-            <button class="toggle-btn" id="focusOnlyBtn" style="display:none">🌐 回到全局泳道</button>
-            <button class="toggle-btn active" id="connectedOnlyBtn" style="display:none" title="隐藏暂无跨文档关联边的孤立单卡">🔗 仅看有关联</button>
+            <button class="toggle-btn" id="focusOnlyBtn" style="display:none">回到全局泳道</button>
+            <button class="toggle-btn active" id="connectedOnlyBtn" style="display:none" title="隐藏暂无跨文档关联边的孤立单卡">仅看有关联</button>
             <div class="select-field" id="layoutField" style="display:none">
               <label for="layoutModeSelect">泳道</label>
               <select id="layoutModeSelect">
@@ -190,7 +190,7 @@
               </select>
             </div>
             <button class="toggle-btn" id="bridgeBtn" style="display:none" title="全局视图下虚框带出 1 跳跨域关联文档">⇄ 跨域桥梁</button>
-            <button class="toggle-btn" id="shareViewBtn" title="复制当前筛选与定位直达链接">🔗 分享视图</button>
+            <button class="toggle-btn" id="shareViewBtn" title="复制当前筛选与定位直达链接">分享视图</button>
           </div>
 
           <div class="right-controls" id="graphControls" style="display:none">
@@ -293,7 +293,7 @@
         <div class="drawer-history-bar" id="drawerHistoryBar" aria-label="浏览记录与快捷返回">
           <button type="button" class="mini-btn" id="navBackBtn" onclick="goBackDoc()" disabled title="暂无上一份浏览记录">← 返回</button>
           <select class="history-select" id="recentDocsSelect" aria-label="最近浏览的法规" onchange="jumpToRecentDoc(this.value)">
-            <option value="">🕒 最近浏览（0 份）</option>
+            <option value="">最近浏览（0 份）</option>
           </select>
           <button type="button" class="mini-btn primary" id="comparePrevBtn" onclick="checkRelationWithPrevDoc()" style="display:none" title="查看当前法规与上一份浏览法规之间的关联路径">⇄ 查与上份关联</button>
         </div>
@@ -306,9 +306,9 @@
     </main>
 
     <nav class="mobile-nav" aria-label="移动端切换">
-      <button class="mobile-nav-btn active" data-pane="browse">📋 列表 / 图谱</button>
-      <button class="mobile-nav-btn" data-pane="detail">📄 法条原文</button>
-      <button class="mobile-nav-btn" data-pane="relations">🔗 关联依据</button>
+      <button class="mobile-nav-btn active" data-pane="browse">列表 / 图谱</button>
+      <button class="mobile-nav-btn" data-pane="detail">法条原文</button>
+      <button class="mobile-nav-btn" data-pane="relations">关联依据</button>
     </nav>
   </div>
 
@@ -336,7 +336,7 @@
   <div class="modal-backdrop" id="localWorkspaceModal" role="dialog" aria-modal="true" aria-labelledby="localWsModalTitle">
     <div class="modal-card wide">
       <div class="modal-head">
-        <h3 id="localWsModalTitle">📦 离线个人工作区（本地修订与自定义文档）</h3>
+        <h3 id="localWsModalTitle">离线个人工作区（本地修订与自定义文档）</h3>
         <button class="mini-btn" type="button" onclick="closeLocalWorkspaceModal()">关闭</button>
       </div>
       <div class="local-summary-bar" id="localWsSummary"></div>
@@ -345,7 +345,7 @@
         <button class="mini-btn" type="button" onclick="exportLocalPatch()">⬇ 导出 JSON 补丁包</button>
         <button class="mini-btn" type="button" onclick="triggerImportLocalPatch('merge')">⬆ 导入补丁包（合并）</button>
         <button class="mini-btn" type="button" onclick="triggerImportLocalPatch('replace')">⬆ 导入并覆盖</button>
-        <button class="mini-btn danger" type="button" onclick="clearAllLocalChanges()">🗑 清空本地改动</button>
+        <button class="mini-btn danger" type="button" onclick="clearAllLocalChanges()">清空本地改动</button>
       </div>
       <div class="local-item-list" id="localWsList"></div>
       <p style="font-size:11.5px; color:var(--ink-muted); margin:10px 0 0;">
@@ -387,7 +387,7 @@
             <label for="leFramework">准则体系</label>
             <select id="leFramework">
               <option value="CN">🇨🇳 中国体系（CN）</option>
-              <option value="INTL">🌐 国际准则（INTL）</option>
+              <option value="INTL">国际准则（INTL）</option>
               <option value="US">🇺🇸 美国准则（US）</option>
             </select>
           </div>
@@ -419,10 +419,10 @@
 
         <div class="local-section">
           <div class="local-section-head">
-            <h4>📄 正文条文 <span id="leArtCountHint" style="font-weight:400; color:var(--ink-muted); font-size:12px;"></span></h4>
+            <h4>正文条文 <span id="leArtCountHint" style="font-weight:400; color:var(--ink-muted); font-size:12px;"></span></h4>
             <div style="display:flex; gap:6px; flex-wrap:wrap;">
-              <button type="button" class="mini-btn" id="leLoadOfficialArtsBtn" style="display:none;" onclick="loadOfficialArticlesIntoEditor()">📥 载入官方条文以编辑</button>
-              <button type="button" class="mini-btn" onclick="toggleBulkArticleParser()">⚡ 批量粘贴拆条</button>
+              <button type="button" class="mini-btn" id="leLoadOfficialArtsBtn" style="display:none;" onclick="loadOfficialArticlesIntoEditor()">载入官方条文以编辑</button>
+              <button type="button" class="mini-btn" onclick="toggleBulkArticleParser()">批量粘贴拆条</button>
               <button type="button" class="mini-btn primary" onclick="addEditorArticleRow()">＋ 添加条文</button>
             </div>
           </div>
@@ -441,7 +441,7 @@
 
         <div class="local-section">
           <div class="local-section-head">
-            <h4>🕸 自定义图谱关联（挂接到现有或本地文档）</h4>
+            <h4>自定义图谱关联（挂接到现有或本地文档）</h4>
             <button type="button" class="mini-btn primary" onclick="addEditorLinkRow()">＋ 添加关联边</button>
           </div>
           <div id="leLinksList"></div>
@@ -450,11 +450,11 @@
         <div class="local-editor-foot">
           <div style="display:flex; gap:8px; flex-wrap:wrap;">
             <button type="button" class="mini-btn danger" id="leRestoreBtn" style="display:none;" onclick="restoreCurrentEditorDoc()">↺ 还原官方版</button>
-            <button type="button" class="mini-btn danger" id="leDeleteBtn" style="display:none;" onclick="deleteCurrentEditorDoc()">🗑 删除本地文档</button>
+            <button type="button" class="mini-btn danger" id="leDeleteBtn" style="display:none;" onclick="deleteCurrentEditorDoc()">删除本地文档</button>
           </div>
           <div style="display:flex; gap:8px;">
             <button type="button" class="mini-btn" onclick="closeLocalEditorModal()">取消</button>
-            <button type="submit" class="mini-btn primary">💾 保存到本地工作区</button>
+            <button type="submit" class="mini-btn primary">保存到本地工作区</button>
           </div>
         </div>
       </form>

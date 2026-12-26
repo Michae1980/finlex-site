@@ -123,6 +123,11 @@ def main() -> int:
                 (assets_dir / "app.css").write_text(css_raw, encoding="utf-8")
             if cmp_raw:
                 (assets_dir / "compare.js").write_text(cmp_raw, encoding="utf-8")
+            for vname in ("bg-light.webp", "bg-dark.webp", "brand-mark.png"):
+                vsrc = PROTOTYPE_DIR / "assets" / vname
+                vdst = assets_dir / vname
+                if vsrc.exists() and vsrc.resolve() != vdst.resolve():
+                    shutil.copy2(vsrc, vdst)
         for fname in pwa_files:
             src = PWA_SRC_DIR / fname
             if not src.exists():

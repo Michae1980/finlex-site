@@ -37,6 +37,9 @@ REQUIRED_FILES = [
     "icon-512.png",
     "assets/app.css",
     "assets/compare.js",
+    "assets/bg-light.webp",
+    "assets/bg-dark.webp",
+    "assets/brand-mark.png",
     "data/index.js",
     "data/link_pairs.js",
     "data/standards_compare.js",
@@ -664,8 +667,37 @@ def main() -> int:
             privacy_leaks += len(hits)
             errors.append(f"隐私红线违规：{path.relative_to(PROJECT_ROOT)} 含本机路径 {hits[:2]}")
 
+    # 8. 静态 UI 去 AI 味与克制设计门禁
+    ui_err_start = len(errors)
+    css_text = (SITE_DIR / "assets" / "app.css").read_text(encoding="utf-8")
+    for tok in ("--fs-2xs", "--fs-xs", "--fs-sm", "--fs-base", "--fs-md", "--fs-lg", "--fs-xl", "--fs-2xl"):
+        if tok not in css_text:
+            errors.append(f"UI 门禁失败：assets/app.css 缺少字号令牌 {tok}")
+    css_no_root = re.sub(r":root\s*\{[^}]*\}", "", css_text, flags=re.DOTALL)
+    raw_fs = re.findall(r"font-size:\s*\d+(?:\.\d+)?px", css_no_root)
+    if raw_fs:
+        errors.append(f"UI 门禁失败：assets/app.css 在 :root 外仍有裸 px 字号：{raw_fs[:5]}")
+    thick_bl = re.findall(r"border-left:\s*[3-9]\d*px", css_text)
+    if thick_bl:
+        errors.append(f"UI 门禁失败：assets/app.css 存在 >=3px 粗左边框：{thick_bl[:5]}")
+    for req_css in ("body::before", "bg-light.webp", "bg-dark.webp", "@media print", "nth-child(even)", "overflow-x: auto"):
+        if req_css not in css_text:
+            errors.append(f"UI 门禁失败：assets/app.css 缺少 `{req_css}`")
+    if "animate-pulse" in css_text or "animate-pulse" in index_html_text:
+        errors.append("UI 门禁失败：检测到禁止的 animate-pulse")
+    if "brand-mark.png" not in index_html_text:
+        errors.append("UI 门禁失败：index.html 缺少 brand-mark.png")
+    if re.search(r"https?://(cdn\.|unpkg\.com|fonts\.googleapis\.com|cdnjs\.cloudflare\.com)", index_html_text):
+        errors.append("UI 门禁失败：index.html 存在外部 CDN 链接")
+    static_html = re.sub(r"<script[\s\S]*?</script>", "", index_html_text, flags=re.IGNORECASE)
+    emoji_hits = re.findall(r"[\U0001F300-\U0001FAFF]", static_html)
+    if emoji_hits:
+        errors.append(f"UI 门禁失败：静态 HTML 存在装饰性 emoji：{emoji_hits[:5]}")
+    ui_anti_slop = "PASS" if len(errors) == ui_err_start else "FAIL"
+
     summary = {
         "site_dir": "site/",
+        "ui_anti_slop": ui_anti_slop,
         "intl_schema_packs": intl_schema_stats["packs"],
         "intl_schema_docs": intl_schema_stats["docs"],
         "cn_schema_docs": cn_schema_docs,
