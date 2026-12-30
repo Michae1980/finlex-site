@@ -1,7 +1,67 @@
 {
-  "updated_at": "2026-11-26",
+  "updated_at": "2026-12-30",
   "description": "首页中心滚动框展示的近期已实施、即将实施法规准则与国家宏观财税政策规划动态",
   "items": [
+    {
+      "id": "upcoming-mof-sat-deed-tax-33",
+      "category": "upcoming",
+      "tag": "即将实施",
+      "date": "2027-01-01",
+      "source": "财政部/税务总局",
+      "title": "契税有关事项公告（2026年第33号）明确土地出让计税依据",
+      "summary": "明确不含依法减免的城市基础设施配套费、含实物配建房屋等应交付实物价款，分期及逾期土地出让金利息违约金计入计税依据。",
+      "url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5254533/content.html"
+    },
+    {
+      "id": "policy-mof-ai-accounting-2026",
+      "category": "policy",
+      "tag": "部委政策",
+      "date": "2026-12-23",
+      "source": "财政部",
+      "title": "《关于加快推进会计数智化工作的指导意见》（财会〔2026〕19号）",
+      "summary": "统筹推进会计数据标准、可持续披露分类标准与电子会计档案单套管理，建立会计人工智能应用清单和风险分级管理机制。",
+      "url": "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261222_4007096.htm"
+    },
+    {
+      "id": "enacted-gov-acct-interp-8",
+      "category": "enacted",
+      "tag": "最新发布",
+      "date": "2026-12-17",
+      "source": "财政部",
+      "title": "《政府会计准则制度解释第8号》（财会〔2026〕16号）印发",
+      "summary": "规范职务科技成果、增值税先征后返（退）、数字人民币存款、公立医院其他事业收入及土地储备资金五类政府会计处理口径。",
+      "url": "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261215_4006613.htm"
+    },
+    {
+      "id": "upcoming-consumption-tax-31",
+      "category": "upcoming",
+      "tag": "即将实施",
+      "date": "2027-01-01",
+      "source": "财政部/海关/税务",
+      "title": "消费税征收环节调整公告（2026年第31号）后移至零售环节",
+      "summary": "小汽车、摩托车、游艇、贵重首饰及珠宝玉石消费税后移至零售环节征收，取消木制一次性筷子税目并调整游艇分档税率。",
+      "url": "https://guangdong.chinatax.gov.cn/gdsw/zjfg/2026-12/14/content_4ef3b3fd2ef14574bd4e8f0d6d8fe9e4.shtml"
+    },
+    {
+      "id": "enacted-cas-interp-20",
+      "category": "enacted",
+      "tag": "补录更新",
+      "date": "2026-06-17",
+      "source": "财政部",
+      "title": "《企业会计准则解释第20号》（财会〔2026〕7号）印发",
+      "summary": "细化无追索权特征金融资产及合同挂钩工具（瀑布支付结构）的合同现金流量特征（SPPI）评估要求与新旧衔接规定。",
+      "url": "https://www.mof.gov.cn/zhengwuxinxi/zhengcefabu/index_1.htm"
+    },
+    {
+      "id": "policy-iasb-update-2026-12",
+      "category": "policy",
+      "tag": "国际动态",
+      "date": "2026-12-17",
+      "source": "IASB",
+      "title": "IASB Update December 2026 理事会技术决策更新",
+      "summary": "推进具有权益特征金融工具、摊余成本计量、IFRS 17 实施后审议及准备定向改进（预计 2027 Q2 发布最终修订）。",
+      "url": "https://www.ifrs.org/news-and-events/updates/iasb/2026/iasb-update-december-2026/"
+    },
     {
       "id": "policy-15th-fyp",
       "category": "policy",
