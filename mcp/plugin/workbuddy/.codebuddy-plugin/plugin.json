@@ -1,0 +1,49 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "caishui-shenji-zhunze",
+  "version": "1.0.0",
+  "description": "Accounting, Tax & Audit Standards: a paired accounting, tax and audit standards toolkit for CN, IFRS and US GAAP research with an L1-L5 authority graph, cross-standard comparison and citation verification.",
+  "author": {
+    "name": "Michael"
+  },
+  "license": "MIT",
+  "keywords": [
+    "accounting",
+    "tax",
+    "audit",
+    "standards",
+    "ifrs",
+    "us-gaap",
+    "citation-verification"
+  ],
+  "extensions": {
+    "ai.workbuddy": {
+      "schemaVersion": "1.0.0",
+      "display": {
+        "displayName": {
+          "zh": "财税审计准则",
+          "en": "Accounting, Tax & Audit Standards"
+        },
+        "description": {
+          "zh": "「财税审计准则」是一套财税法规查证组合：MCP 连接器查得准（中国/国际/美国准则原文、L1–L5 依据图谱、引用四态校验），配套技能用得对（两段式查证、会—税—审闭环、依据分级红线）。建议连接器与技能同时启用，让研报、底稿与咨询稿句句有据。",
+          "en": "A paired accounting, tax and audit toolkit: the MCP connector delivers full-text search over CN, IFRS and US GAAP sources with an L1-L5 authority graph and citation checks; the companion skill enforces the verification workflow. Enable both."
+        }
+      },
+      "connectors": [
+        {
+          "id": "caishui-shenji-zhunze.caishui-shenji-zhunze",
+          "name": "caishui-shenji-zhunze",
+          "displayName": {
+            "zh": "财税审计准则",
+            "en": "Accounting, Tax & Audit Standards"
+          },
+          "description": {
+            "zh": "本地只读法规连接器「财税审计准则」：全文检索、条文精读、依据图谱、跨准则对照与引用校验，覆盖 520 部中/国际/美国财税审法规，离线可用、无需授权。",
+            "en": "Local read-only connector: full-text search, article lookup, authority graph, cross-standard comparison and citation verification over 520 CN, IFRS and US GAAP documents. Offline, no auth."
+          },
+          "provider": "caishui-shenji-zhunze"
+        }
+      ]
+    }
+  }
+}

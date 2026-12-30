@@ -11,3 +11,8 @@ project-docs/
 local_pdfs/
 intl_data/private/
 site_private/
+
+# Local MCP server virtualenv & compiled SQLite FTS5 index
+.venv/
+mcp/data/*.db
+

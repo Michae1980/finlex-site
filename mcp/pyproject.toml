@@ -1,0 +1,20 @@
+[project]
+name = "finlex-mcp"
+version = "0.1.0"
+description = "Self-contained authority-aware MCP server and skill bundle for FinLex (CN / IFRS / US GAAP accounting, tax, and auditing standards)."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.0.0",
+]
+
+[project.scripts]
+finlex-mcp = "server:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["server", "install"]
+packages = ["finlex_mcp"]

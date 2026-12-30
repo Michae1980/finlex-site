@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="FinLex 有据">
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="#10314E"/>
+  <path d="M64 32c-11-7-25-8-38-4v54c13-4 27-3 38 4 11-7 25-8 38-4V28c-13-4-27-3-38 4z" fill="#F6F8FB"/>
+  <path d="M64 32v54" stroke="#10314E" stroke-width="3" stroke-linecap="round"/>
+  <path d="M36 44h17M36 53h17M36 62h14M75 44h17M75 53h17M75 62h14" stroke="#9FB4C8" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="94" cy="90" r="21" fill="#F2B441"/>
+  <path d="M84 90.5l7 7 13-14.5" fill="none" stroke="#10314E" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "caishui-shenji-zhunze": {
+      "type": "stdio",
+      "command": "uv",
+      "args": [
+        "run",
+        "--quiet",
+        "--no-project",
+        "--with",
+        "mcp>=1.0.0",
+        "python",
+        "${PLUGIN_ROOT}/server/server.py"
+      ],
+      "env": {
+        "FINLEX_DB_READONLY": "true",
+        "FINLEX_DB_PATH": "${PLUGIN_ROOT}/server/data/finlex_mcp.db"
+      }
+    }
+  }
+}

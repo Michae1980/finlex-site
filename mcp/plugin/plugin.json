@@ -1,0 +1,11 @@
+{
+  "name": "finlex",
+  "displayName": "FinLex 财税法规通",
+  "version": "0.1.0",
+  "description": "Local authority-aware knowledge MCP and advisory skill for CN, IFRS, and US GAAP accounting, tax, and auditing standards (520 docs, L1–L5 citation graph, 8 comparison topics, and citation verification).",
+  "suggestedPrompts": [
+    "对比 CAS 14、IFRS 15 与 ASC 606 在主要责任人与代理人上的差异",
+    "核查以下引用是否准确且现行有效：CAS 14 第三十四条、企业会计准则第30号、IAS 30",
+    "从会—税—审三视角分析售后租回交易的合规要点并附 FinLex 依据链接"
+  ]
+}

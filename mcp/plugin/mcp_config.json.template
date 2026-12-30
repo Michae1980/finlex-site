@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "finlex": {
+      "command": "{{FINLEX_PYTHON}}",
+      "args": ["{{FINLEX_MCP_SERVER}}"],
+      "env": {
+        "FINLEX_DB_READONLY": "true"
+      }
+    }
+  }
+}
